@@ -107,7 +107,7 @@ Class VarsMapper {
                 # add script variable info to root ScriptBlock collection
                 $varInfo.ObfuscatedName = ($this.nameGenerator.GetObfuscatedName($this.config.Mode))
                 if (-not $VarsMap[$RootSbAst].ContainsKey($varInfo.FullName)) { 
-                    Write-Warning "A $($varInfo.Scope)-scoped variable '$($varInfo.OriginalName)' wat defined inside a function, not in the script root block. It will persist outside the function and may cause side effects. Line: $($varAst.Extent.StartLineNumber), column: $($varAst.Extent.StartColumnNumber)."
+                    Write-Warning "A $($varInfo.Scope)-scoped variable '$($varInfo.OriginalName)' defined inside non-root scrip-block. It will persist outside the script-block and may cause side effects. Line: $($varAst.Extent.StartLineNumber), column: $($varAst.Extent.StartColumnNumber)."
                     $VarsMap[$RootSbAst][$varInfo.FullName] = $varInfo 
                 }
                 continue

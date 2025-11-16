@@ -196,52 +196,52 @@ param(
 )
 
 
-function JOiN-fILEGroUPSEtTINGprOFilE {
+function Get-ParentTypeSession {
     param (
         [hashtable]$params
     )
 
-    Write-Host "$($ScrIpT:scriPTcellerrOR) v$($SCRiPT:FilTERfOrmaTcOMMAnd)"
+    Write-Host "$($script:QueueRecordSourceDate) v$($script:PathDataOutputGroup)"
 
-    $params.onError = REmoVE-nOdEdaTaFOLdEr
-    $params.onSearchStart = seNd-caChESIZEveRSioNLOCK
-    $params.onSearchStop = Get-valuEFiltEriTeMiNDex
-    $params.addToResult = ReCEIvE-clIenTitemCounT 
-    $params.setStatusText = GRoUp-sTatuSiNdExaRrAy
+    $params.onError = Add-NodeDriverPath
+    $params.onSearchStart = Resolve-NodeColumnOffset
+    $params.onSearchStop = Initialize-ContextDateOutput
+    $params.addToResult = Convert-LimitSourceField 
+    $params.setStatusText = Lock-ConfigTaskIdObject
 
-    $cElLTypetOKEnvalUe = recEIve-drivERSCRIpTValUEvaLue -params $params
-    if ($CELlTYpEtOkEnvALue) {
-        &$params.onError $CeLlTYPETOKenvalUE
+    $TypeStatusSession = Move-EntryQueryIndex -params $params
+    if ($TypeStatusSession) {
+        &$params.onError $TypeStatusSession
         return
     }
 
-    $QuEuEERRoRLOCK = UNDO-procESSsTaTEcoUNTACtION -params $params
+    $DestinationFolderTokenStatus = Select-TypeValueInputCache -params $params
 
-    $ceLltYpEtokENValUE = LOCk-TaRGEtSTAtUsLiST -searchParams $QueUeErrORlocK
+    $TypeStatusSession = Rename-ListOptionDestinationRecord -searchParams $DestinationFolderTokenStatus
 
-    if ($CELLTypeToKenVaLUe) {
-        &$params.onError $CellTyPEToKenVALUe
+    if ($TypeStatusSession) {
+        &$params.onError $TypeStatusSession
         return
     }
     
-    CONVERt-groupcoUnTreCOrdsEt -searchParams $quEUEeRRorlOcK | Out-Null
+    Search-OutputItemActionHandle -searchParams $DestinationFolderTokenStatus | Out-Null
 }
-function sEt-ITEmeveNtPaTtern {
+function Switch-OffsetRecordsetItem {
     param (
         [string]$text,
         [string]$pattern
     )
     if ($pattern -eq "") { return $null }
     try {
-        $iteMCaCHEForMAT = [regex]::Matches($text, $pattern, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase -bor [System.Text.RegularExpressions.RegexOptions]::Multiline) 
-        return $ITEMcAchEformAt
+        $StateLockCountSize = [regex]::Matches($text, $pattern, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase -bor [System.Text.RegularExpressions.RegexOptions]::Multiline) 
+        return $StateLockCountSize
     }
     catch {
         return $null
     }
 }
 
-function MouNt-MEthOdproFiletokeN {
+function Submit-TaskOutputActionTime {
     param (
         [string]$pattern
     )
@@ -255,27 +255,27 @@ function MouNt-MEthOdproFiletokeN {
     }
 }
 
-function swItCH-FilElEngtHacTioNQUEuE {
+function Rename-ArrayFilterCount {
     param (
         [string]$str
     )
     
-    [int]$qUeuEGRoupsOURCeENgiNe = 0
-    if ([int]::TryParse($str, [ref]$qUEUEGrouPSOurceenGINE)) { return $QuEueGRoUPSOUrCeENgInE }
+    [int]$ParentStatusRangeRecord = 0
+    if ([int]::TryParse($str, [ref]$ParentStatusRangeRecord)) { return $ParentStatusRangeRecord }
     else { return $null }
 }
 
-function aDd-listsTreamprOCESsVaLUE {
+function Save-ParentArrayKey {
     param (
         [string]$str
     )
     
-    [long]$tiMeKeyiD = 0
-    if ([long]::TryParse($str, [ref]$tIMEKeYid)) { return $tImEKeYId }
+    [long]$ScriptStackEvent = 0
+    if ([long]::TryParse($str, [ref]$ScriptStackEvent)) { return $ScriptStackEvent }
     else { return $null }
 }
 
-function ComPReSs-kEyrEPORTsOurce {
+function Stop-EntryStatusOptionSource {
     param (
         [string]$str
     )
@@ -291,7 +291,7 @@ function ComPReSs-kEyrEPORTsOurce {
     }
 }
 
-function rEAD-mESsagEbUffervAluETOkEN {
+function Mount-SessionTokenListRow {
     param (
         [object]$val
     )
@@ -303,8 +303,8 @@ function rEAD-mESsagEbUffervAluETOkEN {
     try {
         if ($val -match '^\d{4}$') { $val = "$val-01-01" }
         
-        $lImITsTaTUSoPtIOn = [datetime]::Parse($val)
-        if ($LIMITSTAtuSoPTIOn.Year -ge 1900 -and $LimitstATUSoPTioN.Year -le 2999) { return $LImiTstAtUsOptION }
+        $TaskArrayChildLimit = [datetime]::Parse($val)
+        if ($TaskArrayChildLimit.Year -ge 1900 -and $TaskArrayChildLimit.Year -le 2999) { return $TaskArrayChildLimit }
         else { return $null }
     }
     catch {
@@ -312,12 +312,12 @@ function rEAD-mESsagEbUffervAluETOkEN {
     }
 }
 
-function INvoke-cOunTINDexsOuRCEgRoUP {
+function Skip-VersionValueType {
     param (
         [string]$size
     )
 
-    $SiZEActIONVaLUEKey = @{
+    $TokenArrayConfigSource = @{
         B  = 1
         KB = 1KB
         MB = 1MB
@@ -328,38 +328,38 @@ function INvoke-cOunTINDexsOuRCEgRoUP {
     $size = $size.Trim().ToUpper()
     
     if ($size -match '^(\d+(?:[.,]\d+)?)\s*([KMGT]?B)$') {
-        $TOKeNvALueEngInethreAd = $matches[1] -replace ',', '.' 
-        $SCRiptrOwHaNDle = $matches[2]
-        if ($sIZEACtIonvaLUEkEY.ContainsKey($SCRIPTrowHaNdLE)) {
-            return [math]::Round([double]$toKenVALUeenginEThrEaD * $SIzeActIonvaluEKEY[$sCRIPtRowHANDlE])
+        $ThreadLogPath = $matches[1] -replace ',', '.' 
+        $HeaderErrorThreadMessage = $matches[2]
+        if ($TokenArrayConfigSource.ContainsKey($HeaderErrorThreadMessage)) {
+            return [math]::Round([double]$ThreadLogPath * $TokenArrayConfigSource[$HeaderErrorThreadMessage])
         }
         
         return $null
     }
     else {
-        return SWItcH-fIlelengTHActIonqUeue -str $size
+        return Rename-ArrayFilterCount -str $size
     }
 }
 
-function upDAtE-kEySeTTINgFIltER {
+function Hide-LevelRecordsetReport {
     param (
         [string]$str
     )
     
 
-    $REpoRTPatTErNthrEaDCOmMAnd = rEsET-StATeOBJECtdesTINatiOn $str
-    if ($rEPOrtpatterNThrEadcoMMAND) { return $true }
+    $ObjectRecordProcessFilter = Skip-GroupSessionFlagEvent $str
+    if ($ObjectRecordProcessFilter) { return $true }
         
     try {
-        $fiLENAMEflAG = [uint32]$str
-        if ($FILenAMeFlaG -ge 0 -and $fileNamEflAg -le 4294967295) { return $true }
+        $StreamObjectPatternCount = [uint32]$str
+        if ($StreamObjectPatternCount -ge 0 -and $StreamObjectPatternCount -le 4294967295) { return $true }
     }
     catch {}
 
     return $false
 }
 
-function rESet-STAtEoBjECtDESTinatION {
+function Skip-GroupSessionFlagEvent {
     param (
         [string]$str
     )
@@ -369,7 +369,7 @@ function rESet-STAtEoBjECtDESTinatION {
     return $false
 }
 
-function rEsolVE-tRACeobJecTCommand {
+function Split-BufferFilterRecordsetSize {
     param (
         [string]$str
     )
@@ -382,58 +382,58 @@ function rEsolVE-tRACeobJecTCommand {
 }
 
 
-function unlOCK-comMaNDraNGEqUerY {
+function Rename-RecordRangeInput {
     param (
         [string]$startIp,
         [string]$endIp
     )
     
-    if (-not (UpDAtE-KeYSetTINGFILtEr $startIp)) { return "Invalid start IP address: $startIp" }
-    if (-not (UPdATe-kEysEttinGfiltER $endIp)) { return "Invalid end IP address: $endIp" }
+    if (-not (Hide-LevelRecordsetReport $startIp)) { return "Invalid start IP address: $startIp" }
+    if (-not (Hide-LevelRecordsetReport $endIp)) { return "Invalid end IP address: $endIp" }
     
-    $CHildSeTtIngfilTEr = SAVe-dRivErmeTHODstrEAM $startIp
-    $optIONROwSoUrcEindEX = sAvE-DRiVeRmEtHOdstREaM $endIp
+    $FilterFileFlagCount = Clear-TargetLockFilterCell $startIp
+    $MethodFileId = Clear-TargetLockFilterCell $endIp
 
-    if ($ChILDSeTtinGfIlTEr -gt $oPTionroWsourcEinDEX) { return "Start IP $startIp is greater than end IP $endIp" }
+    if ($FilterFileFlagCount -gt $MethodFileId) { return "Start IP $startIp is greater than end IP $endIp" }
 
-    if ($oPTIONrOwSouRceinDEx - $chiLdSeTtingfIltEr -gt 10000) { return "IP range is too large: $($opTiONroWSoURCEIndex - $cHildSEttIngFiLTEr) addresses" }
+    if ($MethodFileId - $FilterFileFlagCount -gt 10000) { return "IP range is too large: $($MethodFileId - $FilterFileFlagCount) addresses" }
 
     return $null
 }
 
-function puSH-TARgETTypElevel {
+function Save-IndexCommandTaskIndex {
     param (
         [string]$hostName
     )
 
-    if (-not (ReSOLVE-TraCEoBJectCoMmAND $hostName) -and -not (ReSEt-StAteobJEctdESTInATION $hostName)) { return "Invalid host name or IP: $hostName" }
+    if (-not (Split-BufferFilterRecordsetSize $hostName) -and -not (Skip-GroupSessionFlagEvent $hostName)) { return "Invalid host name or IP: $hostName" }
     return $null
 }
 
-function set-pAThTokenmESsAGECOnteXT {
+function Unlock-RecordBufferQueryCommand {
     param (
         [string]$str
     )
     
-    if (rEset-stATEobJEcTdesTInaTiOn $str) {
-        $vAlueTYPEtable = $str.Split('.') | ForEach-Object { [int]$_ }
-        return ($VALuETYPEtabLE -join '.')
+    if (Skip-GroupSessionFlagEvent $str) {
+        $ResultEntryClientColumn = $str.Split('.') | ForEach-Object { [int]$_ }
+        return ($ResultEntryClientColumn -join '.')
     }
     
     try {
-        $sTreamIdTYpEconteXT = [uint32]$str
-        if ($strEAMIDtyPecONTexT -lt 0 -or $StREAMiDTYpecONTeXt -gt 4294967295) { throw "Out of range" }
+        $RecordTypeSource = [uint32]$str
+        if ($RecordTypeSource -lt 0 -or $RecordTypeSource -gt 4294967295) { throw "Out of range" }
 
-        $SEttiNGItemdATa = [math]::Floor($sTReamiDtYPeCoNtEXt / 16777216)
-        $dATareCORDqUEuE = $STReAMidTYPECOnTeXT % 16777216
+        $KeyBufferHeader = [math]::Floor($RecordTypeSource / 16777216)
+        $TimeLogTargetColumn = $RecordTypeSource % 16777216
 
-        $EnTRYvALUElEVelRoW = [math]::Floor($DaTArEcOrDqueUe / 65536)
-        $DATArecordQUEUE = $DaTARECoRdQUeUe % 65536
+        $ParamClientInputValue = [math]::Floor($TimeLogTargetColumn / 65536)
+        $TimeLogTargetColumn = $TimeLogTargetColumn % 65536
 
-        $MEtHODresuLtcoNFiG = [math]::Floor($daTAREcORDqueUe / 256)
-        $DateOptIONOptiONLIST = $dataRecOrdQUEUE % 256
+        $ClientEventPattern = [math]::Floor($TimeLogTargetColumn / 256)
+        $CountContextOption = $TimeLogTargetColumn % 256
 
-        return "$sETTingiTEMDaTa.$EnTryVaLueLevElrOw.$mETHoDRESuLTCONFig.$DaTEoPTIonoPTioNLIST"
+        return "$KeyBufferHeader.$ParamClientInputValue.$ClientEventPattern.$CountContextOption"
     }
     catch {
         throw "Invalid IP address: $str"
@@ -441,84 +441,84 @@ function set-pAThTokenmESsAGECOnteXT {
 }
 
 
-function UpDATE-chILdresUlTkEY {
+function Group-VersionOptionInputValue {
     param (
         [string]$startIp,
         [string]$endIp
     )
     
-    $VersioNLiMItCOUNT = SAVE-driVErmEthOdstReAm $startIp
-    $iNPuTfILteRstATe = SAVE-drivermEtHoDstREAM $endIp
+    $FolderInputOffset = Clear-TargetLockFilterCell $startIp
+    $OffsetBufferMessageDate = Clear-TargetLockFilterCell $endIp
 
-    $sTatUscountrecOrd = @()
-    for ($IDTraCEkEyTOKeN = $veRsIoNliMItcOUnt; $IdTracEkeYToKeN -le $inPuTFIltErstAtE; $IdtrAcEKeyToKen++) {        
-        $PATHqUerYvAluEOuTpuT = [math]::Floor($IDtracekeYToKEn / 16777216)       
-        $recorDSethEAdeRTASk = [math]::Floor(($IdTrAcEkEyTOKeN % 16777216) / 65536)
-        $CAchEpARAmnAmEMESSaGe = [math]::Floor(($IdTRACEkeytokeN % 65536) / 256)
-        $COunTtracEQUEry = $IdtrAcEKeyTokEN % 256
-        $sTAtuScOuntrecorD += "$pATHQUeryvaLueoutPut.$rEcOrDsETHeADErTaSK.$cACHEPaRAmnaMeMESSagE.$COUntTraCEquEry"
+    $NodeStackFolderProfile = @()
+    for ($InputPatternReport = $FolderInputOffset; $InputPatternReport -le $OffsetBufferMessageDate; $InputPatternReport++) {        
+        $FolderCountTargetDriver = [math]::Floor($InputPatternReport / 16777216)       
+        $ThreadMessageContextValue = [math]::Floor(($InputPatternReport % 16777216) / 65536)
+        $CommandLockScript = [math]::Floor(($InputPatternReport % 65536) / 256)
+        $VersionProfileTokenCache = $InputPatternReport % 256
+        $NodeStackFolderProfile += "$FolderCountTargetDriver.$ThreadMessageContextValue.$CommandLockScript.$VersionProfileTokenCache"
     }
 
-    return , $StaTUScoUNtrEcORD
+    return , $NodeStackFolderProfile
 }
 
-function SAve-drIVerMeTHODsTREaM {
+function Clear-TargetLockFilterCell {
     param (
         [string]$ipOrInt
     )
     
     try {
-        $nOdeAcTIONtIMeKEy = [uint32]$ipOrInt
-        return $noDEacTiontImEkEy
+        $CommandKeyHeader = [uint32]$ipOrInt
+        return $CommandKeyHeader
     }
     catch {}
     
-    if (-not (REset-sTateOBJEctDesTINaTIon $ipOrInt)) { throw "Invalid IP address format: $ipOrInt" }
+    if (-not (Skip-GroupSessionFlagEvent $ipOrInt)) { throw "Invalid IP address format: $ipOrInt" }
 
-    $cOmMANDErrOrpAram = $ipOrInt.Split('.')
-    if ($cOMmaNDeRrORpAraM.Count -ne 4) { throw "Invalid IP: not 4 octets" }
+    $SizeSourceFolder = $ipOrInt.Split('.')
+    if ($SizeSourceFolder.Count -ne 4) { throw "Invalid IP: not 4 octets" }
 
-    $sTrEamDRiveRSIzeaCTiON = [uint32]$commAnDErROrPARam[0]
-    $aCtiONversiOnCELl = [uint32]$CoMMaNderRorpaRAM[1]
-    $nodEsTReAmID = [uint32]$cOMmaNderrOrpaRAm[2]
-    $qUeRYsEttInGenTRyhandle = [uint32]$CommanderRoRpARam[3]
+    $LimitQueryTask = [uint32]$SizeSourceFolder[0]
+    $ColumnNameType = [uint32]$SizeSourceFolder[1]
+    $ChildCountPatternTime = [uint32]$SizeSourceFolder[2]
+    $TaskLockPatternEntry = [uint32]$SizeSourceFolder[3]
     
-    $LimITvaLUePAthINdeX = ($stReAMdrIvERsizEacTION * 16777216) + ($ACTiONVERsIONCelL * 65536) + ($noDestReAMiD * 256) + $queRYsEtTINgeNtrYHAndLE
-    return $limItvaluEpaTHindEX
+    $ResultIndexActionType = ($LimitQueryTask * 16777216) + ($ColumnNameType * 65536) + ($ChildCountPatternTime * 256) + $TaskLockPatternEntry
+    return $ResultIndexActionType
 }
 
-function SeLeCt-reCorDsETFlageVenTsiZE {
+function Write-CacheStatusFilePattern {
     param (
         [string]$str
     )
     
-    $LoCkkEyparAM = $str
-    $tIMECOLuMnCoNFIg = ""
-    $RanGEQUErYTAskARRaY = $str.IndexOf('\')
+    $MessageScriptTargetError = $str
+    $TokenFilterLevelIndex = ""
+    $SessionStreamResult = $str.IndexOf('\')
 
-    if ($rAngEqUeRytAskArRaY -ge 0) {
-        $LoCKKeyPARAM = $str.Substring(0, $raNGeQUeryTAsKaRray)
-        $TimEcOLumnConFiG = $str.Substring($rANGeQUERyTASKarraY)
+    if ($SessionStreamResult -ge 0) {
+        $MessageScriptTargetError = $str.Substring(0, $SessionStreamResult)
+        $TokenFilterLevelIndex = $str.Substring($SessionStreamResult)
     }
 
-    $RaNgefORMatOUTPUTReCoRDseT = $lOcKKeyPARAM
-    $veRsioNaRrAystackClIeNt = ""
-    $rAnGeQueRYtASkArRaY = $LOckKeypARam.IndexOf('-')
+    $RecordStateSessionLevel = $MessageScriptTargetError
+    $GroupHandleKeyDestination = ""
+    $SessionStreamResult = $MessageScriptTargetError.IndexOf('-')
     
-    if ($raNGeQueRYTAsKArRAy -lt 0) { return $null }
+    if ($SessionStreamResult -lt 0) { return $null }
     
-    $RANgefOrmAtoUTPuTREcOrdseT = $LOcKKeYPARaM.Substring(0, $rANGeQUerYTASKArrAY).Trim()
-    $VERSIoNarraYSTACkclIENt = $locKkeYpArAm.Substring($rangeQUERyTASKaRRAY + 1).Trim()  
+    $RecordStateSessionLevel = $MessageScriptTargetError.Substring(0, $SessionStreamResult).Trim()
+    $GroupHandleKeyDestination = $MessageScriptTargetError.Substring($SessionStreamResult + 1).Trim()  
 
     return @{
-        startIp = $rangEFORmATOuTpuTrEcOrdsET
-        endIp   = $VErSiOnaRRaYsTaCKClIenT
-        folder  = $tiMECoLUMNcOnfIG
+        startIp = $RecordStateSessionLevel
+        endIp   = $GroupHandleKeyDestination
+        folder  = $TokenFilterLevelIndex
     }
 }
 
 
-function SPlIt-folDErIndeXpaRENteRrOr {
+function Pop-LogMessageIndex {
     param (
         [string]$str,
         [string]$separator = ","
@@ -527,20 +527,20 @@ function SPlIt-folDErIndeXpaRENteRrOr {
     $str = $str.Trim()
     if (-not $str) { return , @() }
 
-    $DRIVerlENgThsoURceoPtIon = New-Object System.Collections.ArrayList
+    $TableDestinationSession = New-Object System.Collections.ArrayList
 
-    $paTTeRnLOcKFolDeR = $str -split $separator
+    $FlagParentRowValue = $str -split $separator
 
-    foreach ($RANGerEsULTOPTION in $pAttERNlOCKfOldeR) {
-        $LiStmodEFiElD = $rAnGerEsUltOptiOn.Trim()
-        if ([string]::IsNullOrEmpty($lIsTMoDEfiEld)) { continue }
-        $null = $dRIVErleNgTHsOuRcEOPTIOn.Add($lIstmodEfIEld)
+    foreach ($VersionFilterObjectType in $FlagParentRowValue) {
+        $FlagTargetCountToken = $VersionFilterObjectType.Trim()
+        if ([string]::IsNullOrEmpty($FlagTargetCountToken)) { continue }
+        $null = $TableDestinationSession.Add($FlagTargetCountToken)
     }
 
-    return , $dRIvERLengTHsoURcEOPTion.ToArray() 
+    return , $TableDestinationSession.ToArray() 
 }
 
-function convERt-CELlRePORThAndlE {
+function Test-SettingTypeFieldConfig {
     param (
         [string]$name
     )   
@@ -553,32 +553,32 @@ function convERt-CELlRePORThAndlE {
     return ""
 }
 
-function EXiT-OUTPUTArrAYCLientCoNTExt {
+function Mount-IndexOutputInput {
     param (
         [string]$encodings
     )
     
-    $dEsTInATiOnTImEvALUerAnge = SPlIt-FoLDErINdeXPAREnTERROr -str $encodings -separator ","
+    $NodeHandleResultChild = Pop-LogMessageIndex -str $encodings -separator ","
 
-    $kEYDAtaLiST = @()
-    foreach ($LIStaRrAyLEveLdEsTinatiON in $DeStINAtIONtImEVAlUerANGE) {
-        $kEYCouNtRepORT = convErT-CEllrepoRthANDle -name $lIStARrayLeVeLDEStinATion.ToLower()
-        if ($KEYcOuNtrePorT.Length -eq 0) { 
-            Write-Verbose "Unknown encoding: $listArraYLEVEldeStINaTiOn, skipping"
+    $DriverKeyStatus = @()
+    foreach ($SourceCountDestinationFile in $NodeHandleResultChild) {
+        $ValueStreamNodeCount = Test-SettingTypeFieldConfig -name $SourceCountDestinationFile.ToLower()
+        if ($ValueStreamNodeCount.Length -eq 0) { 
+            Write-Verbose "Unknown encoding: $SourceCountDestinationFile, skipping"
             continue 
         }
-        $kEYDAtaLIsT += $KEycounTreport
+        $DriverKeyStatus += $ValueStreamNodeCount
     }
 
-    return , $KeydatAlISt
+    return , $DriverKeyStatus
 }
 
-function groUP-KeysCRIptPATTERNtRAcE {
+function Read-ResultInputTraceCache {
     param(
         [System.Management.Automation.ErrorRecord]$err,
         [string]$prefix = "Error:"
     )
-    $fIlteRSEttInGFiLtEROFFsET = "$prefix
+    $OptionConfigLevel = "$prefix
     Message: $($err.Exception.Message)
     Category: $($err.CategoryInfo.Category)
     Target: $($err.InvocationInfo.MyCommand)
@@ -588,43 +588,43 @@ function groUP-KeysCRIptPATTERNtRAcE {
     StackTrace:
     $($err.ScriptStackTrace)"
 
-    return $FiLTErSeTTiNgfilTeROffset
+    return $OptionConfigLevel
 }
 
-function loCK-QUEUErEPORTcoUNt {
+function Close-OutputRangeLogDriver {
     param(
         [System.Management.Automation.ErrorRecord]$err
     )
 
-    $desTiNaTIONfoRMATrEpORT = $err.Exception
-    while ($deSTINaTioNFOrMaTreport) {
-        if ($DESTINAtioNfOrMAtrEPOrT -is [System.Runtime.InteropServices.COMException]) {
-            return $DEstINATIoNfORmaTRePorT.ErrorCode
+    $FormatContextOffsetStatus = $err.Exception
+    while ($FormatContextOffsetStatus) {
+        if ($FormatContextOffsetStatus -is [System.Runtime.InteropServices.COMException]) {
+            return $FormatContextOffsetStatus.ErrorCode
         }
-        $DEStInatIOnfoRMaTrePoRT = $DestInATiONformatrEpORt.InnerException
+        $FormatContextOffsetStatus = $FormatContextOffsetStatus.InnerException
     }
 
     return $null
 }
 
-function nEW-ROWcolUMncOUnt {
+function Reset-TypeLimitOptionLock {
     param (
         [string]$str
     )
         
-    $ObjECTNodecLieNt = '[\u00A0-\u00FF]'
+    $ArrayIdReportOption = '[\u00A0-\u00FF]'
 
-    return $str -match $ObjeCTnodeCLient
+    return $str -match $ArrayIdReportOption
 }
 
-function suBMiT-lEvElsTAtUscelL {
+function Search-TableColumnFile {
     param([string]$wrongName)
-    $TiMegRoUPnOdeqUEUe = [System.Text.Encoding]::GetEncoding(1251).GetBytes($wrongName)
-    return [System.Text.Encoding]::GetEncoding(866).GetString($TimeGroUPNOdeQUeUE)
+    $ThreadStateValueRow = [System.Text.Encoding]::GetEncoding(1251).GetBytes($wrongName)
+    return [System.Text.Encoding]::GetEncoding(866).GetString($ThreadStateValueRow)
 }
 
 
-function OPEN-cOnfigtYPeCliEnTMEssAGE {
+function Receive-ItemFlagParent {
     param(
         [string]$Text
     )
@@ -642,7 +642,7 @@ function OPEN-cOnfigtYPeCliEnTMEssAGE {
     return $Text
 }
 
-function splIt-seSsiOnCOmMandNODE {
+function Start-NameBufferId {
     param(
         [byte[]]$Buffer
     )
@@ -660,27 +660,27 @@ function splIt-seSsiOnCOmMandNODE {
     return $null
 }
 
-function reSIze-vALueSCrIpTiTEm {
+function Skip-LimitSourceEvent {
     param(
         [double]$seconds
     )
 
-    $MethoDkEYenGInEvaluE = [Math]::Round($seconds, 2)
-    $cHILDRecordDEsTInatioN = [System.TimeSpan]::FromSeconds($MetHODkeyengINEvaLuE)
+    $DateTaskOffset = [Math]::Round($seconds, 2)
+    $ThreadLimitEntry = [System.TimeSpan]::FromSeconds($DateTaskOffset)
 
-    $FlaGpaTTERNidGROup = @()
+    $ScriptStreamEntry = @()
 
-    if ($cHILdrECordDESTiNatioN.Days -gt 0) { $FlagpattErnIDGROuP += "$($chIlDrECOrDdEStINATIon.Days) $(wRiTE-ErrORitEMnAmE $cHiLdREcOrDdestinaTIon.Days 'day' 'days')" }
-    if ($cHildrecorDDesTiNatION.Hours -gt 0) { $fLAgpaTTErnIDgrOuP += "$($CHildrECoRDDESTiNaTiON.Hours) $(wRiTe-ERrOriTEmNAmE $cHILDrecoRddEsTInatioN.Hours 'hour' 'hours')" }
-    if ($CHiLDrEcORddestINaTIOn.Minutes -gt 0) { $FlAGPATTERNIdGroup += "$($cHiLDrEcOrddesTINaTioN.Minutes) $(WRItE-ERrorItEmNAmE $CHILdRECOrDdestInATIon.Minutes 'minute' 'minutes')" }
+    if ($ThreadLimitEntry.Days -gt 0) { $ScriptStreamEntry += "$($ThreadLimitEntry.Days) $(Test-ContextCellBuffer $ThreadLimitEntry.Days 'day' 'days')" }
+    if ($ThreadLimitEntry.Hours -gt 0) { $ScriptStreamEntry += "$($ThreadLimitEntry.Hours) $(Test-ContextCellBuffer $ThreadLimitEntry.Hours 'hour' 'hours')" }
+    if ($ThreadLimitEntry.Minutes -gt 0) { $ScriptStreamEntry += "$($ThreadLimitEntry.Minutes) $(Test-ContextCellBuffer $ThreadLimitEntry.Minutes 'minute' 'minutes')" }
 
-    $FlaGERRORkeYstate = $ChiLDReCoRddEsTInAtIOn.Seconds + $chilDrECORdDEstiNATIoN.Milliseconds / 1000.0
-    if ($flAGPaTteRnIdgrOuP.Count -eq 0 -or $flaGerRORkEYsTaTE -gt 0) { $flaGPAtTernIDgroUp += "$FLAGERroRkeYStAte $(wrITE-erroRitEmnAme $flAgErROrkEYSTate 'second' 'seconds')" }    
+    $FormatDestinationTypeTask = $ThreadLimitEntry.Seconds + $ThreadLimitEntry.Milliseconds / 1000.0
+    if ($ScriptStreamEntry.Count -eq 0 -or $FormatDestinationTypeTask -gt 0) { $ScriptStreamEntry += "$FormatDestinationTypeTask $(Test-ContextCellBuffer $FormatDestinationTypeTask 'second' 'seconds')" }    
 
-    return ($FlaGpaTTErnidgRoup -join " ")
+    return ($ScriptStreamEntry -join " ")
 }
 
-function WRite-erroRItemNAmE {
+function Test-ContextCellBuffer {
     param(
         [int]$value,
         [string]$singular,
@@ -690,20 +690,20 @@ function WRite-erroRItemNAmE {
     else { return "$plural" }
 }
 
-function entER-CHILDvErsIONColUmnTRACE {
+function Hide-KeyParentHeaderDriver {
     param(
         [string]$str
     )
     return [System.Convert]::ToBase64String([System.Text.Encoding]::UTF8.GetBytes($str))
 }
 
-function remOVE-nodetAblElisTsOurCe {
+function Test-SettingTypeNodeBuffer {
     param(
         [string]$str
     )
     return [System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($str))
 }
-function coPy-LoGfilTeRtYpeiD {
+function Read-EntryDriverLimitContext {
     param (
         [hashtable]$searchParams,
         [string]$fileName,
@@ -715,36 +715,36 @@ function coPy-LoGfilTeRtYpeiD {
         [string]$postfix = ""
     )
 
-    $ActIoNHANdlEStatUs = $searchParams.filenamePatterns
+    $ModeCacheSetting = $searchParams.filenamePatterns
 
-    foreach ($p in $ACTIonhaNDlEsTaTUS) {
+    foreach ($p in $ModeCacheSetting) {
         if ($searchParams.appContext.state -ne "running") { return }
         if ($null -ne $p.MinFileSize -and $fileSize -lt $p.MinFileSize) { continue }
         if ($null -ne $p.MaxFileSize -and $fileSize -gt $p.MaxFileSize) { continue }
 
-        $VErSiOndEsTiNAtIOnCONFIG = [regex]::Matches($fileName, $p.Pattern, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+        $SessionEngineCountLog = [regex]::Matches($fileName, $p.Pattern, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
 
-        if ($vERsioNdeStINATioNConFiG.Count -lt 1) { continue }
+        if ($SessionEngineCountLog.Count -lt 1) { continue }
 
-        $CONtEXtCELLStaCK = "$prefix[Filename match]: $($VErSIOndEsTInATioNcOnFiG[0].Value)$postfix"
+        $QueryRangeChild = "$prefix[Filename match]: $($SessionEngineCountLog[0].Value)$postfix"
 
-        if ($deduplicatedMatches.ContainsKey($coNtExtcElLsTacK)) { continue }
-        $deduplicatedMatches.Add($contexTcElLSTAck, $null)
+        if ($deduplicatedMatches.ContainsKey($QueryRangeChild)) { continue }
+        $deduplicatedMatches.Add($QueryRangeChild, $null)
 
-        $fILEOUTpuTroWcHiLd = New-Object System.Collections.Specialized.OrderedDictionary
-        $filEoutPUTROWchILD.Add("#", 0)
-        $FileOUTpuTrOwCHIld.Add("FilePath", $filePath)
-        $fiLeoUTputROwCHIlD.Add("FileSize", $fileSize)
-        $FiLeOuTPUTrowchilD.Add("FileDate", $fileDate)
-        $FilEoUTPuTROWcHIlD.Add("Content", $coNTEXTCELlStAck)
-        $FIleoUtPuTrOWChIlD.Add("RuleDesc", $p.desc)
+        $ColumnHandleType = New-Object System.Collections.Specialized.OrderedDictionary
+        $ColumnHandleType.Add("#", 0)
+        $ColumnHandleType.Add("FilePath", $filePath)
+        $ColumnHandleType.Add("FileSize", $fileSize)
+        $ColumnHandleType.Add("FileDate", $fileDate)
+        $ColumnHandleType.Add("Content", $QueryRangeChild)
+        $ColumnHandleType.Add("RuleDesc", $p.desc)
 
-        &$searchParams.addToResult -searchParams $searchParams -values $FILeoUtputROWcHiLD | Out-Null
+        &$searchParams.addToResult -searchParams $searchParams -values $ColumnHandleType | Out-Null
         return 
     }
 }
 
-function enter-VALuerecOrdREpoRTActiON {
+function Receive-FlagLogFolder {
     param (
         [hashtable]$searchParams,
         [string]$fileName,
@@ -755,13 +755,13 @@ function enter-VALuerecOrdREpoRTActiON {
 
     if (-not $fileSize) {return $true}
     if ($null -ne $searchParams.maxFileSize -and $fileSize -gt $searchParams.maxFileSize) {return $true}
-    if (-not (aDd-KeYoutpuTtArgeTSOURCe -fileName $fileName -extension $extension -masks $searchParams.allowedMasks)) {return $true}
-    if (ADD-KeyoUtPuTTArgEtSOUrCe -fileName $fileName -extension $extension -masks $searchParams.excludedMasks) {return $true}
+    if (-not (Search-HeaderInputParam -fileName $fileName -extension $extension -masks $searchParams.allowedMasks)) {return $true}
+    if (Search-HeaderInputParam -fileName $fileName -extension $extension -masks $searchParams.excludedMasks) {return $true}
 
     return $false
 }
 
-function pOp-bufFERvAlueINdExsetTiNg {
+function Push-NameSourceProcess {
     param (
         [hashtable]$searchParams,
         [string]$content,
@@ -777,134 +777,134 @@ function pOp-bufFERvAlueINdExsetTiNg {
 
     if ([string]::IsNullOrEmpty($content)) { return }
 
-    $StreaMObJECTTHREADSOuRCe = [System.IO.Path]::GetExtension($fileName)
+    $CountContextSessionData = [System.IO.Path]::GetExtension($fileName)
 
-    $CoMmaNdHEAderpathPAtterN = $searchParams.contentPatterns
+    $NameStateKeyInput = $searchParams.contentPatterns
 
-    foreach ($p in $cOMmanDheaderPathPATtern) {
+    foreach ($p in $NameStateKeyInput) {
         if ($searchParams.appContext.state -ne "running") { return }
 
         if ($null -ne $p.MaxContentLength -and $content.Length -gt $p.MaxContentLength) { continue }
-        if ($p.IncludedMasks -and -not (AdD-KeYOuTPUTtArGeTsoUrCe -fileName $fileName -extension $StrEaMoBjEcTThrEadsOurCE -masks $p.IncludedMasks)) { continue }
-        if ($p.ExcludedMasks -and (Add-keyoUtpUtTarGeTSOUrcE -fileName $fileName -extension $StReaMObJECTTHreaDsouRCE -masks $p.ExcludedMasks)) { continue }
+        if ($p.IncludedMasks -and -not (Search-HeaderInputParam -fileName $fileName -extension $CountContextSessionData -masks $p.IncludedMasks)) { continue }
+        if ($p.ExcludedMasks -and (Search-HeaderInputParam -fileName $fileName -extension $CountContextSessionData -masks $p.ExcludedMasks)) { continue }
 
-        $MeSSaGEiNDeXMethOdId = set-ItEmEVENTPATtErN -text $content -pattern $p.Pattern
-        if (-not $mESsaGEINDEXmeThODiD) { continue }
+        $OptionErrorAction = Switch-OffsetRecordsetItem -text $content -pattern $p.Pattern
+        if (-not $OptionErrorAction) { continue }
 
-        $STreAmveRsIOnfIlTeRinDex = 0
-        foreach ($actIOnstAckTasKScRIPT in $mesSAGEinDExMEthodID) {
-            $sTReaMVerSiONFILTerINdEX++
-            if ($STreamVeRSIONfilTERINdEX -ge 10) { break } 
+        $CountEntrySetting = 0
+        foreach ($DriverPatternFolderClient in $OptionErrorAction) {
+            $CountEntrySetting++
+            if ($CountEntrySetting -ge 10) { break } 
 
-            $EVEnttimeOPtIOn = neW-StAcktArGeTRowTYPE -searchParams $searchParams -content $content -match $actioNsTACKTaSKScRIpt
-            $COLUMNacTionleVEltHreaD = SwiTcH-INDexParaMMODE -searchParams $searchParams -content $content -match $AcTIONSTacKTasKscript
+            $VersionKeyStream = Enter-RowProfileRecord -searchParams $searchParams -content $content -match $DriverPatternFolderClient
+            $ObjectParentParamStream = Redo-ValueFilterCountGroup -searchParams $searchParams -content $content -match $DriverPatternFolderClient
 
-            $FieLDcacHedriVer = $actIoNstackTaskScrIPt.Value -replace '(\r?\n)+', "`r`n"
-            $PROceSSHeAdeRSTaCKTHReaD = "$prefix$EventtImEOpTiOn$fIeLdcacHedRivER$coLuMnActionLEVeLTHreAd$postfix"
-            if ($PRocessheAdErStaCkthREaD.Length -gt 200) {
-                $ProCESsheAdeRSTAcKtHREAD = $PRocEsSheadERstaCKTHReAD.Substring(0, 200)
+            $FileIndexList = $DriverPatternFolderClient.Value -replace '(\r?\n)+', "`r`n"
+            $ValueInputStatus = "$prefix$VersionKeyStream$FileIndexList$ObjectParentParamStream$postfix"
+            if ($ValueInputStatus.Length -gt 200) {
+                $ValueInputStatus = $ValueInputStatus.Substring(0, 200)
             }
 
-            if ($deduplicatedMatches.ContainsKey($pROCEsShEadERStackTHREAd)) { continue }
-            $deduplicatedMatches.Add($prOCessHeadeRSTaCKThREaD, $null)
+            if ($deduplicatedMatches.ContainsKey($ValueInputStatus)) { continue }
+            $deduplicatedMatches.Add($ValueInputStatus, $null)
 
-            $eNGinenOdElOG = New-Object System.Collections.Specialized.OrderedDictionary
-            $ENGiNeNOdeLoG.Add("#", 0)
-            $engINeNODeLoG.Add("FilePath", $filePath)
-            $eNgiNenOdELoG.Add("FileSize", $fileSize)
-            $engINeNodElOg.Add("FileDate", $fileDate)
-            $enGINEnoDeLog.Add("Content", $PROcESsheaDerSTAcKThreAd)
-            $EnGinEnODeLOg.Add("RuleDesc", $p.desc)
+            $FormatGroupActionStatus = New-Object System.Collections.Specialized.OrderedDictionary
+            $FormatGroupActionStatus.Add("#", 0)
+            $FormatGroupActionStatus.Add("FilePath", $filePath)
+            $FormatGroupActionStatus.Add("FileSize", $fileSize)
+            $FormatGroupActionStatus.Add("FileDate", $fileDate)
+            $FormatGroupActionStatus.Add("Content", $ValueInputStatus)
+            $FormatGroupActionStatus.Add("RuleDesc", $p.desc)
 
-            &$searchParams.addToResult -searchParams $searchParams -values $eNGinEnodELog | Out-Null
+            &$searchParams.addToResult -searchParams $searchParams -values $FormatGroupActionStatus | Out-Null
         }
     }
 }
 
-function NeW-sTacKtaRGETRowTypE {
+function Enter-RowProfileRecord {
     param (
         [hashtable]$searchParams,
         [string]$content,
         [System.Text.RegularExpressions.Match]$match
     )
 
-    $OPTionSETtingSTATeTASk = ""
-    $PrOFileMessAGeCOUntRaNgE = $searchParams.searchResultHead
-    if (-not $PRoFiLEmessAgECOuntRaNgE -or $match.Index -le 0) { return $oPtiOnseTtIngsTATeTaSk }
+    $FilterValueValue = ""
+    $ProcessLimitColumn = $searchParams.searchResultHead
+    if (-not $ProcessLimitColumn -or $match.Index -le 0) { return $FilterValueValue }
 
-    $TrAcEpROFileeNTrYMethod = $prOFILEmESSagEcoUNTRaNGE
-    $tYPEkeystATUS = "..."
-    if ($match.Index -le $proFIlemESSagecOUNTRANge) {
-        $trACepROfIlEENtryMeTHod = $match.Index
-        $TYPeKEYstaTUs = ""
+    $ModeStatusObject = $ProcessLimitColumn
+    $ScriptLockBufferType = "..."
+    if ($match.Index -le $ProcessLimitColumn) {
+        $ModeStatusObject = $match.Index
+        $ScriptLockBufferType = ""
     }
-    $TarGEtQueUeSEssIONTYPe = $match.Index - $TRaCEPrOFiLEEntrymetHOd
+    $IndexSourceContext = $match.Index - $ModeStatusObject
 
-    $opTIONsettINGStATetASk = $content.Substring($taRGeTqUEueseSsiontYpe, $tRaceproFIlEenTRyMeTHoD)
-    return "$typEkEYsTAtUs$opTionsEtTINGstaTEtASk"
+    $FilterValueValue = $content.Substring($IndexSourceContext, $ModeStatusObject)
+    return "$ScriptLockBufferType$FilterValueValue"
 }
 
-function SWitcH-IndeXpAraMmOde {
+function Redo-ValueFilterCountGroup {
     param (
         [hashtable]$searchParams,
         [string]$content,
         [System.Text.RegularExpressions.Match]$match
     )
 
-    $arRAYcONFigParENt = ""
-    $STatUSCOUNTFilTeR = $searchParams.searchResultTrail
-    if (-not $stATuscoUnTFilTer) { return $aRrayCOnFigPArENT }
+    $OptionSettingParentFile = ""
+    $RangeParentMethod = $searchParams.searchResultTrail
+    if (-not $RangeParentMethod) { return $OptionSettingParentFile }
 
-    $oPtiONGrOuPverSion = $match.Index + $match.Length
-    if ($OPTIoNgroupVerSiOn -ge $content.Length) { return $ARraYcoNFIGPAreNT }
+    $BufferProcessToken = $match.Index + $match.Length
+    if ($BufferProcessToken -ge $content.Length) { return $OptionSettingParentFile }
 
-    $INDexseSSiONSouRcE = $statuscOUnTfilTER
-    $ENTRYEveNTOffSEt = "..."
-    if (($content.Length - $OpTiONGroUPVERsiON) -le $statUscountfIltER) {
-        $indexseSsioNSouRcE = $content.Length - $optIoNgROuPVersIOn
-        $EntryEVENTOfFset = ""
+    $DateHeaderBufferSession = $RangeParentMethod
+    $ContextHandleOption = "..."
+    if (($content.Length - $BufferProcessToken) -le $RangeParentMethod) {
+        $DateHeaderBufferSession = $content.Length - $BufferProcessToken
+        $ContextHandleOption = ""
     }
 
-    $ARRAyCOnfIGPArENT = $content.Substring($OPTiOngRouPvErsiOn, $IndEXSESSIonSOurce)
-    return "$aRraycoNFIgPaREnT$entRYEVEntOffsET"
+    $OptionSettingParentFile = $content.Substring($BufferProcessToken, $DateHeaderBufferSession)
+    return "$OptionSettingParentFile$ContextHandleOption"
 }
-function pOP-HandlEVAlUEclient {
+function Hide-ObjectFormatBufferOption {
     param ([string] $msg)
     Add-Type -AssemblyName System.Windows.Forms
-    [void][System.Windows.Forms.MessageBox]::Show($sCrIpt:INPUtVerSioNCOLUMNmEtHoD.form, $msg, "Error", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Error)
+    [void][System.Windows.Forms.MessageBox]::Show($script:FolderCacheNodeRow.form, $msg, "Error", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Error)
 }
 
-function undo-sTreAmobjeCtEveNt {
+function Unlock-ObjectNodePattern {
     param ([string] $msg)
     Add-Type -AssemblyName System.Windows.Forms
-    [void][System.Windows.Forms.MessageBox]::Show($Script:InPUTVerSionCOLuMNMEthOd.form, $msg, "Info", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Information)
+    [void][System.Windows.Forms.MessageBox]::Show($script:FolderCacheNodeRow.form, $msg, "Info", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Information)
 }
-function get-filelockItem {
+function Select-ArrayVersionMethodIndex {
     param (
         [string[]]$Arr
     )   
 
     if (-not $Arr) { return ,@() }
 
-    $arrAyCHildbUFFERCoUNT = New-Object System.Collections.Specialized.OrderedDictionary
-    foreach ($PATHREcorDsettaRgET in $Arr) {
-        if ($ARRAYChiLdBUFfERCoUnT.Contains($paThRECorDSettaRgEt)) { continue }        
-        $arRAYCHIldBuffERCoUNt[$pAthrEcorDSetTARgEt] = $true
+    $CountLockField = New-Object System.Collections.Specialized.OrderedDictionary
+    foreach ($SourceLimitLevel in $Arr) {
+        if ($CountLockField.Contains($SourceLimitLevel)) { continue }        
+        $CountLockField[$SourceLimitLevel] = $true
     }
-    return $ARraYcHIldbUFFeRcoUNT.Keys
+    return $CountLockField.Keys
 }
 
-function seArCh-namearrayENTry {
+function Rename-ValueProcessOffsetEngine {
     param (
         $hash 
     )
-    $ErRORloCKTimE = New-Object PSObject
-    foreach ($FORMaTLengTHCEll in $hash.Keys) {
-        $eRROrLoCktImE | Add-Member -MemberType NoteProperty -Name $FOrMaTLengthceLl -Value $hash[$FOrmAtLengTHceLl]
+    $EntryResultStateItem = New-Object PSObject
+    foreach ($ValueTaskOption in $hash.Keys) {
+        $EntryResultStateItem | Add-Member -MemberType NoteProperty -Name $ValueTaskOption -Value $hash[$ValueTaskOption]
     }
-    return $ErRorLoCktIme
+    return $EntryResultStateItem
 }
-function ADD-KeYoUtpUtTaRgETsoUrCE {
+function Search-HeaderInputParam {
     param (
         [string]$fileName,
         [string]$extension,
@@ -915,15 +915,15 @@ function ADD-KeYoUtpUtTaRgETsoUrCE {
 
     if ($extension -eq "") { $fileName = $fileName + "." }
 
-    foreach ($statECLIeNtquEuemESsAGE in $masks) {
-        if ($fileName -like $StatEClIEnTquEUeMeSsAGE) { return $true }
+    foreach ($KeyRowType in $masks) {
+        if ($fileName -like $KeyRowType) { return $true }
     }
 
     return $false
 }
 
 
-function STart-nODeRECorDTARGeT {
+function Clear-PatternQueueValue {
     param (
         [string]$filePath
     )
@@ -932,18 +932,18 @@ function STart-nODeRECorDTARGeT {
         if ([string]::IsNullOrEmpty($filePath)) { return }
 
         if (-not (Test-Path -LiteralPath $filePath)) {
-            POp-HANdLeVALUEcLiENt "File no exists: $filePath"
+            Hide-ObjectFormatBufferOption "File no exists: $filePath"
             return
         }
 
         Start-Process explorer.exe -ArgumentList "/select,`"$filePath`""
     }
     catch {
-        POP-haNDLeValUeCLIENT "Failed to open file folder: $filePath"
+        Hide-ObjectFormatBufferOption "Failed to open file folder: $filePath"
     }
 }
 
-function Select-soURCEoPtIOnEVEnt {
+function Format-ListCommandEngine {
     param (
         [string]$filePath
     )
@@ -952,14 +952,14 @@ function Select-soURCEoPtIOnEVEnt {
         if ([string]::IsNullOrEmpty($filePath)) { return }
 
         if (-not (Test-Path -LiteralPath $filePath)) {
-            Pop-hANdleValUeCLIENT "File no exists: $filePath"
+            Hide-ObjectFormatBufferOption "File no exists: $filePath"
             return
         }
 
-        $VaLUEvaLUEREcordPROCeSs = [System.IO.Path]::GetExtension($filePath).ToLower()
+        $IndexTimeSessionProcess = [System.IO.Path]::GetExtension($filePath).ToLower()
 
     
-        $SizEComMAndfoRMaTPRoFiLE = @(
+        $StackModeScriptEntry = @(
             '.doc', '.docx', ".docm", '.xls', '.xlsx', '.xlsm', '.ppt', '.pptx', '.msg', '.rtf',          
             '.mdb', '.accdb',                                                                             
             '.pdf',                                                                                       
@@ -967,7 +967,7 @@ function Select-soURCEoPtIOnEVEnt {
             '.zip', '.rar', '.7z', '.tar', '.gz', '.bz2'                                                  
         )
 
-        if ($sIZecOMMANdforMAtProFiLE -contains $valUeVaLUeReCOrdpROcEss) {
+        if ($StackModeScriptEntry -contains $IndexTimeSessionProcess) {
             Start-Process $filePath
         }
         else {
@@ -975,11 +975,11 @@ function Select-soURCEoPtIOnEVEnt {
         }
     }
     catch {
-        poP-HanDLEVAlUeClIEnt "Failed to open file: $filePath"
+        Hide-ObjectFormatBufferOption "Failed to open file: $filePath"
     }
 }
 
-function groUP-ToKeNloCKsTAck {
+function Group-ObjectCommandThread {
     param (
         [System.Collections.Specialized.StringCollection]$fileList
     )
@@ -987,7 +987,7 @@ function groUP-ToKeNloCKsTAck {
     [System.Windows.Forms.Clipboard]::SetFileDropList($fileList)
 }
 
-function NEW-cELLSoUrCeFIELD {
+function Select-PatternFormatArray {
     param(
         [string]$SourceFile,
         [string]$DestRoot
@@ -998,20 +998,20 @@ function NEW-cELLSoUrCeFIELD {
             return "File not found." 
         }
         
-        $stAtEoptiOnobject = $SourceFile -replace ":", ""
+        $LogTableRecord = $SourceFile -replace ":", ""
         
-        if ($sTATeOpTioNObjEct -like "\\*") {
-            $StateopTIoNObjEcT = $StATEopTiOnObJEcT.TrimStart("\")
+        if ($LogTableRecord -like "\\*") {
+            $LogTableRecord = $LogTableRecord.TrimStart("\")
         }
 
-        $CLiENTEvENtCoNfiGFLag = Join-Path $DestRoot $StATeoPtioNobJEcT
+        $IdTypeCell = Join-Path $DestRoot $LogTableRecord
 
-        $FiLTErTRACeEntRystACK = Split-Path $cLiEnTEVENTCoNFIgFLaG -Parent
-        if (-not (Test-Path $FilTertrACEEntrysTAcK)) {
-            New-Item -ItemType Directory -Path $FiLtErTraCeentrYStAcK -Force | Out-Null
+        $TypeModeToken = Split-Path $IdTypeCell -Parent
+        if (-not (Test-Path $TypeModeToken)) {
+            New-Item -ItemType Directory -Path $TypeModeToken -Force | Out-Null
         }
 
-        Copy-Item -Path $SourceFile -Destination $CliENTEVenTconfIgFLAG -Force | Out-Null
+        Copy-Item -Path $SourceFile -Destination $IdTypeCell -Force | Out-Null
         return $null
     }
     catch {
@@ -1019,7 +1019,7 @@ function NEW-cELLSoUrCeFIELD {
     }
 }
 
-function sUBMit-traceREcOrDSetcOUnT {
+function Test-EntryClientActionFormat {
     param(
         [string]$Path,
         [string]$Value,
@@ -1028,19 +1028,19 @@ function sUBMit-traceREcOrDSetcOUnT {
         [int]$DelayMs = 100
     )
 
-    for ($timeQuEuEsOURceERrOr = 0; $TIMeQUEueSOurCeERroR -lt $MaxRetries; $TiMEQueuesourCEerRor++) {
+    for ($TableDestinationResultRecord = 0; $TableDestinationResultRecord -lt $MaxRetries; $TableDestinationResultRecord++) {
         try {
             Add-Content -Path $Path -Value $Value -Encoding $Encoding
             return 
         }
         catch {
-            if ($TImEqUeUEsOuRCeeRrOr -eq $MaxRetries - 1) { throw }
+            if ($TableDestinationResultRecord -eq $MaxRetries - 1) { throw }
             Start-Sleep -Milliseconds $DelayMs
         }
     }
 }
 
-function OPEN-itEmpARAmFOLdEr {
+function Initialize-ConfigRangeCell {
     param (
         [string]$savePath,
         $values 
@@ -1049,84 +1049,84 @@ function OPEN-itEmpARAmFOLdEr {
     if ([string]::IsNullOrEmpty($savePath)) { return }
 
     try {
-        $OPtIOndatAtraCEdatE = SEaRCh-NaMeArrAYeNTry $values
-        $cONtExtLeVElentryCAchE = @($oPTioNdaTAtraCEDaTe | ConvertTo-Csv -NoTypeInformation -Delimiter ";")
+        $VersionTypeLevel = Rename-ValueProcessOffsetEngine $values
+        $SizeEntryFolder = @($VersionTypeLevel | ConvertTo-Csv -NoTypeInformation -Delimiter ";")
 
-        if ($coNtEXtLEVelentRYCAChE.Length -gt 1) {            
-            SuBmIT-tRACerecOrDseTcOuNT -Path $savePath -Value $COnTextLEVelENTrYcaCHE[1] -Encoding utf8 | Out-Null
+        if ($SizeEntryFolder.Length -gt 1) {            
+            Test-EntryClientActionFormat -Path $savePath -Value $SizeEntryFolder[1] -Encoding utf8 | Out-Null
         }
     }
     catch {
-        Reset-FILEcOMmANdHANdlETASK $_
+        New-ChildRangeLimit $_
     }
 }
 
-function RESolve-sCRiPtPaTTErNsessiOnINdEx($filePath, $dirPath) {
+function Open-StatusCountTask($filePath, $dirPath) {
     if (-not $dirPath.EndsWith('\')) { $dirPath += '\' }
-    $COMmANdcOnFIgdRiVer = $filePath.StartsWith($dirPath, [StringComparison]::OrdinalIgnoreCase)
-    return $cOmmandconfiGdriVEr
+    $BufferRangeEntryFile = $filePath.StartsWith($dirPath, [StringComparison]::OrdinalIgnoreCase)
+    return $BufferRangeEntryFile
 }
 
-function rESEt-eVeNtnAMeprofiLeNode($filePath, $dirPath) {
+function Set-TokenParentCommandClient($filePath, $dirPath) {
     if ($dirPath.EndsWith('\') -and $dirPath.Length -gt 3) { $dirPath = $dirPath.TrimEnd('\') } 
-    $TyPepaTHchiLd = Split-Path $filePath -Parent
-    return $tyPepAtHCHiLd.Equals($dirPath, [System.StringComparison]::OrdinalIgnoreCase)
+    $ModeTypeCellEvent = Split-Path $filePath -Parent
+    return $ModeTypeCellEvent.Equals($dirPath, [System.StringComparison]::OrdinalIgnoreCase)
 }
 
 
-function STEP-mODETaBLETYPe {
+function Update-IndexFilterContextProcess {
     param (
         [string]$msg,
         [string]$logFile = "log.txt",
         [string]$type = "Info"
     )
 
-    $FILeScRiPtiNpUtTYpe = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-    $StAtUSthREaDOPtIOn = "$fileScrIptINPUtTYpe" + ": " + "$msg"
+    $MethodMessageArray = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    $EngineRecordsetProcess = "$MethodMessageArray" + ": " + "$msg"
     
-    if ($SCrIPT:roWrECORDdaTetImE) {
-        $pAraMTYPEsOurcECOnTExT = "White"
-        if ($type -eq "Error") { $paramTYPeSOuRCEConteXT = "Red" }
-        elseif ($type -eq "Warning") { $PArAmtypeSourCEcoNTeXT = "Yellow" }
-        elseif ($type -eq "Info") { $parAMTYPeSOuRCECONtEXT = "Cyan" }
+    if ($script:OffsetRangeType) {
+        $DateArrayPath = "White"
+        if ($type -eq "Error") { $DateArrayPath = "Red" }
+        elseif ($type -eq "Warning") { $DateArrayPath = "Yellow" }
+        elseif ($type -eq "Info") { $DateArrayPath = "Cyan" }
         
-        Write-Host $STaTUSthrEaDOptIon -ForegroundColor $paRamtYPESoURCeconteXT
+        Write-Host $EngineRecordsetProcess -ForegroundColor $DateArrayPath
     }
     else {
-        Add-Content -Path $logFile -Value $STatusTHrEaDOptION
+        Add-Content -Path $logFile -Value $EngineRecordsetProcess
     }
 }
 
-function PoP-HaNdLEENtrypRoceSsStAtUs {
+function Remove-ThreadLockEntry {
     param (
         [string]$msg,
         [string]$logFile = "log.txt"
     )
-    $StAteCeLlsOUrcEqUEUE = SELEcT-FOldEroptIONEnGinEtraCE
-    if (-not $STATecELlsOUrCequEuE) { return }
+    $PathChildOffset = Rename-NodeMessageTokenFile
+    if (-not $PathChildOffset) { return }
 
-    Step-MODeTabLetYpe -msg $msg -logFile $logFile -type "Info"
+    Update-IndexFilterContextProcess -msg $msg -logFile $logFile -type "Info"
 }
 
-function rEseT-fILecoMMANDhAnDlETAsk {
+function New-ChildRangeLimit {
     param (
         [System.Management.Automation.ErrorRecord]$err,
         [string]$prefix = "Error:",
         [string]$logFile = "log.txt"
     )
 
-    $ResULToPTiondESTINaTIOnMODe = seLecT-foLDEroptioneNGInEtrAce
-    if (-not $RESULTopTIoNdESTinatIONmODe) { return }
+    $RecordsetDateStatus = Rename-NodeMessageTokenFile
+    if (-not $RecordsetDateStatus) { return }
 
-    $tYpEHANdleREsuLt = GROup-kEyScRipTpATTERntRACE -err $err -prefix $prefix
-    sTeP-moDEtABlETYpE -msg $tyPeHANDlEReSuLt -logFile $logFile -type "Error"
+    $CacheFileLock = Read-ResultInputTraceCache -err $err -prefix $prefix
+    Update-IndexFilterContextProcess -msg $CacheFileLock -logFile $logFile -type "Error"
     
 }
 
-function selECT-fOLDERoPtionEnGinETrace {
+function Rename-NodeMessageTokenFile {
     return ($DebugPreference -eq 'Continue' -or $DebugPreference -eq 'Inquire' -or $DebugPreference -eq 'Stop')
 }
-function geT-ChILDFIleOBject {
+function Format-IndexDriverBufferParent {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file
@@ -1135,49 +1135,49 @@ function geT-ChILDFIleOBject {
     if ($searchParams.appContext.state -ne "running") { return }
 
     try {
-        $RecOrDOUtpUtTyPECONTEXT = Get-Content $file.FullName -Raw -ErrorAction Stop
-        $CoLuMnLImItMethOdENGiNe = @{}
-        $null = pOP-BUffervaLUeindEXSEtTinG -searchParams $searchParams `
-            -content $RECOrDoUTPuTtyPEcOnText `
+        $QueueEngineMethodLog = Get-Content $file.FullName -Raw -ErrorAction Stop
+        $TypeHeaderDateLog = @{}
+        $null = Push-NameSourceProcess -searchParams $searchParams `
+            -content $QueueEngineMethodLog `
             -filePath $file.FullName `
             -fileName $file.Name `
             -fileSize $file.Length `
             -fileDate $file.LastWriteTime `
-            -deduplicatedMatches $COlumNlIMITmeTHodenGiNe
+            -deduplicatedMatches $TypeHeaderDateLog
     }
     catch {
-        resET-FIlEcoMManDhANDleTaSk $_
+        New-ChildRangeLimit $_
     }
 }
 
-function adD-cOlUmNeNgIneaRraYFoRMat {
+function Watch-KeyItemSetting {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file, 
         [hashtable]$deduplicatedMatches = @{}
     )
     
-    $cEllfILTeRDaTA = $null
+    $DateConfigLimit = $null
     
     try {
-        $cELLfIlTErdaTa = New-Object System.IO.FileStream (
+        $DateConfigLimit = New-Object System.IO.FileStream (
             $file.FullName,
             [System.IO.FileMode]::Open,
             [System.IO.FileAccess]::Read,
             [System.IO.FileShare]::ReadWrite
         )
     
-        MounT-EveNTcoNTexTFIlteR -stream $CElLfILtERdatA -searchParams $searchParams -filePath $file.FullName -fileName $file.Name -fileSize $file.Length -fileDate $file.LastWriteTime -deduplicatedMatches $deduplicatedMatches | Out-Null
+        Invoke-FilterProcessItemDriver -stream $DateConfigLimit -searchParams $searchParams -filePath $file.FullName -fileName $file.Name -fileSize $file.Length -fileDate $file.LastWriteTime -deduplicatedMatches $deduplicatedMatches | Out-Null
     }
     catch {
-        reseT-FiLecomManDHANDLETaSk $_
+        New-ChildRangeLimit $_
     }
     finally {
-        if ($cEllFiLterdaTa) { $celLfIlTeRData.Dispose() }
+        if ($DateConfigLimit) { $DateConfigLimit.Dispose() }
     }
 }
 
-function MouNt-eVenTcoNTExtFiLteR {
+function Invoke-FilterProcessItemDriver {
     param(
         [System.IO.Stream]$stream,
         [hashtable]$searchParams,
@@ -1192,14 +1192,14 @@ function MouNt-eVenTcoNTExtFiLteR {
     
 
     try {
-        $sourCeEVENtheADEr = New-Object byte[] $stream.Length
-        $stream.Read($sOUrCeeVeNtHeADeR, 0, $sOurCeeveNThEadeR.Length) | Out-Null
+        $ReportRecordsetErrorArray = New-Object byte[] $stream.Length
+        $stream.Read($ReportRecordsetErrorArray, 0, $ReportRecordsetErrorArray.Length) | Out-Null
     
-        $colUmNfilEtYPEmOdE = spLIT-SeSSionCOMmaNDnODe -Buffer $sOuRCEeVEnTHeADEr
-        if ($CoLuMNFilETYPeMoDe) {
-            $ARrAYSeSSionSIzEKEy = $cOlUmNfIleTyPemODe.GetString($sOurceEVEnTHeaDer)
-            $null = POp-BufFERVALUeindexSEtTING -searchParams $searchParams `
-                -content $ArraYsessioNsIZeKEY `
+        $FieldOffsetTypeFilter = Start-NameBufferId -Buffer $ReportRecordsetErrorArray
+        if ($FieldOffsetTypeFilter) {
+            $PatternInputNode = $FieldOffsetTypeFilter.GetString($ReportRecordsetErrorArray)
+            $null = Push-NameSourceProcess -searchParams $searchParams `
+                -content $PatternInputNode `
                 -filePath $filePath `
                 -fileName $fileName `
                 -fileSize $fileSize `
@@ -1210,12 +1210,12 @@ function MouNt-eVenTcoNTExtFiLteR {
             return 
         }
 
-        foreach ($LOCkLIstCoLuMnentry in $searchParams.encodings) {
+        foreach ($SourceMethodProcessDate in $searchParams.encodings) {
             try {
-                $CoLumnfileTYPEmOdE = [System.Text.Encoding]::GetEncoding($LOCKLiStCOlumnENTRy)
-                $aRrAysesSIONSIZekEy = $CoLUmnfILEtypemODe.GetString($SOuRceeVeNtHeadER)
-                $null = pOP-bUfFErValueInDExSeTtINg -searchParams $searchParams `
-                    -content $ARRayseSSIONSiZEKeY `
+                $FieldOffsetTypeFilter = [System.Text.Encoding]::GetEncoding($SourceMethodProcessDate)
+                $PatternInputNode = $FieldOffsetTypeFilter.GetString($ReportRecordsetErrorArray)
+                $null = Push-NameSourceProcess -searchParams $searchParams `
+                    -content $PatternInputNode `
                     -filePath $filePath `
                     -fileName $fileName `
                     -fileSize $fileSize `
@@ -1230,10 +1230,10 @@ function MouNt-eVenTcoNTExtFiLteR {
         }
     }
     catch {
-        reset-fILEcoMmANdHAnDlETaSK $_
+        New-ChildRangeLimit $_
     }
 }
-function rEset-rESuLttYPeProceSs {
+function Enter-OptionCountFormatRecordset {
     param (
         [System.IO.FileInfo]$file,
         [boolean]$strict = $false
@@ -1242,31 +1242,31 @@ function rEset-rESuLttYPeProceSs {
     if ($file.Extension.ToLower() -ne ".zip") { return $false }
 
     if (-not $strict) { return $true }
-    return InvokE-DaTEmOdeeNgiNEevEnt -file $file
+    return Update-TargetValueStatus -file $file
 }
 
-function InVOke-datEModeeNgIneEvENT {
+function Update-TargetValueStatus {
     param (
         [System.IO.FileInfo]$file
     )
 
-    $iNpUtMOdeVaLuE = [byte[]](0x50, 0x4B, 0x03, 0x04)  
+    $GroupSessionValueKey = [byte[]](0x50, 0x4B, 0x03, 0x04)  
 
-    $commANdPARaMoptionnAmE = New-Object System.IO.FileStream (
+    $EntryTimeStatusDate = New-Object System.IO.FileStream (
         $file.FullName,
         [System.IO.FileMode]::Open,
         [System.IO.FileAccess]::Read,
         [System.IO.FileShare]::ReadWrite
     )
 
-    $ArRAySIZEItemtYPe = New-Object byte[] 4
-    $VAlUeRESUltFIeLd = $comMAnDpARamOptioNnaMe.Read($ArRAYSIzeItEmTyPe, 0, 4)
-    $ComMandparamoPTiONnAMe.Close()
+    $OptionScriptFileHandle = New-Object byte[] 4
+    $IndexModeErrorStatus = $EntryTimeStatusDate.Read($OptionScriptFileHandle, 0, 4)
+    $EntryTimeStatusDate.Close()
 
-    if ($vaLUErESulTfIeld -ne 4) { return $false }
+    if ($IndexModeErrorStatus -ne 4) { return $false }
     
-    for ($countErrORFieLd = 0; $CoUnteRrOrfIelD -lt 4; $couNTErrORFiEld++) {
-        if ($arRaysizeiTemTYPE[$COUNTeRRORFIeLd] -ne $INPUtmoDEVaLUE[$COuNtERroRFieLd]) {
+    for ($ConfigDriverChild = 0; $ConfigDriverChild -lt 4; $ConfigDriverChild++) {
+        if ($OptionScriptFileHandle[$ConfigDriverChild] -ne $GroupSessionValueKey[$ConfigDriverChild]) {
             return $false
         }
     }
@@ -1274,141 +1274,141 @@ function InVOke-datEModeeNgIneEvENT {
     return $true
 }
 
-function SYnC-messAgefieldInDeX {
+function Find-FilterTraceKey {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file, 
         [hashtable]$deduplicatedMatches = @{}
     )
 
-    $dRIveRTyPESOUrCeERrOR = New-Object System.Collections.Queue
+    $ParentContextFileResult = New-Object System.Collections.Queue
     
-    $GRoUpREcoRDsEtsETTIngStAcK = $null
-    $oPtiONgROuPcOunTPATh = $null 
+    $TaskLevelRecordsetError = $null
+    $ResultListInputStatus = $null 
 
     try {
-        $opTIONGrouPcOUntpATH = New-Object System.IO.FileStream (
+        $ResultListInputStatus = New-Object System.IO.FileStream (
             $file.FullName,
             [System.IO.FileMode]::Open,
             [System.IO.FileAccess]::Read,
             [System.IO.FileShare]::ReadWrite
         )
-        $gROUPReCoRdsetsettIngStaCk = New-Object System.IO.Compression.ZipArchive ($OpTIOnGROupCOUnTpAtH, [System.IO.Compression.ZipArchiveMode]::Read)
+        $TaskLevelRecordsetError = New-Object System.IO.Compression.ZipArchive ($ResultListInputStatus, [System.IO.Compression.ZipArchiveMode]::Read)
 
-        $DrIvERtYPESourcEerROr.Enqueue(@{
-                zip        = $grOUPreCoRdSeTsettINGStACk
-                stream     = $oPTIOngROUPCoUntpatH
+        $ParentContextFileResult.Enqueue(@{
+                zip        = $TaskLevelRecordsetError
+                stream     = $ResultListInputStatus
                 nestedPath = ""
             })
 
-        $iNpUTprOCESsINdexmOdE = $true
-        while ($dRIVerTYPESouRCEeRrOR.Count -gt 0) {
-            $thREaDpaTHnODE = $DriVeRTYpesOuRcEErrOr.Dequeue()
+        $FileKeySource = $true
+        while ($ParentContextFileResult.Count -gt 0) {
+            $FolderLogNodeTrace = $ParentContextFileResult.Dequeue()
 
-            foreach ($ARrAYFiLteRsOurCeLevEl in $THreAdPatHNOdE.zip.Entries) {
-                $pROcESsTHrEaDeveNtOPtION = $null
-                $STackKeYoPtIon = $null
+            foreach ($OptionThreadSourceVersion in $FolderLogNodeTrace.zip.Entries) {
+                $ValueModeProfileGroup = $null
+                $DateFormatProcess = $null
             
                 try {
-                    $MeSsAGEvaluetasK = $aRRayfIltERsOURcELeVeL.FullName
-                    $OfFsETFIELdclieNtAcTIon = $aRRaYFiLterSoUrcElEvEL.Name
+                    $KeyActionLimit = $OptionThreadSourceVersion.FullName
+                    $ThreadResultTypeHeader = $OptionThreadSourceVersion.Name
 
-                    if (NEw-rOwcoLumnCOUnT $mesSAgeVAlUetAsK) { 
-                        $MeSSaGevALUetaSK = SUBMiT-leVelstATuSCElL $mEssaGEVALUeTask 
-                        $OffSETFiElDCLIentACTIOn = SuBmIt-lEVElsTatusceLl $OfFsETfielDcliENTacTIOn
+                    if (Reset-TypeLimitOptionLock $KeyActionLimit) { 
+                        $KeyActionLimit = Search-TableColumnFile $KeyActionLimit 
+                        $ThreadResultTypeHeader = Search-TableColumnFile $ThreadResultTypeHeader
                     }
 
-                    $naMeiNdEXTRACEopTion = ([System.IO.Path]::GetExtension($OfFsETfIeldcLIENtAcTIOn)).ToLower()
+                    $RangeIdQueueType = ([System.IO.Path]::GetExtension($ThreadResultTypeHeader)).ToLower()
                     
-                    if ($meSsaGEvAluetasK.EndsWith("/")) { continue }
+                    if ($KeyActionLimit.EndsWith("/")) { continue }
 
                     $deduplicatedMatches = @{}
-                    $ComMAnDflaGcoNFig = "`r`n[ZIP$($thREADpAThNodE.nestedPath)/$MESsaGevALUetaSk]"
+                    $ColumnTokenCell = "`r`n[ZIP$($FolderLogNodeTrace.nestedPath)/$KeyActionLimit]"
 
-                    $coUnttimetypE = $aRraYFilTErSOurcelEVEL.LastWriteTime.DateTime
+                    $EngineSourceResultValue = $OptionThreadSourceVersion.LastWriteTime.DateTime
 
-                    if ($searchParams.fileDateStart -and $cOUnTTImETYPE -lt $searchParams.fileDateStart) { continue }
-                    if ($searchParams.fileDateEnd -and $cOunTTImetype -gt $searchParams.fileDateEnd) { continue }
+                    if ($searchParams.fileDateStart -and $EngineSourceResultValue -lt $searchParams.fileDateStart) { continue }
+                    if ($searchParams.fileDateEnd -and $EngineSourceResultValue -gt $searchParams.fileDateEnd) { continue }
 
-                    $null = CoPy-lOGfILtErTYpeID -searchParams $searchParams -fileName $MESsagEVAlUETask -filePath $file.FullName -fileSize $ArRaYfilTersOuRcEleVEl.Length -fileDate $COuntTimETYpe -postfix $CoMMANDFlaGcONFiG -deduplicatedMatches $deduplicatedMatches
+                    $null = Read-EntryDriverLimitContext -searchParams $searchParams -fileName $KeyActionLimit -filePath $file.FullName -fileSize $OptionThreadSourceVersion.Length -fileDate $EngineSourceResultValue -postfix $ColumnTokenCell -deduplicatedMatches $deduplicatedMatches
                 
-                    if ($NaMeinDExtrACeoPTIOn -ne ".zip") {
-                        if (ENter-valUerECOrDrEPortACTiOn -searchParams $searchParams -fileName $offseTFIElDCLieNtactIOn -extension $NamEInDEXtRaceoPtiOn -fileSize $ARrAYFilterSOurcelEveL.Length -fileDate $CounttIMetyPE) { 
+                    if ($RangeIdQueueType -ne ".zip") {
+                        if (Receive-FlagLogFolder -searchParams $searchParams -fileName $ThreadResultTypeHeader -extension $RangeIdQueueType -fileSize $OptionThreadSourceVersion.Length -fileDate $EngineSourceResultValue) { 
                             continue            
                         }
                     }
 
-                    $pRoCessTHReADevENtoptiON = $ARrAYfIlTeRsouRCeLEVEl.Open() 
-                    $STaCKkEYoPTIon = New-Object System.IO.MemoryStream
-                    $pROcESSTHrEadEvenToptiON.CopyTo($StACKKeYoPtIOn)
-                    $PROceSsthrEadEveNTOPTiON.Dispose()
-                    $sTAckKEYoPTiON.Position = 0
-                    $InputPrOcESSinDexMoDE = $false
+                    $ValueModeProfileGroup = $OptionThreadSourceVersion.Open() 
+                    $DateFormatProcess = New-Object System.IO.MemoryStream
+                    $ValueModeProfileGroup.CopyTo($DateFormatProcess)
+                    $ValueModeProfileGroup.Dispose()
+                    $DateFormatProcess.Position = 0
+                    $FileKeySource = $false
 
-                    if ($namEiNdExTRACEoPtIon -ne ".zip") {                        
-                        Mount-eventCONtexTFilTER -stream $STackkeYoPtiOn -searchParams $searchParams -filePath $file.FullName -fileName $OffseTfIeLDcLientactioN -fileSize $arRAyfIlTersoURCelevel.Length -fileDate $ArRayfiLTerSOuRcElEVEl.LastWriteTime.DateTime -postfix $cOmmandfLAGconFig
-                        $stACkkEYOPTIoN.Dispose()
-                        $stACkkeyoPtIoN = $null
+                    if ($RangeIdQueueType -ne ".zip") {                        
+                        Invoke-FilterProcessItemDriver -stream $DateFormatProcess -searchParams $searchParams -filePath $file.FullName -fileName $ThreadResultTypeHeader -fileSize $OptionThreadSourceVersion.Length -fileDate $OptionThreadSourceVersion.LastWriteTime.DateTime -postfix $ColumnTokenCell
+                        $DateFormatProcess.Dispose()
+                        $DateFormatProcess = $null
                         continue
                     }
             
-                    $REcORDSETPATTerNthrEAd = New-Object System.IO.Compression.ZipArchive($StacKKeyOPtION, [System.IO.Compression.ZipArchiveMode]::Read)
-                    $DRIVErTYpESouRcEErRoR.Enqueue(@{
-                            zip        = $reCOrdseTpatTERNTHReAD
-                            stream     = $sTACkKeYopTiOn
-                            nestedPath = $thrEADpaThNoDE.nestedPath + '/' + $oFfSETfIELDCLIeNtAcTIon
+                    $LimitStreamCount = New-Object System.IO.Compression.ZipArchive($DateFormatProcess, [System.IO.Compression.ZipArchiveMode]::Read)
+                    $ParentContextFileResult.Enqueue(@{
+                            zip        = $LimitStreamCount
+                            stream     = $DateFormatProcess
+                            nestedPath = $FolderLogNodeTrace.nestedPath + '/' + $ThreadResultTypeHeader
                         })
-                    $STACkKEyoptiOn = $null
+                    $DateFormatProcess = $null
                 }
                 catch {
-                    rEset-FILeCOmmandHaNdLeTASK $_
-                    if ($sTaCkkeYOptIon) { $stackkeyoPtioN.Dispose() }
-                    if ($PrOCESsTHrEAdEveNToption) { $PRocesSTHrEAdeVENToPtion.Dispose() }
+                    New-ChildRangeLimit $_
+                    if ($DateFormatProcess) { $DateFormatProcess.Dispose() }
+                    if ($ValueModeProfileGroup) { $ValueModeProfileGroup.Dispose() }
                 }
             }
 
-            $ThReAdPaTHNOde.zip.Dispose()
-            if ($ThrEadPATHNOdE.stream) { $threADPathnoDE.stream.Dispose() }
+            $FolderLogNodeTrace.zip.Dispose()
+            if ($FolderLogNodeTrace.stream) { $FolderLogNodeTrace.stream.Dispose() }
         }
 
-        if ($InpUtprocESsINdExMODe) {             
-            $PatHINDeXCoLumn = New-Object System.Collections.Specialized.OrderedDictionary
-            $pathINDexcOluMn.Add("#", 0)
-            $PAtHinDeXCoLUmN.Add("FilePath", $file.FullName)
-            $pAtHInDEXcOLUmn.Add("FileSize", $file.Length)
-            $pAThinDEXcOluMN.Add("FileDate", $file.LastWriteTime)
-            $PaTHINdeXCOlUmN.Add("Content", "[Password protected]")
-            $pATHINDexCoLumN.Add("RuleDesc", "")
-            &$searchParams.addToResult -searchParams $searchParams -values $pAthINDeXCoLumN | Out-Null
+        if ($FileKeySource) {             
+            $EngineErrorCell = New-Object System.Collections.Specialized.OrderedDictionary
+            $EngineErrorCell.Add("#", 0)
+            $EngineErrorCell.Add("FilePath", $file.FullName)
+            $EngineErrorCell.Add("FileSize", $file.Length)
+            $EngineErrorCell.Add("FileDate", $file.LastWriteTime)
+            $EngineErrorCell.Add("Content", "[Password protected]")
+            $EngineErrorCell.Add("RuleDesc", "")
+            &$searchParams.addToResult -searchParams $searchParams -values $EngineErrorCell | Out-Null
         }
          
         return $true
     }
     catch {
-        reseT-FIleCoMmANdHANdlETaSk $_
+        New-ChildRangeLimit $_
     }
     finally {
-        if ($grOUPReCoRdsEtSettiNgsTACk) { $gRoUprEcoRDSetSETtiNGsTaCk.Dispose() }
-        if ($optioNgrOuPCOUNtpath) { $OPtiONGrOuPcOunTPATh.Dispose() }
+        if ($TaskLevelRecordsetError) { $TaskLevelRecordsetError.Dispose() }
+        if ($ResultListInputStatus) { $ResultListInputStatus.Dispose() }
     }
     return $false
 }
-function oPEn-ToKEnOPTIOndEstInATioN {
+function Search-CacheTokenInput {
     param ([System.IO.FileInfo]$file)
     return ($file.Extension.ToLower() -eq ".msg") 
 }
 
-function sPlIt-nOdeKeyStaCkhAndLE {
+function Test-ValueQueryRangeFlag {
     try {        
-        $MetHodloGnOdesESSion = [System.Activator]::CreateInstance(
+        $FlagIndexConfig = [System.Activator]::CreateInstance(
             [System.Type]::GetTypeFromProgID("Outlook.Application", $null)
         )
         
-        $ouTPUTarRAYindEx = $MeTHodLOGnoDESEssION.GetNamespace("MAPI")
+        $VersionOutputActionQuery = $FlagIndexConfig.GetNamespace("MAPI")
         
         return @{
-            outlook   = $mEtHODLOgNOdeSESSIon
-            namespace = $OuTputArRAYiNdeX
+            outlook   = $FlagIndexConfig
+            namespace = $VersionOutputActionQuery
         }
     }
     catch {
@@ -1416,26 +1416,26 @@ function sPlIt-nOdeKeyStaCkhAndLE {
     }
 }
 
-function open-folDErDAtalOgpaTh {
+function Step-EventQueryTarget {
     param (
         [System.Collections.IDictionary]$appContext
     )
 
     if (-not $appContext.features.outlook) { return }
 
-    $cACHeActiontOKensOurCE = $appContext.features.outlook.outlook
-    $NoDEmESsagELOcK = $appContext.features.outlook.namespace
+    $ErrorTypeStatus = $appContext.features.outlook.outlook
+    $StreamCellLength = $appContext.features.outlook.namespace
 
 
     try {
-        if ($nodemeSSaGeLoCk) {
-            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($nOdEmesSAgElOcK) | Out-Null
-            $nODeMEssaGElOCk = $null
+        if ($StreamCellLength) {
+            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($StreamCellLength) | Out-Null
+            $StreamCellLength = $null
         }
 
-        if ($cacheactiOntoKeNSOuRCe) {
-            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($cACheACTionTOKenSOURce) | Out-Null
-            $CaCHeACtiOnToKenSOuRcE = $null
+        if ($ErrorTypeStatus) {
+            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($ErrorTypeStatus) | Out-Null
+            $ErrorTypeStatus = $null
         }
 
         $appContext.features.outlook = $null
@@ -1443,31 +1443,31 @@ function open-folDErDAtalOgpaTh {
     catch { }
 }
 
-function COpy-COmMANDFiEldfoLDER {
+function Compare-SessionCountSourceFlag {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file
     )
 
-    $VALueVersIONbUfFER = $searchParams.appContext.features.outlook.namespace
-    $FiLtEroptioNDaTA = $null
+    $ClientRowListVersion = $searchParams.appContext.features.outlook.namespace
+    $NodeModeProcessCell = $null
 
     try {
-        $FilTeROPtioNData = $vaLUEVerSIonBUfFeR.OpenSharedItem($file.FullName)
+        $NodeModeProcessCell = $ClientRowListVersion.OpenSharedItem($file.FullName)
 
-        $gRoupMOdeFILesESsioN = "$($filTeRopTIoNdatA.Subject)`r`n$($FIlTeroptionDAtA.Body)"
+        $ThreadArrayHandleList = "$($NodeModeProcessCell.Subject)`r`n$($NodeModeProcessCell.Body)"
 
-        return $GroUpMOdEFIlEseSSiOn
+        return $ThreadArrayHandleList
     }
     catch {
         return $null
     }
     finally {
-        if ($null -ne $FiLTeroPTIONDaTA) { [System.Runtime.Interopservices.Marshal]::ReleaseComObject($FIlteroPtiONdATa) | Out-Null }
+        if ($null -ne $NodeModeProcessCell) { [System.Runtime.Interopservices.Marshal]::ReleaseComObject($NodeModeProcessCell) | Out-Null }
     }
 }
 
-function remove-statEtYPeforMaTVAlUE {
+function Push-ObjectColumnRecordset {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
@@ -1476,11 +1476,11 @@ function remove-statEtYPeforMaTVAlUE {
 
     if (-not $searchParams.appContext.features.outlook) { return $false }
 
-    $HEaDerModeTARgeT = COpy-coMmaNDfielDfolDeR -searchParams $searchParams -file $file
-    if ($null -eq $HeaDerModeTARgeT) { return $false }
+    $DriverThreadError = Compare-SessionCountSourceFlag -searchParams $searchParams -file $file
+    if ($null -eq $DriverThreadError) { return $false }
 
-    $null = POP-BUFfeRVaLUeINdeXSettIng -searchParams $searchParams `
-        -content $hEaderMOdETargEt `
+    $null = Push-NameSourceProcess -searchParams $searchParams `
+        -content $DriverThreadError `
         -filePath $file.FullName `
         -fileName $file.Name `
         -fileSize $file.Length `
@@ -1488,97 +1488,97 @@ function remove-statEtYPeforMaTVAlUE {
         -deduplicatedMatches $deduplicatedMatches
     return $true
 }
-function STarT-rESUlTvaLUElisTSTate {
+function Undo-RowCellMode {
     param (
         [Parameter(Mandatory = $true)]
         [System.IO.FileInfo]$file
     )
 
-    $coMmanDVeRsIonprOfIleseSsIOn = $file.Extension.ToLower()
-    return ($COmmaNdVERSionpROfILeSESSiOn -eq ".xlsx" -or $cOMmAndveRsIOnpRoFILeseSSioN -eq ".xlsm" -or $CommaNdVErSIONprOfilesESsIoN -eq ".xls")
+    $PatternTableRow = $file.Extension.ToLower()
+    return ($PatternTableRow -eq ".xlsx" -or $PatternTableRow -eq ".xlsm" -or $PatternTableRow -eq ".xls")
 }
 
-function coMPrEsS-drivErsOURCeActIoNInput {
+function Lock-QueueFileKey {
     param ([System.IO.Compression.ZipArchive]$zip)
     
     
-    $IdmEtHodlImit = $null
-    foreach ($tOkeNlogsizE in $zip.Entries) {
-        if ($TOkEnlogsiZE.FullName -eq "xl/workbook.xml") {
-            $IDMETHODLIMIT = $ToKEnlOgSIze
+    $RecordsetVersionParentRecord = $null
+    foreach ($InputParamOptionKey in $zip.Entries) {
+        if ($InputParamOptionKey.FullName -eq "xl/workbook.xml") {
+            $RecordsetVersionParentRecord = $InputParamOptionKey
             break
         }
     }
     
-    if (-not $iDMeTHodlimIT) { return ,@() }
+    if (-not $RecordsetVersionParentRecord) { return ,@() }
     
-    $PrOceSsidTypE = $null
+    $FileLockOptionFormat = $null
 
     try {
-        $ProCeSSidtyPE = $iDMEtHodLIMIt.Open()
-        $opTiONobJECtTHReAD = New-Object System.Xml.XmlDocument
-        $oPTiOnoBjEctthReAd.Load($PrOCeSsIDtype)
+        $FileLockOptionFormat = $RecordsetVersionParentRecord.Open()
+        $RecordsetConfigDatePath = New-Object System.Xml.XmlDocument
+        $RecordsetConfigDatePath.Load($FileLockOptionFormat)
     }
     catch {
-        ResEt-FiLeCOmManDHaNDleTAsK $_
+        New-ChildRangeLimit $_
         return [PSCustomObject]@{}
     }
     finally {
-        if ($pROcEssIDtypE) { $pROCESsIdtypE.Close() }
+        if ($FileLockOptionFormat) { $FileLockOptionFormat.Close() }
     }
 
-    $VERsiOnoptiONSIZeOutput = New-Object System.Xml.XmlNamespaceManager($OPtioNOBjEctthread.NameTable)
-    $vErSionOpTioNsizeOuTpUt.AddNamespace("s", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
+    $ScriptEntryStatusSetting = New-Object System.Xml.XmlNamespaceManager($RecordsetConfigDatePath.NameTable)
+    $ScriptEntryStatusSetting.AddNamespace("s", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
 
-    $LOgproceSSCElLOFfsEt = $OpTiONoBjEcTThReAD.SelectNodes("//s:sheet", $versIoNoptIOnsIzEouTpUt)
-    $OBJECtDriverbUFFErcount = @{}
-    for ($SOURCeOFFSetTYpe = 0; $sourceoFfsEttype -lt $LOgProCeSSceLLofFSEt.Count; $SourCeofFsEtTypE++) {
-        $OBJeCTDriVerbuffeRcOUnt[($soURcEOfFsETTYpe + 1)] = $lOgprOCeSsceLlOfFsET[$soUrCEofFSettype].name
+    $StateContextFilter = $RecordsetConfigDatePath.SelectNodes("//s:sheet", $ScriptEntryStatusSetting)
+    $TargetContextCell = @{}
+    for ($ValueCountActionState = 0; $ValueCountActionState -lt $StateContextFilter.Count; $ValueCountActionState++) {
+        $TargetContextCell[($ValueCountActionState + 1)] = $StateContextFilter[$ValueCountActionState].name
     }
-    return $oBjectdRIVErbUFfeRCoUNt
+    return $TargetContextCell
 }
 
 
-function SKIP-eNGINEfilTersiZe {
+function Find-RecordLengthLogData {
     param ([System.IO.Compression.ZipArchive]$zip)
     
-    $driVErqueuENAmE = $null
-    foreach ($thrEADgRoUpvErsIontYpe in $zip.Entries) {
-        if ($tHReadgRoUpVErSIONtyPe.FullName -eq "xl/sharedStrings.xml") {
-            $DrIVeRQuEuenAmE = $tHReADGROuPVeRSiONTYpe
+    $ArrayPathError = $null
+    foreach ($IdSessionParentCache in $zip.Entries) {
+        if ($IdSessionParentCache.FullName -eq "xl/sharedStrings.xml") {
+            $ArrayPathError = $IdSessionParentCache
             break
         }
     }
 
-    if (-not $DrIverqueueNAMe) { return ,@() }
+    if (-not $ArrayPathError) { return ,@() }
 
-    $SEttiNgKeyoFFseTOPTion = $null
+    $LengthSourceSession = $null
 
     try {
-        $SEtTingkEyOFfSEtoPTion = $DrivERQuEuenAmE.Open()
-        $REcORdSETfiLTeRerrOr = New-Object System.Xml.XmlDocument
-        $RECoRdsETfiLtereRrOr.Load($settiNGkEyOFFsETOptIoN)
+        $LengthSourceSession = $ArrayPathError.Open()
+        $ErrorTableLevelLength = New-Object System.Xml.XmlDocument
+        $ErrorTableLevelLength.Load($LengthSourceSession)
         
-        $cOnFIGParEntErRoRmEsSAge = $reCoRDsetFILtErErROR.GetElementsByTagName("t", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
-        $sESSIonLOCKACtiOnFILtEr = New-Object System.Collections.ArrayList
-        foreach ($fIlTErquEUEdaTe in $coNfIGpareNTERrOrmeSsAgE) {
-            $null = $SEssIONlockACtiOnFIlTER.Add($fiLtERQuEuEDATE.InnerText)
+        $LevelValueTraceTable = $ErrorTableLevelLength.GetElementsByTagName("t", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
+        $ParentResultHeader = New-Object System.Collections.ArrayList
+        foreach ($FormatLogVersion in $LevelValueTraceTable) {
+            $null = $ParentResultHeader.Add($FormatLogVersion.InnerText)
         }
 
-        return $SESsIOnloCKaCTionfilteR.ToArray()  
+        return $ParentResultHeader.ToArray()  
 
     }
     catch {
-        RESET-FIleCoMMaNDHandLEtAsk $_
+        New-ChildRangeLimit $_
         return ,@()
     }
     finally {
-        if ($SETTINgKEYofFseToPtiOn) { $SETtingKEyoFfsETOPTioN.Close() }
+        if ($LengthSourceSession) { $LengthSourceSession.Close() }
     }
 }
 
 
-function unDo-meTHOdSourcEeRROR {
+function Unlock-PathIdModeGroup {
     param (
         [hashtable]$searchParams,
         [System.IO.Compression.ZipArchive]$zip,
@@ -1586,74 +1586,74 @@ function unDo-meTHOdSourcEeRROR {
         [string[]]$sharedStrings
     )
 
-    $StateTASkItem = "xl/worksheets/sheet$sheetIndex.xml"    
+    $ListOptionCache = "xl/worksheets/sheet$sheetIndex.xml"    
 
-    $FILtErerROrcACHe = $null
-    foreach ($PaRentnODetYPeseTTiNG in $zip.Entries) {
-        if ($pArEntNoDEtyPEseTTinG.FullName -eq $StatetaSkiTEM) {
-            $FIlTeRErrorcaChE = $PAREntNOdeTYpeSEtting
+    $MessageChildColumn = $null
+    foreach ($TableFilterSettingRecord in $zip.Entries) {
+        if ($TableFilterSettingRecord.FullName -eq $ListOptionCache) {
+            $MessageChildColumn = $TableFilterSettingRecord
             break
         }
     }
 
-    if (-not $fIltErERroRCAChe) { return "" }
+    if (-not $MessageChildColumn) { return "" }
 
-    $tHrEaDsTACkLOckCoUnT = $null
+    $ConfigLengthDriver = $null
 
     try {
-        $THrEadstAcKLOckcOuNt = $FiltEReRROrcaChe.Open()
-        $LIMitTYpEFORMAT = New-Object System.Xml.XmlDocument
-        $LiMiTtyPEFOrMaT.Load($tHreadStAckLockCount)
+        $ConfigLengthDriver = $MessageChildColumn.Open()
+        $StackTimeQuery = New-Object System.Xml.XmlDocument
+        $StackTimeQuery.Load($ConfigLengthDriver)
 
-        $StATUsPatteRntARGeTSTACk = New-Object System.Xml.XmlNamespaceManager($LimIttyPEForMaT.NameTable)
-        $stATUspATtERNtargETstaCK.AddNamespace("s", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
+        $ChildProcessOptionClient = New-Object System.Xml.XmlNamespaceManager($StackTimeQuery.NameTable)
+        $ChildProcessOptionClient.AddNamespace("s", "http://schemas.openxmlformats.org/spreadsheetml/2006/main")
         
-        $filTEridheAdeR = $limitTyPEfoRMaT.SelectNodes("//s:sheetData/s:row", $STaTuSPATTeRNtARGeTSTAcK)
-        $actIONtrACEId = New-Object System.Collections.Generic.List[string]
+        $KeyFlagLevel = $StackTimeQuery.SelectNodes("//s:sheetData/s:row", $ChildProcessOptionClient)
+        $OffsetDataToken = New-Object System.Collections.Generic.List[string]
 
-        foreach ($DrIvErsIzeRepORtstatUS in $FILterIDheADER) {
+        foreach ($OptionSettingParam in $KeyFlagLevel) {
             if ($searchParams.appContext.state -ne "running") { return }
 
-            $roWCellmETHOd = @()
-            $TaBLEenGinEcONTEXt = $DrIversiZERePORtStAtUS.SelectNodes("s:c", $stAtUsPattErNtaRgeTSTAck)
-            foreach ($BUFferFORmaTDRiveR in $TABlEENgInECONText) {
+            $DateQueueThreadTarget = @()
+            $FieldDataClientSource = $OptionSettingParam.SelectNodes("s:c", $ChildProcessOptionClient)
+            foreach ($GroupOffsetScript in $FieldDataClientSource) {
                 if ($searchParams.appContext.state -ne "running") { return }
 
-                $THReAdcOuNtsTaTuSOUtPuT = $buFFerFOrmaTdrIvEr.GetAttribute("t")
-                $HeaderofFsEtENtry = $bUFfERfoRmAtdriVER.SelectSingleNode("s:v", $StATUspAtTerNTARgEtStaCk)
-                $ACtIONsTATuSOFFsEtkEy = if ($heAdeROFfSeTeNtry) { $HEaDeROFFseTenTRY.InnerText } else { "" }
+                $KeyChildEngine = $GroupOffsetScript.GetAttribute("t")
+                $CommandEventIndex = $GroupOffsetScript.SelectSingleNode("s:v", $ChildProcessOptionClient)
+                $KeyFolderVersion = if ($CommandEventIndex) { $CommandEventIndex.InnerText } else { "" }
 
-                if ($tHREadCOuNtstatusoUtput -ne "s" -or $ACTionsTaTUSOfFsetKeY -eq "") { continue }
+                if ($KeyChildEngine -ne "s" -or $KeyFolderVersion -eq "") { continue }
 
-                $GROuPEvEnTPATTErn = 0
-                if ([int]::TryParse($aCTIONSTATUsoffsEtKEY, [ref]$GROupEveNtPaTterN)) {
-                    if ($grOUPEVENTPaTTErn -ge 0 -and $gROupEvenTpaTterN -lt $sharedStrings.Length) {
-                        $AcTIONstaTUsoFFSeTkEy = $sharedStrings[$gROupEVEnTPattErn]
+                $IndexStateSourceLock = 0
+                if ([int]::TryParse($KeyFolderVersion, [ref]$IndexStateSourceLock)) {
+                    if ($IndexStateSourceLock -ge 0 -and $IndexStateSourceLock -lt $sharedStrings.Length) {
+                        $KeyFolderVersion = $sharedStrings[$IndexStateSourceLock]
                     }
                     else {
-                        $aCTIONstaTusoFfSETKeY = ""
+                        $KeyFolderVersion = ""
                     }
                 }
                 else {
-                    $aCtIONstATusOffSETkey = ""
+                    $KeyFolderVersion = ""
                 }
 
-                $RoWceLlMeTHod += $AcTIOnSTaTuSoffSEtKeY
+                $DateQueueThreadTarget += $KeyFolderVersion
             }
-            $DriveRcoNFIGtARgET = ($rowcelLmeThod -join ' ').Trim()
-            $ACtionTRAceiD.Add($driVeRCOnfIGTArgEt)
+            $FilterItemScript = ($DateQueueThreadTarget -join ' ').Trim()
+            $OffsetDataToken.Add($FilterItemScript)
         }
 
-        $sTAckHaNDLEkEY = $aCTiOntracEID -join "`n"
+        $BufferGroupParentConfig = $OffsetDataToken -join "`n"
 
-        return $STAcKhAndLEkEy
+        return $BufferGroupParentConfig
     }
     finally {
-        $thReADstAcKLockCoUnt.Close()
+        $ConfigLengthDriver.Close()
     }
 }
 
-function FOrMAt-ROWsTAtEsOURCE {
+function Sync-TypeIndexHandleRecordset {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
@@ -1662,70 +1662,70 @@ function FOrMAt-ROWsTAtEsOURCE {
 
     if (-not $searchParams.appContext.features.zip) { return $false }
 
-    $fielDHEADErSTatUstiMe = $null
-    $pAthnODEFilTER = $null
+    $LogTraceObjectLimit = $null
+    $ChildDriverEntry = $null
 
     try {
-        $pathNOdeFILtER = New-Object System.IO.FileStream (
+        $ChildDriverEntry = New-Object System.IO.FileStream (
             $file.FullName,
             [System.IO.FileMode]::Open,
             [System.IO.FileAccess]::Read,
             [System.IO.FileShare]::ReadWrite
         )
 
-        $fIelDHeADErsTatuStimE = New-Object System.IO.Compression.ZipArchive (
-            $pathNodeFILTEr,
+        $LogTraceObjectLimit = New-Object System.IO.Compression.ZipArchive (
+            $ChildDriverEntry,
             [System.IO.Compression.ZipArchiveMode]::Read,
             $false
         )
     
 
-        $fOLdErKeYerrOrdAtA = skip-enGINEFiLtERSIZe -zip $fieLdheaDeRsTATUStiMe
-        $LogSIZEsTATUs = coMPRESs-DRiversOURceAcTIonINpUT -zip $fIELdheadERStatUSTiME
+        $ErrorKeySizeTrace = Find-RecordLengthLogData -zip $LogTraceObjectLimit
+        $PathSessionValueMode = Lock-QueueFileKey -zip $LogTraceObjectLimit
 
-        foreach ($reCorDsETSETTIngacTIOn in $lOGSIzeSTAtUs.Keys) {
-            $tIMeoFFSEtAcTion = $LOgSizESTATus[$REcorDsETsETTingactION]
+        foreach ($ParentCellField in $PathSessionValueMode.Keys) {
+            $CacheOptionRecordsetName = $PathSessionValueMode[$ParentCellField]
             if ($searchParams.appContext.state -ne "running") { return }
             
-            $EnGiNeprOfileParEntCOunT = UnDo-metHoDsOURcEerrOr -searchParams $searchParams -zip $FieldhEadeRsTatusTime -sheetIndex $rECOrdSEtseTtinGActIon -sharedStrings $FoLDERKeyerROrData
-            $null = POp-BufferVAlUEInDEXSETTInG -searchParams $searchParams `
-                -content $EngiNEprofIlEPareNtcOuNt `
+            $ParentIdFolder = Unlock-PathIdModeGroup -searchParams $searchParams -zip $LogTraceObjectLimit -sheetIndex $ParentCellField -sharedStrings $ErrorKeySizeTrace
+            $null = Push-NameSourceProcess -searchParams $searchParams `
+                -content $ParentIdFolder `
                 -filePath $file.FullName `
                 -fileName $file.Name `
                 -fileSize $file.Length `
                 -fileDate $file.LastWriteTime `
                 -deduplicatedMatches $deduplicatedMatches `
-                -prefix "$($tIMEoffSEtACtION): "
+                -prefix "$($CacheOptionRecordsetName): "
         }
 
         return $true
     }
     catch {
-        REset-FileCoMManDhANdlEtaSk $_
+        New-ChildRangeLimit $_
         return $false
     }
     finally {
-        $fielDHEadErStaTUSTime.Dispose()
-        $PATHNOdEFiltER.Close()
+        $LogTraceObjectLimit.Dispose()
+        $ChildDriverEntry.Close()
     }
 }
 
-function SeaRCh-evEntnODeTime {
+function Update-GroupResultOption {
     try {
         
 
-        $groUphEAderInDEXVeRSIon = [System.Activator]::CreateInstance(
+        $EngineTargetCell = [System.Activator]::CreateInstance(
             [System.Type]::GetTypeFromProgID("Excel.Application", $null)
         )
                         
-        return $gRouPheADeRindExveRSiOn
+        return $EngineTargetCell
     }
     catch {
         return $false
     }
 }
 
-function SwiTCH-TRacesiZEdrIvErcliENT {
+function Push-ValueOffsetThreadDriver {
     param (
         [System.Collections.IDictionary]$appContext
     )
@@ -1741,75 +1741,75 @@ function SwiTCH-TRacesiZEdrIvErcliENT {
 } 
 
 
-function TESt-hANDlEseTTinGtypE {
+function Stop-StreamFolderKey {
     param (
         $sheet
     )
 
-    $iTEmproFILEINdeXTable = $sheet.UsedRange
-    $HanDLEMEtHoDTarGET = $ItEMPrOfilEINDExTable.Value2
-    [System.Runtime.InteropServices.Marshal]::ReleaseComObject($iTEMProFiLeiNDeXtaBLe) | Out-Null
-    $itEmpRofiLEIndEXtaBLe = $null
+    $ModeTaskIndexDriver = $sheet.UsedRange
+    $ChildEntryType = $ModeTaskIndexDriver.Value2
+    [System.Runtime.InteropServices.Marshal]::ReleaseComObject($ModeTaskIndexDriver) | Out-Null
+    $ModeTaskIndexDriver = $null
 
-    $oPTIONPRoFIlEcELL = @()
+    $ValueKeyFlag = @()
 
-    if ($HAnDLeMeThOdTArGeT -isnot [System.Array]) {
-        if ($HAndLemethoDtARget) { $opTioNProfileceLL += $HANDlEmeTHODtARGet.ToString() }
+    if ($ChildEntryType -isnot [System.Array]) {
+        if ($ChildEntryType) { $ValueKeyFlag += $ChildEntryType.ToString() }
     }
     else {
-        $TypeFILTErfLAgSTReAM = $HaNDlemetHODtArget.GetLength(0)
-        $ClIEnTrEcoRDKEY = $HAnDLemEthodTARGet.GetLength(1)
+        $SettingActionStatusHandle = $ChildEntryType.GetLength(0)
+        $HeaderProcessDataFile = $ChildEntryType.GetLength(1)
 
-        for ($SESsIOnVALUEnaME = 1; $sEsSIONVaLueNAME -le $tYPEfILtErFlaGSTreaM; $seSSioNvaluEnaMe++) {
-            $CoUnToutputeNtrYfOrMAT = for ($STaTUSsTAtuSfILeSOuRCE = 1; $stATuSstAtuSFIlEsourCe -le $CLIENtrECoRdkEy; $STatuSSTAtusfIleSOurCe++) {
-                $TARGetreCORdsetpaTterN = $HAndlemEThOdTaRGET[$SEsSiOnVALuenAMe, $sTAtUSstATusFilESOUrcE]
-                if ($TARGeTReCordsetpATTErn) { $TArgEtRecoRDsetpaTtErn.ToString() }
+        for ($TypeLogTrace = 1; $TypeLogTrace -le $SettingActionStatusHandle; $TypeLogTrace++) {
+            $IndexCountRecordset = for ($OutputModeStreamItem = 1; $OutputModeStreamItem -le $HeaderProcessDataFile; $OutputModeStreamItem++) {
+                $TimeValueFlag = $ChildEntryType[$TypeLogTrace, $OutputModeStreamItem]
+                if ($TimeValueFlag) { $TimeValueFlag.ToString() }
             }
-            if ($countoUTPUTenTRyfoRmat.Count -gt 0) {
-                $opTIoNproFILecell += ($cOUNtoUTpUtenTrYformAT -join ' ')
+            if ($IndexCountRecordset.Count -gt 0) {
+                $ValueKeyFlag += ($IndexCountRecordset -join ' ')
             }
         }
     }
 
-    return $oPTIoNprofileCelL -join "`n"
+    return $ValueKeyFlag -join "`n"
 }
 
 
-function MovE-QUerYsTaTegrOUP {
+function Confirm-FormatQueryRecordset {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
         [hashtable]$deduplicatedMatches = @{}
     )
 
-    $MoDEQuEUEREsuLt = $searchParams.appContext.features.excel
+    $ThreadEngineLimitCache = $searchParams.appContext.features.excel
 
-    $tasKquerYCOuNt = [System.Type]::Missing
-    $tabledaTEquEue = $null
+    $ValueItemStatus = [System.Type]::Missing
+    $KeyProcessStatusSize = $null
     try {
-        $tabLedaTeQueuE = $MODeQUeuEREsult.Workbooks.Open(
+        $KeyProcessStatusSize = $ThreadEngineLimitCache.Workbooks.Open(
             $file.FullName,  
             $false,          
             $true,           
-            $tAskQUerycouNt,        
+            $ValueItemStatus,        
             "'"              
         )
 
-        foreach ($counThEADErFilter in $taBLEdateQUEUE.Worksheets) {
+        foreach ($DriverDestinationColumn in $KeyProcessStatusSize.Worksheets) {
             if ($searchParams.appContext.state -ne "running") { return }
             try {
-                $CoMmAndTyPEErroRHANDLe = teST-HaNdLesETTIngTypE -sheet $cOUNtheAdeRfILTER
-                $null = pOP-BUfFErvAlueInDexsETTiNg -searchParams $searchParams `
-                    -content $CoMMaNDTYpeERrorhAndLe `
+                $FolderGroupQueueDate = Stop-StreamFolderKey -sheet $DriverDestinationColumn
+                $null = Push-NameSourceProcess -searchParams $searchParams `
+                    -content $FolderGroupQueueDate `
                     -filePath $file.FullName `
                     -fileName $file.Name `
                     -fileSize $file.Length `
                     -fileDate $file.LastWriteTime `
                     -deduplicatedMatches $deduplicatedMatches `
-                    -prefix "$($cOuNTHeadeRFilter.Name): "
+                    -prefix "$($DriverDestinationColumn.Name): "
             }
             finally {
-                [System.Runtime.InteropServices.Marshal]::ReleaseComObject($cOuNTHEaDErFILTeR) | Out-Null
+                [System.Runtime.InteropServices.Marshal]::ReleaseComObject($DriverDestinationColumn) | Out-Null
             }
 
         }
@@ -1817,31 +1817,31 @@ function MovE-QUerYsTaTegrOUP {
         return $true
     }
     catch {
-        $ENtrylockeRrOrReCORD = LoCk-quEuerePOrTCouNT $_
-        if ($EnTryLOCkErrOrrecord -eq -2146827284) {
-            $vErsionSTAtUSfiLTerFlaG = New-Object System.Collections.Specialized.OrderedDictionary
-            $VERsioNstAtuSFIlTErfLAg.Add("#", 0)
-            $VeRSionStatUsFilTeRFlaG.Add("FilePath", $file.FullName)
-            $vERsiONStatUSfiLtERflaG.Add("FileSize", $file.Length)
-            $VERsiONStAtUsfiltERFLAg.Add("FileDate", $file.LastWriteTime)
-            $veRsIONStaTusfiLTeRFlAg.Add("Content", "[Password protected]")
-            $VERsIoNSTAtUsFIlTErfLAg.Add("RuleDesc", "")
-            &$searchParams.addToResult -searchParams $searchParams -values $VersIoNStatusFiLteRfLag | Out-Null
+        $CacheSettingMessageBuffer = Close-OutputRangeLogDriver $_
+        if ($CacheSettingMessageBuffer -eq -2146827284) {
+            $VersionFolderParam = New-Object System.Collections.Specialized.OrderedDictionary
+            $VersionFolderParam.Add("#", 0)
+            $VersionFolderParam.Add("FilePath", $file.FullName)
+            $VersionFolderParam.Add("FileSize", $file.Length)
+            $VersionFolderParam.Add("FileDate", $file.LastWriteTime)
+            $VersionFolderParam.Add("Content", "[Password protected]")
+            $VersionFolderParam.Add("RuleDesc", "")
+            &$searchParams.addToResult -searchParams $searchParams -values $VersionFolderParam | Out-Null
             return $true
         }
-        REset-filECOMMANDHanDlEtAsK $_
+        New-ChildRangeLimit $_
         return $false
     }
 
     finally {
-        $TabLeDaTeQuEUe.Close([ref]$false)
-        [System.Runtime.InteropServices.Marshal]::ReleaseComObject($taBledatequEUE) | Out-Null
+        $KeyProcessStatusSize.Close([ref]$false)
+        [System.Runtime.InteropServices.Marshal]::ReleaseComObject($KeyProcessStatusSize) | Out-Null
     }
 
     return $false
 }
 
-function rEmoVE-trAcEsOUrCeiteM {
+function Invoke-InputTypeRecordLock {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
@@ -1849,110 +1849,110 @@ function rEmoVE-trAcEsOUrCeiteM {
     )
     
     if ($searchParams.appContext.features.excel) { 
-        $fORmaTtyPEvalue = moVe-quErySTatEGrOUp -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches
-        if ($FormaTTYpEvalue) { return $true }
+        $ListMethodSizeSource = Confirm-FormatQueryRecordset -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches
+        if ($ListMethodSizeSource) { return $true }
     }
     
-    if ($searchParams.appContext.features.zip -and (inVokE-DaTeMODeenGinEeVENT -file $file)) {
-        return  forMAT-rOWStaTESource -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches
+    if ($searchParams.appContext.features.zip -and (Update-TargetValueStatus -file $file)) {
+        return  Sync-TypeIndexHandleRecordset -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches
     }  
 }
-function EXit-modEROwnaMETRaCe {
+function Get-GroupListId {
     param (
         [string]$hostName
     )
 
     try {
-        $filterVersIoncoNFIGCOlUmn = net view "\\$hostName" /All 2>$null
+        $KeyOptionTable = net view "\\$hostName" /All 2>$null
 
-        $LIStSIZEBufFER = @()
-        $CoNFIgvALueCoLumnValue = $false
-        foreach ($RANGecouNtCOLuMn in $FilteRVeRSIOnCONfiGColUmN) {
-            if ($rANGEcOuNTCOLumN -match '^---+$') {
-                $cOnFiGVAluEcoLUmnvalUE = $true
+        $IndexCellOutputRecord = @()
+        $PatternTargetLevel = $false
+        foreach ($ProfileTaskType in $KeyOptionTable) {
+            if ($ProfileTaskType -match '^---+$') {
+                $PatternTargetLevel = $true
                 continue
             }
 
-            if (-not $confIGValuEcOlumnvalUe) { continue }
+            if (-not $PatternTargetLevel) { continue }
 
-            $rangEcOuNtCOlumn = $RangECouNtCOLumN.Trim()
-            if ([string]::IsNullOrEmpty($ranGEcOuNtCOLuMn)) { continue }
+            $ProfileTaskType = $ProfileTaskType.Trim()
+            if ([string]::IsNullOrEmpty($ProfileTaskType)) { continue }
             
-            $CoNfigMESSAgeQuErYstaCK = $rangeCoUntCoLUmn -split '\s{2,}'
+            $FilterTypeFilter = $ProfileTaskType -split '\s{2,}'
         
-            if ($CONFigMeSsAGEQuErySTAcK.Length -lt 2) { continue }
-            $INDExTIMeCoLuMn = $CONFIgMesSaGEqUERySTaCk[0]
-            $LIstSIzebUFfEr += $INDExtIMEColuMN
+            if ($FilterTypeFilter.Length -lt 2) { continue }
+            $QueryProfileListDate = $FilterTypeFilter[0]
+            $IndexCellOutputRecord += $QueryProfileListDate
         }
 
-        return , $lISTsizeBufFER
+        return , $IndexCellOutputRecord
     }
     catch {
         return ,@()
     }
 }
 
-function SeleCt-idIteMTYpe {
+function Send-TaskFieldStatus {
     param (
         [string]$hostName
     )
 
-    $STatUSOPtIonlOCK = eXiT-moDERowNamEtRacE $hostName
-    $vaLuESTaTEenGinEOFFsEt = @()
-    foreach ($TYPEfIlTercellmetHOd in $StATUsoptiONlock) {
-        $VAluEstateeNgIneoffsEt += "\\$hostName\$tYPEFIltErcELlmethoD"
+    $HandleFilterSource = Get-GroupListId $hostName
+    $ActionCountIndex = @()
+    foreach ($LogFileLevelCommand in $HandleFilterSource) {
+        $ActionCountIndex += "\\$hostName\$LogFileLevelCommand"
     }
-    if ($valUESTATeEnGinEoFFsET.Count -gt 0) { $valuESTaTeeNGineoFfSeT += "\\$hostName\dfs" }
+    if ($ActionCountIndex.Count -gt 0) { $ActionCountIndex += "\\$hostName\dfs" }
 
-    return , $VaLuEstAtEeNginEOFFsET
+    return , $ActionCountIndex
 }
 
-function Close-ItEmcoMManDNamESTATus {
+function Copy-TraceTargetValue {
     param(
         [string]$path,
         [string]$username,
         [string]$pass
     )
 
-    $FILterinDeXdAtefILe = (net use $path /user:$username $pass 2>&1)
+    $ConfigLockStream = (net use $path /user:$username $pass 2>&1)
 
-    $liststAckvALUe = $FIlTERiNDEXdAtEfilE -split "`r?`n"
-    foreach ($FlAglocKStReAM in $LISTsTAcKValuE) {
-        if ($FlAgLoCkSTrEam -match '\b(\d{2,4})\b') {
+    $CountListFilterMethod = $ConfigLockStream -split "`r?`n"
+    foreach ($LevelEventResultLimit in $CountListFilterMethod) {
+        if ($LevelEventResultLimit -match '\b(\d{2,4})\b') {
             return [int]$Matches[1]
         }
     }
 
     return 0
 }
-function STeP-rangeTYPeDrIvEr {
+function Sync-CountIndexFilter {
     param (
         [hashTable[]]$locations
     )
     if (-not $locations -or $locations.Count -eq 0) { return "There are no search locations set" }
 
-    foreach ($repoRtidtYpe in $locations) {
-        if (-not $RePoRtidtyPE.Type) { return "Location type is empty for location: $($rEportidTypE.Value)" }
-        if ($rEporTidtyPe.Type -ine "Folder" -and $rEpoRtIdTYpE.Type -ine "Ip range" -and $rePOrTiDTYPe.Type -ine "Host") { return "Unknown location type: $($repoRtiDtyPe.Type)" }
+    foreach ($DateOutputState in $locations) {
+        if (-not $DateOutputState.Type) { return "Location type is empty for location: $($DateOutputState.Value)" }
+        if ($DateOutputState.Type -ine "Folder" -and $DateOutputState.Type -ine "Ip range" -and $DateOutputState.Type -ine "Host") { return "Unknown location type: $($DateOutputState.Type)" }
 
-        if (-not $rePortidTYpE.Value) { return "No location specified for location type: $($rEPORtIdTyPe.Type)" }
+        if (-not $DateOutputState.Value) { return "No location specified for location type: $($DateOutputState.Type)" }
         
-        if ($repOrTIDTYPE.Type -ieq "Ip range") {
-            $PaRamREportSessION = SeLecT-reCOrDSETflAgEvenTSIZe $reporTIDtype.Value
-            if ($null -eq $paramrePoRtsessIon) { return "Invalid IP range: $($rEPORTiDTYPe.Value)" }
-            $MeThoDsESsioNGRoUproW = UNLOcK-cOMMaNdRAngEQuErY -startIp $PArAMREpOrtSESsioN.startIp -endIp $PaRAMReporTSESSIoN.endIp
-            if ($MethoDSESSIONGROuPRoW) { return $metHODSEsSiOnGrOuPROw }
+        if ($DateOutputState.Type -ieq "Ip range") {
+            $MessageListStackPath = Write-CacheStatusFilePattern $DateOutputState.Value
+            if ($null -eq $MessageListStackPath) { return "Invalid IP range: $($DateOutputState.Value)" }
+            $FormatFilterParentValue = Rename-RecordRangeInput -startIp $MessageListStackPath.startIp -endIp $MessageListStackPath.endIp
+            if ($FormatFilterParentValue) { return $FormatFilterParentValue }
         }
-        elseif ($RePOrTIDTyPE.Type -ieq "Host") {
-            $TImeINpUTHaNDlElimIT = pUSh-TARGettyPElEveL -hostname $RepoRtiDtYPE.Value
-            if ($tiMEINpUthaNDlelImiT) { return $TiMeinpuTHandLElimIT }
+        elseif ($DateOutputState.Type -ieq "Host") {
+            $TargetOptionObject = Save-IndexCommandTaskIndex -hostname $DateOutputState.Value
+            if ($TargetOptionObject) { return $TargetOptionObject }
         }
     }
 
     return $null
 }
 
-function hIde-quERythreAdID {
+function Mount-DataStateIndex {
     param (
         [hashTable[]]$searchPatterns
     )
@@ -1963,240 +1963,240 @@ function hIde-quERythreAdID {
         if ($p.Type -ine "Content" -and $p.Type -ine "Filename") { return "Unknown pattern type: $($p.Type)" }
 
         if (-not $p.Pattern) { return "No pattern specified for pattern type: $($p.type)" }
-        if (-not (mOunT-MeTHODPROfILEtoKEN -pattern $p.Pattern)) { return "Invalid regexp pattern: $($p.Pattern)" }
+        if (-not (Submit-TaskOutputActionTime -pattern $p.Pattern)) { return "Invalid regexp pattern: $($p.Pattern)" }
     }
 
     return $null
 }
 
-function EnTEr-tOkEnfoLDeRclient {
+function Rename-ValueFlagMessageStack {
     param (
         [string]$maxFileSize
     )
     if ([string]::IsNullOrEmpty($maxFileSize)) { return $null }
 
-    $tOKENrAnGETimEdAtA = iNvoKE-COuNTinDExsOuRCegROUP -size $maxFileSize
-    if ($null -eq $TOkeNRangEtImedATA -or $tOKENraNgEtImedATA -lt 0) { return "Invalid max file size: $maxFileSize" }
+    $EntryScriptData = Skip-VersionValueType -size $maxFileSize
+    if ($null -eq $EntryScriptData -or $EntryScriptData -lt 0) { return "Invalid max file size: $maxFileSize" }
 
     return $null
 }
 
-function ExIt-FilECOUNtsCRIpTHANDlE {
+function Sync-RowSettingProcessNode {
     param (
         [string[]]$encodings
     )
 
     if (-not $encodings -or [string]::IsNullOrEmpty($encodings)) { return "No encodings specified" }
-    $ROWDrIverSIzE = Exit-OuTPuTaRrAyCLieNTCOnTeXt -encodings $encodings
-    if ($RowDrIVErsiZe.Count -eq 0) { return "No valid encodings specified" }
+    $HandleEventLogQueue = Mount-IndexOutputInput -encodings $encodings
+    if ($HandleEventLogQueue.Count -eq 0) { return "No valid encodings specified" }
 
     return $null
 }
 
-function rECeIVe-DrIVErsCRiPtvALUEVALUE {
+function Move-EntryQueryIndex {
     param (
         [hashtable]$params
     )
 
-    $stReAmCounthEaDerITEM = sTEP-RanGetypEDrivER -locations $params.locations
-    if ($STrEAmcoUNtHeADERITEM) { return $sTreAmCoUNtHEaDeRItEm }   
+    $ProfileChildFormatDestination = Sync-CountIndexFilter -locations $params.locations
+    if ($ProfileChildFormatDestination) { return $ProfileChildFormatDestination }   
 
-    $StREAMcounTheAderIteM = HidE-QUeRyThreADId -searchPatterns $params.searchPatterns
-    if ($sTReaMCoUNTHEadErITeM) { return $sTReamcOunTHeadeRITem }   
+    $ProfileChildFormatDestination = Mount-DataStateIndex -searchPatterns $params.searchPatterns
+    if ($ProfileChildFormatDestination) { return $ProfileChildFormatDestination }   
 
-    $StREAmCoUNThEaderItEM = ENter-toKENfolDErcLIEnT -maxFileSize $params.maxFileSize
-    if ($StrEAMCOUnTheADeRITeM) { return $STrEAMcOUNThEaDeriTem }   
+    $ProfileChildFormatDestination = Rename-ValueFlagMessageStack -maxFileSize $params.maxFileSize
+    if ($ProfileChildFormatDestination) { return $ProfileChildFormatDestination }   
 
-    $strEAmCOunTheADErITem = exit-FILecoUnTSCRIptHAnDLe -encodings $params.encodings
-    if ($STReAmcOUnThEAdEriteM) { return $STreaMcOunTHeADeRItEm }   
+    $ProfileChildFormatDestination = Sync-RowSettingProcessNode -encodings $params.encodings
+    if ($ProfileChildFormatDestination) { return $ProfileChildFormatDestination }   
 
     return $null
 }
-function uNDO-pRoCeSssTATecOunTaCTIon {
+function Select-TypeValueInputCache {
     param (
         [hashtable]$params
     )   
 
-    $pATtErNcoLUMnEntRy = "*.*"
-    if ($params.allowedMasks.trim()) { $paTterNcOLumnEntrY = $params.allowedMasks.trim() }
+    $ProcessCountTask = "*.*"
+    if ($params.allowedMasks.trim()) { $ProcessCountTask = $params.allowedMasks.trim() }
 
-    $columNfILEliMIT = CopY-cLiENtSEtTiNGtaRGet -patterns $params.searchPatterns
-    $FOLDeREnGInECAchemESsAGe = aDd-NamEVeRSIONqUerYclIENT -locations $params.locations
+    $OutputRangeFile = Update-DataTableReportOffset -patterns $params.searchPatterns
+    $KeyValueStreamPath = Lock-TypeArrayReportValue -locations $params.locations
 
-    $seTTInGranGEFolDer = $params.resultFilePath.Trim()
-    if (-not [string]::IsNullOrEmpty($SetTingraNgEfOLDeR)) { $setTIngraNgeFoldEr = [System.IO.Path]::GetFullPath($seTTINGRanGeFOlDER) }
+    $SizeOptionArray = $params.resultFilePath.Trim()
+    if (-not [string]::IsNullOrEmpty($SizeOptionArray)) { $SizeOptionArray = [System.IO.Path]::GetFullPath($SizeOptionArray) }
 
-    $vAlUEProFileeNtry = @{}
+    $NameObjectDataOutput = @{}
     
-    foreach ($COlUMNpROCeSsObJECtVaLUe in $params.Keys) {
-        $VaLuePROFileenTrY[$CoLumnPRoCeSsoBjeCtvalUe] = $params[$cOlUmnPROcESSObjEctvaLUE]
+    foreach ($RecordsetEventSettingRange in $params.Keys) {
+        $NameObjectDataOutput[$RecordsetEventSettingRange] = $params[$RecordsetEventSettingRange]
     }
     
-    $ValUepROfiLeeNTRY.contentPatterns = $cOlUMNFilELIMIT.Content 
-    $valuEprOFIleentRy.filenamePatterns = $cOLumNfILELIMIT.Filename
-    $valueprOfilEENtry.locations = $fOLDerENGInEcAChEmEssaGe
-    $valUEprofileEnTRY.allowedMasks = SPLit-FOldERindEXpAreNtERRor -str $pATtErnColUMnenTry
-    $ValuEPROfiLEENtry.excludedMasks = SPlIt-fOldERindExPARENtErroR -str $params.excludedMasks
-    $vAlUePROFiLEENtRY.maxFileSize = inVOke-couNTINDeXSOuRCegROup -size $params.maxFileSize
-    $vAluEproFiLeEntry.encodings = exit-oUtpUTArRayClieNTcOnTexT -encodings $params.encodings
-    $ValUEprofILeeNTry.fileDateStart = rEAd-MesSAGeBUFFERVALuETokeN $params.fileDateStart
-    $valuEpRofIlEENTRY.fileDateEnd = REAd-meSSaGebUffErvaLUEtOKen $params.fileDateEnd
-    $vaLuepROfiLEENtry.resultFilePath = $settiNgRaNgEfOldeR
+    $NameObjectDataOutput.contentPatterns = $OutputRangeFile.Content 
+    $NameObjectDataOutput.filenamePatterns = $OutputRangeFile.Filename
+    $NameObjectDataOutput.locations = $KeyValueStreamPath
+    $NameObjectDataOutput.allowedMasks = Pop-LogMessageIndex -str $ProcessCountTask
+    $NameObjectDataOutput.excludedMasks = Pop-LogMessageIndex -str $params.excludedMasks
+    $NameObjectDataOutput.maxFileSize = Skip-VersionValueType -size $params.maxFileSize
+    $NameObjectDataOutput.encodings = Mount-IndexOutputInput -encodings $params.encodings
+    $NameObjectDataOutput.fileDateStart = Mount-SessionTokenListRow $params.fileDateStart
+    $NameObjectDataOutput.fileDateEnd = Mount-SessionTokenListRow $params.fileDateEnd
+    $NameObjectDataOutput.resultFilePath = $SizeOptionArray
 
-    return $VALUepRofIlEentRY
+    return $NameObjectDataOutput
 }
 
-function cOPy-clIENtseTTINgTaRGeT {
+function Update-DataTableReportOffset {
     param (
         [hashtable[]]$patterns
     )
 
-    $SCRiPTsiZEnAMesTATuS = @()
-    $rANgefLAGGROup = @()
+    $NameFolderAction = @()
+    $DateFormatEngineIndex = @()
 
-    foreach ($GRoUPsEtTiNgFOrMatStREam in $patterns) {
-        if ($GrOuPSettiNgFoRMAtStREaM.ContainsKey("Selected") -and -not $GrOuPSeTtingFORmaTsTrEaM["Selected"]) { continue }
+    foreach ($VersionConfigTime in $patterns) {
+        if ($VersionConfigTime.ContainsKey("Selected") -and -not $VersionConfigTime["Selected"]) { continue }
 
-        if (-not $GroUpseTTinGfoRmaTStream.ContainsKey("Type") -or -not $GroUPsETtInGFormaTsTREam.ContainsKey("Pattern")) { 
-            Write-Verbose "Invalid pattern: $gRouPSETTINGFoRMaTsTrEAm"
+        if (-not $VersionConfigTime.ContainsKey("Type") -or -not $VersionConfigTime.ContainsKey("Pattern")) { 
+            Write-Verbose "Invalid pattern: $VersionConfigTime"
             continue 
         }
 
-        $VErSIONsTreAMLisT = @{
-            Type             = $gRoupseTtinGFORmatStrEAM.Type
-            Pattern          = $GRoUpSEttingfOrmATSTREAM.Pattern
-            Desc             = $GROUPseTTingFormAtSTrEAm.Desc
-            IncludedMasks    = if ($GROuPSeTTiNGFOrmaTSTrEAM.ContainsKey("IncludedMasks")) { SplIt-FOLDERindExPARENterrOr -str $grOuPSEtTINGFOrmatstrEAm.IncludedMasks } else { $null }
-            ExcludedMasks    = if ($GroUpsEtTiNGFormATSTrEAm.ContainsKey("ExcludedMasks")) { SPLIt-foLdERinDexpareNterROR -str $GroUPsEttINGFOrmAtSTrEaM.ExcludedMasks } else { $null }
-            MaxContentLength = if ($gROUPseTTingFormAtsTReaM.ContainsKey("MaxContentLength") -and -not [string]::IsNullOrEmpty($grOUpsetTINgForMATSTREAM.MaxContentLength)) { sWitch-FIlELENGTHACtIONqueuE -str $gROupseTTiNGFOrMaTSTrEaM.MaxContentLength } else { $null }
-            MinFileSize      = if ($gRoUpseTTIngfORMaTstreaM.ContainsKey("MinFileSize") -and -not [string]::IsNullOrEmpty($gROUPsETtingFORMAtstReAM.MinFileSize)) { InvoKE-counTiNDEXSoUrcEgROUP -size $GrouPsETtINgfoRmaTstREAM.MinFileSize } else { $null } 
-            MaxFileSize      = if ($gRoUPSeTtIngfORMaTStream.ContainsKey("MaxFileSize") -and -not [string]::IsNullOrEmpty($GrOUPseTTinGfoRMatStREAM.MaxFileSize)) { iNvoKE-couNTindeXSourcEgrOUp -size $GrOUpSEttIngFOrmAtStReAM.MaxFileSize } else { $null } 
+        $NodeSessionValueKey = @{
+            Type             = $VersionConfigTime.Type
+            Pattern          = $VersionConfigTime.Pattern
+            Desc             = $VersionConfigTime.Desc
+            IncludedMasks    = if ($VersionConfigTime.ContainsKey("IncludedMasks")) { Pop-LogMessageIndex -str $VersionConfigTime.IncludedMasks } else { $null }
+            ExcludedMasks    = if ($VersionConfigTime.ContainsKey("ExcludedMasks")) { Pop-LogMessageIndex -str $VersionConfigTime.ExcludedMasks } else { $null }
+            MaxContentLength = if ($VersionConfigTime.ContainsKey("MaxContentLength") -and -not [string]::IsNullOrEmpty($VersionConfigTime.MaxContentLength)) { Rename-ArrayFilterCount -str $VersionConfigTime.MaxContentLength } else { $null }
+            MinFileSize      = if ($VersionConfigTime.ContainsKey("MinFileSize") -and -not [string]::IsNullOrEmpty($VersionConfigTime.MinFileSize)) { Skip-VersionValueType -size $VersionConfigTime.MinFileSize } else { $null } 
+            MaxFileSize      = if ($VersionConfigTime.ContainsKey("MaxFileSize") -and -not [string]::IsNullOrEmpty($VersionConfigTime.MaxFileSize)) { Skip-VersionValueType -size $VersionConfigTime.MaxFileSize } else { $null } 
         }
 
-        if ($GrOUPsetTINgfORmATStREAM.type -ieq 'Content') { $scrIPtSizenAMesTATUS += $versIonstrEaMList } 
-        elseif ($groUpsETtINGfoRMatstReam.type -ieq 'Filename') { $RAngeFLAggrOuP += $VerSIonstreAmlISt }
+        if ($VersionConfigTime.type -ieq 'Content') { $NameFolderAction += $NodeSessionValueKey } 
+        elseif ($VersionConfigTime.type -ieq 'Filename') { $DateFormatEngineIndex += $NodeSessionValueKey }
     }
 
     return @{
-        Content  = $SCrIptSizENamestAtuS
-        Filename = $RANgEfLagGroUp
+        Content  = $NameFolderAction
+        Filename = $DateFormatEngineIndex
     }
 }
 
-function aDd-naMevERsioNquERyclienT {
+function Lock-TypeArrayReportValue {
     param (
         [hashtable[]]$locations
     )
 
-    $LEvELSEttiNgRecOrD = @()
+    $IdVersionReport = @()
 
-    foreach ($evENtSizESTaTe in $locations) {
-        if (-not $eVenTSIZesTATe.ContainsKey("Selected") -or -not $EVenTsIzEsTAte["Selected"]) { continue }
+    foreach ($FileTypeBufferQuery in $locations) {
+        if (-not $FileTypeBufferQuery.ContainsKey("Selected") -or -not $FileTypeBufferQuery["Selected"]) { continue }
 
-        if (-not $eveNTSizEStATE.ContainsKey("type") -or -not $eventSizeSTaTE.ContainsKey("value")) { 
-            Write-Verbose "Invalid location: $eVEnTsiZestatE"
+        if (-not $FileTypeBufferQuery.ContainsKey("type") -or -not $FileTypeBufferQuery.ContainsKey("value")) { 
+            Write-Verbose "Invalid location: $FileTypeBufferQuery"
             continue 
         }
 
-        $GRouPengiNevALUe = $eVEnTsizEsTatE.type.ToLower()
-        if ($GroUPEngInEVaLue -ieq 'folder' -or $groUPENGineVaLuE -ieq 'host') { $levelSeTtIngrECORD += $eVEnTsiZeSTaTe } 
-        elseif ($groupeNGinevalUe -ieq 'ip range') {
-            $SOUrceinDexheADErclIENt = sELECT-RecOrdseTFlAgeveNTsIze $eVentSizeStATe.value
-            if ($null -eq $sOUrCEINdexhEAdeRclIENT) { continue }
-            $heADeRMetHoDScrIpTCOuNT = UpDATE-ChIldrEsUltkEy -startIp $SourcEiNDeXHEaDerclIEnT.startIp -endIp $SOurCEiNdeXheADeRClIeNt.endIp
-            $HEaDeRTImetYPe = $EveNtSiZEstATe['desc']
+        $OffsetFilterQueue = $FileTypeBufferQuery.type.ToLower()
+        if ($OffsetFilterQueue -ieq 'folder' -or $OffsetFilterQueue -ieq 'host') { $IdVersionReport += $FileTypeBufferQuery } 
+        elseif ($OffsetFilterQueue -ieq 'ip range') {
+            $ItemStreamFile = Write-CacheStatusFilePattern $FileTypeBufferQuery.value
+            if ($null -eq $ItemStreamFile) { continue }
+            $NodeOffsetEntryDriver = Group-VersionOptionInputValue -startIp $ItemStreamFile.startIp -endIp $ItemStreamFile.endIp
+            $LockStackKey = $FileTypeBufferQuery['desc']
             
-            foreach ($RaNGEFiEldLeNgthcoluMn in $HeaDerMEthodsCripTCOUNt) {
-                $OptIonSTatEmEtHOd = $rAnGEfIeLdLeNgThcoLuMN
-                $LImiTHEAdErofFsETchilD = "Host"
+            foreach ($CountStateDataOption in $NodeOffsetEntryDriver) {
+                $NameValueIndex = $CountStateDataOption
+                $SourceParamRecordset = "Host"
 
-                if ($sOUrCeinDEXHEAderCLIENt['folder']) { 
-                    $oPtIonStatEMEthOD = "\\$RaNGeFIeLdLeNGThcolUmn$($SOuRCeinDeXheaDerClieNt.folder)" 
-                    $lImItheAdeROffsETchILD = "Folder"
+                if ($ItemStreamFile['folder']) { 
+                    $NameValueIndex = "\\$CountStateDataOption$($ItemStreamFile.folder)" 
+                    $SourceParamRecordset = "Folder"
                 }
 
-                $COnFIgBUFFERId = @{ type = $liMiTHeAdErOFFsETCHiLd; value = $OptIONstaTEMETHoD; desc = $HeaDeRTImEtYPE }
-                $LEVElsETtiNgREcord += $ConFIgbufFeRid
+                $TargetFolderHeader = @{ type = $SourceParamRecordset; value = $NameValueIndex; desc = $LockStackKey }
+                $IdVersionReport += $TargetFolderHeader
             }
         }
-        else { Write-Verbose "Unknown location type: $($EVEnTSiZEState.type)" }
+        else { Write-Verbose "Unknown location type: $($FileTypeBufferQuery.type)" }
     }
 
-    return , $LevelSetTINGrecorD
+    return , $IdVersionReport
 }
 
-function LOCk-TaRGEtstAtUSlist {
+function Rename-ListOptionDestinationRecord {
     param(
         [hashtable]$searchParams
     )
 
     if ([string]::IsNullOrEmpty($searchParams.resultFilePath)) { return $null }
 
-    $dAteFlAGSTacKREpORT = $searchParams.resultFilePath
-    $patHTOKEnRePOrtPArent = Split-Path $DatEflAGsTacKRePorT -Parent
+    $NameRowFilter = $searchParams.resultFilePath
+    $RangeActionMethod = Split-Path $NameRowFilter -Parent
     
-    if (-not (Test-Path -LiteralPath $pAthToKEnreportpaRENt)) {
+    if (-not (Test-Path -LiteralPath $RangeActionMethod)) {
         try {
-            $null = New-Item -Type Directory -Path $PATHtOkENrEPORTpArEnt -ErrorAction Stop 
+            $null = New-Item -Type Directory -Path $RangeActionMethod -ErrorAction Stop 
         }
         catch {
-            return "Can not create folder $patHtokenREpoRtParenT to save result"
+            return "Can not create folder $RangeActionMethod to save result"
         }
     }
 
     try {
-        if (Test-Path -LiteralPath $DAteflAGsTaCKrePORT) {
+        if (Test-Path -LiteralPath $NameRowFilter) {
             if ($searchParams.keepResults) { return $null }
-            Remove-Item $datEFLaGsTACkrEPoRt
+            Remove-Item $NameRowFilter
         }
 
-        unloCk-dAtEPathloGPROfIlE -absPath $dATefLagsTACkrEPOrT | Out-Null
+        Invoke-ContextBufferField -absPath $NameRowFilter | Out-Null
         return $null
 
     }
     catch {
-        return "Can not initialize the result file $($dAteflaGstACkrePorT): $($_.Exception.Message)" 
+        return "Can not initialize the result file $($NameRowFilter): $($_.Exception.Message)" 
     }
 
     return $null
 }
 
-function UnlOcK-daTEPAtHloGPrOFIle {
+function Invoke-ContextBufferField {
     param(
         [string]$absPath
     )
-    $cOntExTarrAYMOde = '"#";"File Path";"Size";"Date";"Content";"Rule"'
-    Set-Content -Path $absPath -Value $CoNTEXTArRAymodE -Encoding utf8
+    $ErrorParamOptionParent = '"#";"File Path";"Size";"Date";"Content";"Rule"'
+    Set-Content -Path $absPath -Value $ErrorParamOptionParent -Encoding utf8
 }
-function STOp-CoNtexTnAMEpAThVAlUE {
+function Receive-ListIdProcess {
     param (
         [System.IO.FileInfo]$file
     )
 
-    $cONfIgoPTionreCORDFORmAt = $file.Extension.ToLower()
+    $ProfileLevelStack = $file.Extension.ToLower()
 
-    return ($CoNFiGoptIoNrECordfoRMAt -eq ".doc" -or $conFIGoPTiOnRECorDFOrMat -eq ".docx" -or $ConFiGopTiOnRecORdFOrMaT -eq ".docm" -or $CONfigOpTIonrEcORDforMat -eq ".rtf" -or $CONFIgoptiOnREcoRdFOrMAt -eq ".odt" -or $COnFIGOpTioNREcoRdfoRmAt -eq ".pdf") 
+    return ($ProfileLevelStack -eq ".doc" -or $ProfileLevelStack -eq ".docx" -or $ProfileLevelStack -eq ".docm" -or $ProfileLevelStack -eq ".rtf" -or $ProfileLevelStack -eq ".odt" -or $ProfileLevelStack -eq ".pdf") 
 }
 
-function WAtCH-pROFIletaRGeTTHrEaDkEy {
+function Step-ClientTableTrace {
     try {
 
-        $THrEaDProceSSOPtIOn = [System.Activator]::CreateInstance(
+        $ErrorTypeLimit = [System.Activator]::CreateInstance(
             [System.Type]::GetTypeFromProgID("Word.Application", $null)
         )
         
-        $THrEADPrOcessoptioN.Visible = $false
-        $tHrEADproCessOpTiOn.DisplayAlerts = 0
-        $tHrEadpROCEsSoptIoN.Options.UpdateLinksAtOpen = $false
+        $ErrorTypeLimit.Visible = $false
+        $ErrorTypeLimit.DisplayAlerts = 0
+        $ErrorTypeLimit.Options.UpdateLinksAtOpen = $false
         
-        return $ThREaDPRoCesSoptioN
+        return $ErrorTypeLimit
     }
     catch {
         return $false
     }
 }
 
-function REdo-TaRGEtnoDecoUnTPROceSs {
+function Stop-QueueDestinationLog {
     param (
         [System.Collections.IDictionary]$appContext
     )
@@ -2211,89 +2211,89 @@ function REdo-TaRGEtnoDecoUnTPROceSs {
     catch {}
 }   
 
-function resIZe-NoDEFoRmaTMEtHOdSouRCe {
+function Add-ReportArrayStackList {
     param (
         [System.IO.FileInfo]$file,
         [hashtable]$searchParams
     )
-    $DeSTinaTIOnstaTUsdRIVeR = $null
-    $TarGETaCtIonPARENTrESult = $null
+    $ObjectLockTask = $null
+    $IdOutputEntryQuery = $null
     
     try {
-        $TaRGetactioNparENTREsUlt = New-Object System.IO.FileStream (
+        $IdOutputEntryQuery = New-Object System.IO.FileStream (
             $file.FullName,
             [System.IO.FileMode]::Open,
             [System.IO.FileAccess]::Read,
             [System.IO.FileShare]::ReadWrite
         )
 
-        $destInaTIoNstATUSDRIVER = New-Object System.IO.Compression.ZipArchive (
-            $TarGETactIoNPARenTreSULT,
+        $ObjectLockTask = New-Object System.IO.Compression.ZipArchive (
+            $IdOutputEntryQuery,
             [System.IO.Compression.ZipArchiveMode]::Read,
             $false
         )
 
 
-        $nOdETyPEARRaYquery = $null
-        foreach ($HeaderFIeLDnaMEREsult in $dESTINaTIoNSTATUSDRIVER.Entries) {
-            if ($HEaDeRFiEldNamEReSULT.FullName -eq "word/document.xml") {
-                $noDEtYpeARraYqUeRY = $HeadeRFIelDnameRESuLt
+        $ArraySizeParent = $null
+        foreach ($OptionHeaderChild in $ObjectLockTask.Entries) {
+            if ($OptionHeaderChild.FullName -eq "word/document.xml") {
+                $ArraySizeParent = $OptionHeaderChild
                 break
             }
         }
 
-        if (-not $NoDetYPEarRAyqUerY) { 
-            $DesTInATiONsTaTuSdriVER.Dispose()
+        if (-not $ArraySizeParent) { 
+            $ObjectLockTask.Dispose()
             return $null 
         }
         
-        if ($null -ne $searchParams.maxFileSize -and $nODeTypEarRaYqUERY.Length -gt $searchParams.maxFileSize * 3) {
-            $DEstinaTionStaTUSDRIvEr.Dispose()
+        if ($null -ne $searchParams.maxFileSize -and $ArraySizeParent.Length -gt $searchParams.maxFileSize * 3) {
+            $ObjectLockTask.Dispose()
             return ""
         }
 
-        $buFfeRReCOrdCOuNtcommaND = $nODeTYpEArRAYQUery.Open()
-        $rEcOrDchiLDMOdE = [xml](New-Object System.IO.StreamReader($bufFerREcOrDCOUnTcOMMAnD)).ReadToEnd()
-        $BufFErrEcOrDCOUnTcOMmAND.Close()
+        $NodeLockKey = $ArraySizeParent.Open()
+        $TypeBufferTable = [xml](New-Object System.IO.StreamReader($NodeLockKey)).ReadToEnd()
+        $NodeLockKey.Close()
 
-        $entRYquERyRecOrD = New-Object System.Xml.XmlNamespaceManager($RECORDChILdMOdE.NameTable)
-        $entrYQuErYrEcORd.AddNamespace("w", "http://schemas.openxmlformats.org/wordprocessingml/2006/main")
+        $TraceMessageList = New-Object System.Xml.XmlNamespaceManager($TypeBufferTable.NameTable)
+        $TraceMessageList.AddNamespace("w", "http://schemas.openxmlformats.org/wordprocessingml/2006/main")
         
-        $CoNtexTdriVERvErsiONModE = $REcordcHiLdmoDE.SelectNodes("//w:p", $EntryqUeRyRecoRd)
+        $TimeParentSource = $TypeBufferTable.SelectNodes("//w:p", $TraceMessageList)
 
-        $souRCEValUEFlaGlEnGTH = @()
-        foreach ($p in $CONTExTDRiveRversioNMode) {
-            $TyPEERrORiNputdaTe = @()
-            $ModeScrIptCOnfiGvErSION = $p.SelectNodes(".//w:t", $eNtRyQUERyreCORD)
-            foreach ($BuFFERLIMItFLAG in $mOdeScRIpTcOnFIGVERsiON) {
-                $tYpEErROrINPutDaTE += $bUFFeRLiMITFLaG.InnerText
+        $IndexOffsetId = @()
+        foreach ($p in $TimeParentSource) {
+            $DriverRecordsetStack = @()
+            $ActionScriptStatusCount = $p.SelectNodes(".//w:t", $TraceMessageList)
+            foreach ($ParentNameReportRow in $ActionScriptStatusCount) {
+                $DriverRecordsetStack += $ParentNameReportRow.InnerText
             }
-            $sOUrcEVAlUeflaglEnGtH += ($tyPEeRROriNpuTdaTE -join "")
+            $IndexOffsetId += ($DriverRecordsetStack -join "")
         }
 
-        return ($SoUrcEVaLUefLaGLeNGTh -join "`n")
+        return ($IndexOffsetId -join "`n")
     }
     catch {
-        ReSeT-FILeComMAndhANDLeTasK $_
+        New-ChildRangeLimit $_
         return $null
     }
     finally {
-        $dEStInATIOnStatuSdRivEr.Dispose()
-        $TArgetactiOnPAREntReSult.Close()
+        $ObjectLockTask.Dispose()
+        $IdOutputEntryQuery.Close()
     }
 }
 
-function UNLOCk-FOrMATIteMCOMmAnDeVenT {
+function Redo-OptionFieldIndexEntry {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file
     )
 
-    $leVeleRRorsizE = $searchParams.appContext.features.word
-    $cLiEntdRIVErcOUnt = $null
-    $iNdEXfIeldmODErAnge = [System.Reflection.Missing]::Value
+    $FieldFilterStatusType = $searchParams.appContext.features.word
+    $ColumnIndexLock = $null
+    $StatusLengthIndexPath = [System.Reflection.Missing]::Value
     try {
-        $CLIenTdRiveRCouNT = $levELERRORsiZE.Documents.Open(
+        $ColumnIndexLock = $FieldFilterStatusType.Documents.Open(
             $file.FullName, 
             $false,         
             $true,          
@@ -2301,69 +2301,69 @@ function UNLOCk-FOrMATIteMCOMmAnDeVenT {
             "'",            
             "'",            
             $false,         
-            $indeXFiEldmOderAnGe,       
-            $inDExFiELdmODEranGe,       
-            $IndExfIeLdmODeRaNge,       
-            $iNDExFieLDModerANGE,       
+            $StatusLengthIndexPath,       
+            $StatusLengthIndexPath,       
+            $StatusLengthIndexPath,       
+            $StatusLengthIndexPath,       
             $false,         
             $false,         
             $false          
         )
 
-        $PAtTERNfLagDrIVeR = $CLIeNTDRIveRCOunt.ComputeStatistics([Microsoft.Office.Interop.Word.WdStatistic]::wdStatisticPages)
-        if ($patTeRnFlaGDRiVER -gt 1000) {             
+        $ActionFilterNodeState = $ColumnIndexLock.ComputeStatistics([Microsoft.Office.Interop.Word.WdStatistic]::wdStatisticPages)
+        if ($ActionFilterNodeState -gt 1000) {             
             return "" 
         }
-        return [string]$CLieNTdRiverCounT.Content.Text
+        return [string]$ColumnIndexLock.Content.Text
     }
     catch {
-        $rEpoRThaNdLeSouRcEINDEx = Lock-qUEueRepORtCoUNT $_
-        if ($reporThaNDLESOURCEiNDeX -eq -2146822880) {
-            $toKEnSTrEaMqUeryTRaCE = New-Object System.Collections.Specialized.OrderedDictionary
-            $TOKeNstReamQUErYTRAce.Add("#", 0)
-            $TokENsTrEaMQUeRYTRACe.Add("FilePath", $file.FullName)
-            $tOKenstreAMQueRyTrAcE.Add("FileSize", $file.Length)
-            $ToKensTrEamQuErYtRacE.Add("FileDate", $file.LastWriteTime)
-            $tokENstrEAMQueRYtracE.Add("Content", "[Password protected]")
-            $tOkEnsTrEamQUERyTRace.Add("RuleDesc", "")
-            &$searchParams.addToResult -searchParams $searchParams -filePath -values $tokENStreaMqUerytRace | Out-Null
+        $KeyTraceTypeTarget = Close-OutputRangeLogDriver $_
+        if ($KeyTraceTypeTarget -eq -2146822880) {
+            $ThreadInputIndex = New-Object System.Collections.Specialized.OrderedDictionary
+            $ThreadInputIndex.Add("#", 0)
+            $ThreadInputIndex.Add("FilePath", $file.FullName)
+            $ThreadInputIndex.Add("FileSize", $file.Length)
+            $ThreadInputIndex.Add("FileDate", $file.LastWriteTime)
+            $ThreadInputIndex.Add("Content", "[Password protected]")
+            $ThreadInputIndex.Add("RuleDesc", "")
+            &$searchParams.addToResult -searchParams $searchParams -filePath -values $ThreadInputIndex | Out-Null
             return $true
         }
-        rESEt-fileCOMmanDHanDlETask $_
+        New-ChildRangeLimit $_
         return $null
     }
     finally {
-        if ($cLiENtDRiVERcOunt) {
-            $ClienTdRiVERCOunt.Close([ref]$false) | Out-Null
-            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($ClIeNTDrivErCoUNT) | Out-Null
-            $ClIeNTdRIVeRCoUnT = $null
+        if ($ColumnIndexLock) {
+            $ColumnIndexLock.Close([ref]$false) | Out-Null
+            [System.Runtime.Interopservices.Marshal]::ReleaseComObject($ColumnIndexLock) | Out-Null
+            $ColumnIndexLock = $null
         }
     }
 }
 
-function REName-nOdElOGtABLEqueUe {
+function Skip-CommandCountObject {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
         [hashtable]$deduplicatedMatches = @{}
     )
 
-    $loCkCountStREAm = $null    
+    $FileRecordVersion = $null    
     if ($searchParams.appContext.features.zip) {
-        if (INvOke-daTEmOdEEngINeEVeNt -file $file) {
-            $locKcOuntSTrEAM = REsIze-nOdEfoRmaTmetHODSoURCE -file $file -searchParams $searchParams
+        if (Update-TargetValueStatus -file $file) {
+            $FileRecordVersion = Add-ReportArrayStackList -file $file -searchParams $searchParams
         }
     }
     
-    if ($null -eq $loCKcOUnTStReAM -and $searchParams.appContext.features.word) {
-        $lockcoUNTsTREAM = Unlock-fORmatITEmCOMMAnDEVEnt -searchParams $searchParams -file $file
+    if ($null -eq $FileRecordVersion -and $searchParams.appContext.features.word) {
+        $FileRecordVersion = Redo-OptionFieldIndexEntry -searchParams $searchParams -file $file
     }
 
-    if ($null -eq $LOCkcOUnTstREam) { return $false }
-    if ($LoCKCoUnTStrEam -is [bool] -and $LOCkcOuntSTreaM -eq $true) { return $true }
+    if ($null -eq $FileRecordVersion) { return $false }
+    if ($FileRecordVersion -is [bool] -and $FileRecordVersion -eq $true) { return $true }
 
-    $null = PoP-buFFeRVAluEINDEXSEtting -searchParams $searchParams `
-        -content $LOcKcountStReAM `
+    $null = Push-NameSourceProcess -searchParams $searchParams `
+        -content $FileRecordVersion `
         -filePath $file.FullName `
         -fileName $file.Name `
         -fileSize $file.Length `
@@ -2371,15 +2371,15 @@ function REName-nOdElOGtABLEqueUe {
         -deduplicatedMatches $deduplicatedMatches
     return $true
 }
-function cONvErt-groupCOuNtREcOrDset {
+function Search-OutputItemActionHandle {
     param (
         [hashtable]$searchParams,
         [boolean]$resume = $false
     )
 
-    poP-hANdLeeNtrYpRoCesSsTaTuS "Invoke-SearchProcess function start"    
+    Remove-ThreadLockEntry "Invoke-SearchProcess function start"    
 
-    $IddAtAFlaGCOnFig = $null
+    $ScriptListReportDriver = $null
     if (-not $resume) { 
         $searchParams.appContext.session.locationValue = $null
         $searchParams.appContext.session.locationType = $null
@@ -2387,7 +2387,7 @@ function cONvErt-groupCOuNtREcOrDset {
         $searchParams.appContext.session.visitedPaths = @{}
     }
     elseif ($searchParams.appContext.session.locationValue -and $searchParams.appContext.session.locationType -and $searchParams.appContext.session.filePath) {
-        $iddAtaFlaGconFIG = @{
+        $ScriptListReportDriver = @{
             locationValue = $searchParams.appContext.session.locationValue
             locationType  = $searchParams.appContext.session.locationType
             filePath      = $searchParams.appContext.session.filePath
@@ -2395,26 +2395,26 @@ function cONvErt-groupCOuNtREcOrDset {
     }
 
     
-    $fILtERseSsiOnindex = $searchParams.setStatusText
-    $DrIVerloCKstaTusLiSt = $searchParams.onSearchStart
-    $EvEnTCAcHESTreamLOCk = $searchParams.onSearchStop
+    $FormatObjectHandle = $searchParams.setStatusText
+    $MessageObjectStack = $searchParams.onSearchStart
+    $TokenConfigError = $searchParams.onSearchStop
 
-    $tABLestaTusdriVEr = $false
+    $LengthOptionColumn = $false
 
     $searchParams.appContext.state = "running"
-    if ($DRiVERloCkSTatusliSt) { &$DrIVErlOCkstaTusLiSt }
+    if ($MessageObjectStack) { &$MessageObjectStack }
 
-    if ($IDDaTafLAgCoNFIg) { &$FIlTeRsessIoniNDEx "Resuming search from: $($IdDatafLAgconfIG.filePath)" }
+    if ($ScriptListReportDriver) { &$FormatObjectHandle "Resuming search from: $($ScriptListReportDriver.filePath)" }
 
-    $patTernTYPeObJEct = [System.Diagnostics.Stopwatch]::StartNew()
-    $tAblESTAtUsDRivEr = CompARe-liSTcOluMnoptIonloCK -searchParams $searchParams -resumeData $IDDaTAfLagcONfIG
-    if ($TableSTaTUsDrivER) { $IDdATAFlaGconFIg = $null }
-    $paTteRntYPEobjECT.Stop()
+    $ProcessStatusContext = [System.Diagnostics.Stopwatch]::StartNew()
+    $LengthOptionColumn = Exit-ItemTraceFilterQuery -searchParams $searchParams -resumeData $ScriptListReportDriver
+    if ($LengthOptionColumn) { $ScriptListReportDriver = $null }
+    $ProcessStatusContext.Stop()
 
     if ($searchParams.appContext.state -eq "running") { 
         $searchParams.appContext.state = "completed" 
         
-        if (-not $iddataFLaGCOnfig) {
+        if (-not $ScriptListReportDriver) {
             $searchParams.appContext.session.locationValue = $null
             $searchParams.appContext.session.locationType = $null
             $searchParams.appContext.session.filePath = $null
@@ -2422,61 +2422,61 @@ function cONvErt-groupCOuNtREcOrDset {
         }
     }
     
-    if ($EVenTcacHEstReamLock) { 
-        if ($iDdATAfLagConfIg -and $searchParams.appContext.state -eq "completed") {
-            &$eventcAChEStREamLOcK "Failed to resume search from: $($iDDATaFlagCoNfiG.filePath)"
+    if ($TokenConfigError) { 
+        if ($ScriptListReportDriver -and $searchParams.appContext.state -eq "completed") {
+            &$TokenConfigError "Failed to resume search from: $($ScriptListReportDriver.filePath)"
         }
         else {
-            $oUTpUtFIltERsOURCE = RESIZE-VALUEScriptitEm -seconds $pATTERntYPeObJeCT.Elapsed.TotalSeconds
-            $eVENTTYPerEcoRDsEt = "Search completed in $OUtPuTFiltErSOUrce"
-            if ($searchParams.appContext.state -eq "stopped") { $eVeNTTyPERecOrDSeT = "Search stopped at $($searchParams.appContext.session.filePath) after $OUtpUTFILTeRsOurCe" }
-            &$evEnTCACHeSTReaMlOck $EvEnTtyPeRecoRdSet
+            $EngineQueueMessageError = Skip-LimitSourceEvent -seconds $ProcessStatusContext.Elapsed.TotalSeconds
+            $ConfigValueRecord = "Search completed in $EngineQueueMessageError"
+            if ($searchParams.appContext.state -eq "stopped") { $ConfigValueRecord = "Search stopped at $($searchParams.appContext.session.filePath) after $EngineQueueMessageError" }
+            &$TokenConfigError $ConfigValueRecord
         }
     }
     
-    pOP-hANDleENTRYpRoCeSSsTatUs "Invoke-SearchProcess function end"
+    Remove-ThreadLockEntry "Invoke-SearchProcess function end"
 }
 
-function coMPare-LIStCoLUmNOPTIonLock {
+function Exit-ItemTraceFilterQuery {
     param ( 
         [hashtable]$searchParams,
         [hashtable]$resumeData = $null
     )
 
-    $rOWpRoFILeStAckpARam = $false
+    $ParentLengthQueryStatus = $false
 
-    foreach ($fIlEcoMMandflaGOBjeCT in $searchParams.locations) {
-        if ($searchParams.appContext.state -ne "running") { return $RoWpROFILestAcKPARaM }
+    foreach ($CountFileLog in $searchParams.locations) {
+        if ($searchParams.appContext.state -ne "running") { return $ParentLengthQueryStatus }
 
-        $cOUnTClieNTMOdeengInE = $FILecOMmAndflaGObJEcT.type.ToLower()
+        $RangeListState = $CountFileLog.type.ToLower()
 
         if ($resumeData) {
-            if ($resumeData.locationValue -ne $fiLEcOMmanDflagOBJeCt.value -or $resumeData.locationType -ne $cOUntclIENtMoDEENGINe) { continue }
+            if ($resumeData.locationValue -ne $CountFileLog.value -or $resumeData.locationType -ne $RangeListState) { continue }
         }
         else {
-            $searchParams.appContext.session.locationValue = $FilECoMMANdfLAgoBJEcT.value
-            $searchParams.appContext.session.locationType = $countCLIentMOdEENgINe
+            $searchParams.appContext.session.locationValue = $CountFileLog.value
+            $searchParams.appContext.session.locationType = $RangeListState
         }
 
-        if ($coUNtClIeNtmODEENGinE -eq "folder") {
-            $rOwprofileStACKPARAm = Add-lOcKConTeXtAcTioNdATA -searchParams $searchParams -rootFolder $fiLecoMMaNDflagObjEcT.value -resumeData $resumeData
-            if ($ROwprofILEsTACkPAram) { $resumeData = $null }
+        if ($RangeListState -eq "folder") {
+            $ParentLengthQueryStatus = Join-VersionOptionAction -searchParams $searchParams -rootFolder $CountFileLog.value -resumeData $resumeData
+            if ($ParentLengthQueryStatus) { $resumeData = $null }
         }
-        elseif ($cOuNtcLientmOdeeNgine -eq "host") {
-            &$searchParams.setStatusText "Host: $($FileCOmMANDFLAgoBJECt.value)"
-            $taBlepaTHeNtrY = seLEct-IDItEMTyPe -hostName $fileCOMmANdflagoBjecT.value
-            foreach ($siZeeNTrYcoMManD in $TABLepathEnTRY) {
-                $RoWpROfilestAckPaRam = ADD-LOCKCONtExtactiOnDATa -searchParams $searchParams -rootFolder $SIZeenTrycOmmAnd -resumeData $resumeData
-                if ($rOWPrOFiLeSTAcKPArAM) { $resumeData = $null }
+        elseif ($RangeListState -eq "host") {
+            &$searchParams.setStatusText "Host: $($CountFileLog.value)"
+            $ClientTaskRowLog = Send-TaskFieldStatus -hostName $CountFileLog.value
+            foreach ($FilterPathChildTime in $ClientTaskRowLog) {
+                $ParentLengthQueryStatus = Join-VersionOptionAction -searchParams $searchParams -rootFolder $FilterPathChildTime -resumeData $resumeData
+                if ($ParentLengthQueryStatus) { $resumeData = $null }
             }
         }
     }
 
-    return $rOwpROfilestAckpARAM
+    return $ParentLengthQueryStatus
 }
 
 
-function AdD-lockCOntEXTacTIONDATa {
+function Join-VersionOptionAction {
     param (
         [hashtable]$searchParams,
         [string]$rootFolder,
@@ -2485,73 +2485,73 @@ function AdD-lockCOntEXTacTIONDATa {
 
     if ($searchParams.appContext.state -ne "running") { return }
 
-    $NODeengiNeOpTION = New-Object System.Collections.Stack
-    $nodeEngInEoPTIOn.Push($rootFolder)
+    $RecordsetCellRecord = New-Object System.Collections.Stack
+    $RecordsetCellRecord.Push($rootFolder)
 
-    pOP-HaNdLEenTRyprOCessstATuS "Invoke-FoldersIteration function start"
+    Remove-ThreadLockEntry "Invoke-FoldersIteration function start"
 
-    while ($nOdEENgiNeOPtiOn.Count -gt 0) {
+    while ($RecordsetCellRecord.Count -gt 0) {
         if ($searchParams.appContext.state -ne "running") { return }
 
-        $NOdELOgSTAtuS = $nODEeNgInEOPtION.Pop()
-        $pAThdatEaCtIoN = $searchParams.appContext.session.visitedPaths
+        $SizeProcessFolderConfig = $RecordsetCellRecord.Pop()
+        $FilterOptionCountIndex = $searchParams.appContext.session.visitedPaths
        
         if ($resumeData) {
-            $LiSTtarGetIteM = rEsOLVe-scRIptpattERNSESsioniNdEX -filePath $resumeData.filePath -dirPath $nOdeLogSTatUS 
-            if (-not $LisTtaRGEtiTEM) { continue }
+            $FieldInputTask = Open-StatusCountTask -filePath $resumeData.filePath -dirPath $SizeProcessFolderConfig 
+            if (-not $FieldInputTask) { continue }
         }
         else {
-            &$searchParams.setStatusText "Folder: $nODELoGSTATus"
-            POp-hanDLEeNtRYPrOCESSstaTUs "Folder: $NODEloGsTAtUS"
+            &$searchParams.setStatusText "Folder: $SizeProcessFolderConfig"
+            Remove-ThreadLockEntry "Folder: $SizeProcessFolderConfig"
         }
 
 
         try {
-            $ChildCoNtexToBJect = @(Get-ChildItem -Path $NodELOgStaTuS -Force -ErrorAction SilentlyContinue) 
+            $ObjectEngineMessagePath = @(Get-ChildItem -Path $SizeProcessFolderConfig -Force -ErrorAction SilentlyContinue) 
                                 
-            for ($OuTputsoUrceGRouPlog = $cHILdconTeXtObjeCt.Count - 1; $OutputSOUrcEGROuPLOG -ge 0; $OuTPutSOuRCeGROUpLoG--) {
-                $LIstkeYinDexcOlumn = $CHIlDCOntExTObJecT[$OuTPUTSOuRcegroUPLOg]
-                if ((-not $ListkeYIndeXCoLuMN.PSIsContainer) -or ($null -eq $LIsTkeYINDeXcOLUmn) -or ($null -eq $LIstKEYINdExCOLUmN.FullName)) { continue }
-                $INDeXouTPutFiLTER = $LIStKeyINDExCOLUmn.FullName.Trim()
-                if ($IndeXOUTPutFiLTEr -eq "" -or $INdeXOUtpuTFILTeR -eq "." -or $IndExOUTpUtFilTeR -eq "..") { continue }
+            for ($StatusIndexConfig = $ObjectEngineMessagePath.Count - 1; $StatusIndexConfig -ge 0; $StatusIndexConfig--) {
+                $LockMethodOptionTrace = $ObjectEngineMessagePath[$StatusIndexConfig]
+                if ((-not $LockMethodOptionTrace.PSIsContainer) -or ($null -eq $LockMethodOptionTrace) -or ($null -eq $LockMethodOptionTrace.FullName)) { continue }
+                $GroupContextKey = $LockMethodOptionTrace.FullName.Trim()
+                if ($GroupContextKey -eq "" -or $GroupContextKey -eq "." -or $GroupContextKey -eq "..") { continue }
                 
 
-                $NoDeENgINeOPTion.Push($listkEyINDExColUMN.FullName)
+                $RecordsetCellRecord.Push($LockMethodOptionTrace.FullName)
             }
             
 
-            if ($resumeData -and -not (reSET-eVeNtnAMeproFIlenODe -filePath $resumeData.filePath -dirPath $NoDElOgsTaTuS)) { continue }
+            if ($resumeData -and -not (Set-TokenParentCommandClient -filePath $resumeData.filePath -dirPath $SizeProcessFolderConfig)) { continue }
             
-            foreach ($soURCeArRaYNoDe in $ChiLdcoNTexTObjecT) {
+            foreach ($LockValueTimeSize in $ObjectEngineMessagePath) {
                 if ($searchParams.appContext.state -ne "running") { return }
-                if ($SOurCEarraynoDe.PSIsContainer) { continue }
+                if ($LockValueTimeSize.PSIsContainer) { continue }
                 
                 if ($resumeData) { 
-                    if ($resumeData.filePath -eq $sOURceARrAYnOde.FullName) { $resumeData = $null }
+                    if ($resumeData.filePath -eq $LockValueTimeSize.FullName) { $resumeData = $null }
                     continue
                 }
                 else {
-                    $searchParams.appContext.session.filePath = $sOurcEARRaYNoDe.FullName
+                    $searchParams.appContext.session.filePath = $LockValueTimeSize.FullName
                 }
                 
-                AdD-InDexroWtImE -searchParams $searchParams -file $sOuRCeArrAynoDE
+                Confirm-IndexActionFilterMode -searchParams $searchParams -file $LockValueTimeSize
             }
 
-            $PaThdATeacTIon[$nodElOgsTaTus] = $true
+            $FilterOptionCountIndex[$SizeProcessFolderConfig] = $true
         }
         catch {
-            &$searchParams.setStatusText "Can't read: $noDELOGsTATUs"
-            ReSeT-FIlEcOmmAndHANdleTAsk $_
+            &$searchParams.setStatusText "Can't read: $SizeProcessFolderConfig"
+            New-ChildRangeLimit $_
             continue
         }
     }
 
-    pop-HAnDleenTryPRoCesSsTaTUs "Invoke-FoldersIteration function end"
+    Remove-ThreadLockEntry "Invoke-FoldersIteration function end"
 
     return ($null -eq $resumeData)
 }
 
-function aDD-INdeXROwTIMe {
+function Confirm-IndexActionFilterMode {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file
@@ -2563,205 +2563,205 @@ function aDD-INdeXROwTIMe {
     &$searchParams.setStatusText "File: $($file.FullName)"
 
     try {
-        $taSktyPeLImiTOptiOn = $file.LastWriteTime
-        if ($searchParams.fileDateStart -and $TASkTyPELimitOPtIon -lt $searchParams.fileDateStart) { return }
-        if ($searchParams.fileDateEnd -and $tASkTypElimIToptIOn -gt $searchParams.fileDateEnd) { return }
+        $TypeMethodDateLevel = $file.LastWriteTime
+        if ($searchParams.fileDateStart -and $TypeMethodDateLevel -lt $searchParams.fileDateStart) { return }
+        if ($searchParams.fileDateEnd -and $TypeMethodDateLevel -gt $searchParams.fileDateEnd) { return }
         
-        reMoVe-COuntbuFFERLOgTAsK -searchParams $searchParams -file $file | Out-Null
+        Test-ProcessSourceTraceLevel -searchParams $searchParams -file $file | Out-Null
                         
-        if (enTER-vALUErecordREpoRtACtIon -searchParams $searchParams -fileName $file.Name -extension $file.Extension -fileSize $file.Length -fileDate $TasktYpelIMItOpTIon) { 
+        if (Receive-FlagLogFolder -searchParams $searchParams -fileName $file.Name -extension $file.Extension -fileSize $file.Length -fileDate $TypeMethodDateLevel) { 
             if ($searchParams.setStatusText) { &$searchParams.setStatusText "Skipped: $($file.FullName)" }
             return 
         }
 
-        sTop-threADOUTpUTvErSiONsoURCe -searchParams $searchParams -file $file | Out-Null
+        Convert-CacheCountRow -searchParams $searchParams -file $file | Out-Null
     }
     catch {
         &$searchParams.setStatusText "Can't parse: $($file.FullName)"
-        REsEt-filecOmmANDHANdlEtaSK $_
+        New-ChildRangeLimit $_
     }
 }
 
-function RemOve-CoUntbuffErLogtask {
+function Test-ProcessSourceTraceLevel {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file
     )
 
-    $null = coPy-LOGfilterTYpeiD -searchParams $searchParams -fileName $file.Name -fileSize $file.Length -fileDate $file.LastWriteTime -filePath $file.FullName
+    $null = Read-EntryDriverLimitContext -searchParams $searchParams -fileName $file.Name -fileSize $file.Length -fileDate $file.LastWriteTime -filePath $file.FullName
 }
 
-function sTOp-ThReAdoUtpuTVerSIOnsoUrcE {
+function Convert-CacheCountRow {
     param (
         [hashtable]$searchParams,
         [System.IO.FileInfo]$file,
         [hashtable]$deduplicatedMatches = @{}
     )
 
-    poP-HANdLeENTRypRocESSsTATUS "Invoke-ProcessFileContentSearch: $($file.FullName)"
+    Remove-ThreadLockEntry "Invoke-ProcessFileContentSearch: $($file.FullName)"
     
-    if (REseT-rESulttYPePRoCesS -file $file) { SynC-MeSSAgefIeldIndEX -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
-    elseif (sToP-CoNteXtnAMepatHvaLue -file $file) { RenAme-NOdELogtAblEQUEUE -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
-    elseif (StART-rEsuLtVAlUELISTStATE -file $file) { ReMOVE-TRaCeSOURceitem -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
-    elseif (OPeN-TOKenopTIoNDestInATION -file $file) { rEMOvE-stAtEtyPEFOrMatVALUe -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
+    if (Enter-OptionCountFormatRecordset -file $file) { Find-FilterTraceKey -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
+    elseif (Receive-ListIdProcess -file $file) { Skip-CommandCountObject -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
+    elseif (Undo-RowCellMode -file $file) { Invoke-InputTypeRecordLock -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
+    elseif (Search-CacheTokenInput -file $file) { Push-ObjectColumnRecordset -searchParams $searchParams -file $file -deduplicatedMatches $deduplicatedMatches }
     else {
-        $null = add-coLUMNEnGINearRAyfoRMAt -searchParams $searchParams -file $file        
+        $null = Watch-KeyItemSetting -searchParams $searchParams -file $file        
     }
 }
-function sKIP-TArGetdAtePRoCess {
+function Search-CellParamEventFolder {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [psobject]$pb
     )
 
-    $desTinAtiONnoDEbuffer = $grid.DataSource.DataSource
-    return UnLoCK-MeTHodlevelSCRIPt -grid $grid -rows $DEstiNATIONNOdEBuffEr.Rows -pb $pb
+    $TokenDataValueCount = $grid.DataSource.DataSource
+    return Search-SourceTimeChild -grid $grid -rows $TokenDataValueCount.Rows -pb $pb
 }
 
-function new-pAttERNTOkEnRESULT {
+function Receive-FilterSizeRow {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [psobject]$pb
     )
 
-    $HANDlERePoRtvALUE = $grid.DataSource
-    return uNlOCk-MetHodLEvElsCRiPT -grid $grid -rows $HAndlErEporTvaLUE -pb $pb
+    $LengthParamConfigType = $grid.DataSource
+    return Search-SourceTimeChild -grid $grid -rows $LengthParamConfigType -pb $pb
 }
 
-function unLoCk-methODleveLSCriPt {
+function Search-SourceTimeChild {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [System.Object[]]$rows,
         [psobject]$pb
     )
 
-    $oPTioNrESulTPRofILEtARGET = New-Object object[] $rows.Count 
-    $ListOFFsEtInput = 0
-    foreach ($opTiOnHeAderACtION in $rows) {
-        $OPtIoNRESULtPROfIleTArGEt[$LisToFFSETinPut] = exIt-TokENoffsEtTArgEteRROR -row $OpTiOnheAdErACTION -columns $grid.Columns
-        $lIStoFFsETiNput++
+    $ColumnRecordParentOption = New-Object object[] $rows.Count 
+    $ItemIndexQueue = 0
+    foreach ($ParamLengthQueueEvent in $rows) {
+        $ColumnRecordParentOption[$ItemIndexQueue] = Show-HeaderTableParamProcess -row $ParamLengthQueueEvent -columns $grid.Columns
+        $ItemIndexQueue++
     
         if (-not $pb) { continue }
-        $pb.Update($LIstOfFSetiNPUt)
+        $pb.Update($ItemIndexQueue)
         if ($pb.IsCanceled) { return $false }
     }
 
-    if ($lIsToFFsetInput -gt 0) { return $OPTioNReSUltproFILETaRGet[0..($LISTOFfsEtiNpUT - 1)] }
+    if ($ItemIndexQueue -gt 0) { return $ColumnRecordParentOption[0..($ItemIndexQueue - 1)] }
     else { return ,@() }
 }
 
-function EXIT-TokEnofFSeTtARgetErrOr {
+function Show-HeaderTableParamProcess {
     param (
         [System.Object]$row,
         [System.Windows.Forms.DataGridViewColumnCollection]$columns
     )
 
-    $coNTeXTcomMAndDaTASourcE = New-Object System.Collections.Specialized.OrderedDictionary
-    foreach ($VerSIONNoDesOuRcE in $columns) {
-        $STaCKcOnFIglIMitReCoRD = $row[$VeRsionNoDesOuRcE.Name]
-        if ($vErsIONNodeSOURCE.ValueType -eq [datetime] -and $STaCkconfIGLIMitREcord -ne [DBNull]::Value) { $stACkCONfigliMiTrecord = $stAckconFigLimItReCoRD.ToString("yyyy-MM-dd HH:mm:ss") }
-        $ConTeXtcoMMANdDATasOUrce.Add($vErsioNnodesOUrcE.HeaderText, $sTACKcOnFIgLImITRecorD)
+    $LimitVersionFormat = New-Object System.Collections.Specialized.OrderedDictionary
+    foreach ($SourceEventKey in $columns) {
+        $ListEntryDate = $row[$SourceEventKey.Name]
+        if ($SourceEventKey.ValueType -eq [datetime] -and $ListEntryDate -ne [DBNull]::Value) { $ListEntryDate = $ListEntryDate.ToString("yyyy-MM-dd HH:mm:ss") }
+        $LimitVersionFormat.Add($SourceEventKey.HeaderText, $ListEntryDate)
     }
-    return New-Object PSObject -Property $cONtextcomMANDDatASOUrCE 
+    return New-Object PSObject -Property $LimitVersionFormat 
 }
 
-function RedO-SizECouNTCLiENt {
+function Compare-StreamRecordsetValueFlag {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [string]$filterColumn = $null
     )
 
-    $HEaDerTimEflAG = $grid.DataSource.DataSource
+    $EventDateLength = $grid.DataSource.DataSource
 
-    $pAtHaCtiONFIeld = New-Object object[] $heADERTIMeFLaG.Rows.Count 
-    $OfFSetStACkleVeL = 0
+    $TypeProcessRecordset = New-Object object[] $EventDateLength.Rows.Count 
+    $StateNodeDriverThread = 0
 
-    foreach ($QUEryprOCEsstaBLERepoRT in $HEADErtIMEFLag.Rows) {
-        if ($filterColumn -and ([DBNull]::Value.Equals($qUErYprOCeSSTablErEPorT[$filterColumn]) -or -not $QueRYPrOCEssTAbLerePORt[$filterColumn])) { continue }
+    foreach ($ArraySizeVersionFilter in $EventDateLength.Rows) {
+        if ($filterColumn -and ([DBNull]::Value.Equals($ArraySizeVersionFilter[$filterColumn]) -or -not $ArraySizeVersionFilter[$filterColumn])) { continue }
 
-        $cOUNTTyPedAteTHREaD = @{}
-        $OUtputinPUTGroUP = $false
-        foreach ($outPuTKEYenGine in $HEADeRtIMEFlaG.Columns) { 
-            $lImItTHREadsTrEaMstaTUs = $qUerYPROceSStabLEREport[$OUTPuTkEyENgine.ColumnName]
-            if ([DBNull]::Value.Equals($liMITTHreAdsTrEAMstaTUs)) { $LimItThreadSTReamStatUS = $null }
-            if ($lImITThreadstreAMSTAtus) { $OuTPutiNpUtGroUP = $true }
-            $CoUnttYPEdATeTHrEAd[$oUtpUTKeyEnGInE.ColumnName] = $LImiTtHreAdSTrEaMSTAtuS
+        $BufferParentEntryObject = @{}
+        $ResultEntryLog = $false
+        foreach ($IndexValueListState in $EventDateLength.Columns) { 
+            $LengthDriverLimitArray = $ArraySizeVersionFilter[$IndexValueListState.ColumnName]
+            if ([DBNull]::Value.Equals($LengthDriverLimitArray)) { $LengthDriverLimitArray = $null }
+            if ($LengthDriverLimitArray) { $ResultEntryLog = $true }
+            $BufferParentEntryObject[$IndexValueListState.ColumnName] = $LengthDriverLimitArray
         }
 
-        if ($OUTPutinpuTGRoUP) {
-            $pATHACtiONfIeLd[$OffsetstAcKLEVEl] = $cOuNttYPedatEThReaD
-            $OfFSEtstaCKLeVEL++
+        if ($ResultEntryLog) {
+            $TypeProcessRecordset[$StateNodeDriverThread] = $BufferParentEntryObject
+            $StateNodeDriverThread++
         }
     }
 
-    if ($OffSetstAcKLevel -gt 0) { return $PaThacTIONFiELD[0..($OFFsetSTacklevEL - 1)] }
+    if ($StateNodeDriverThread -gt 0) { return $TypeProcessRecordset[0..($StateNodeDriverThread - 1)] }
     else { return  ,@() }
 }
 
-function uNloCK-KeysTAtusDaTa {
+function Reset-StatusTypeKey {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Collections.Hashtable]$values
     )
 
-    $HaNdleDrIverchiLD = $false
+    $RecordFormatEngine = $false
 
-    $InPuTsetTinGeveNTCElL = $grid.DataSource.DataSource
-    $lengthgRoupoUtPUtqUerY = $iNputSetTingEveNtceLl.NewRow()
-    foreach ($keyCounToBjECtgROuP in $iNputsETtingeVenTcELl.Columns) {
-        if (-not $values.ContainsKey($kEycOuNToBJEctgrouP.ColumnName)) { continue }
-        $hANdLeDRiverChIlD = $true
-        $LEnGtHGrOuPOUtPuTqUErY[$keYCoUNTOBJEcTGRoup.ColumnName] = $values[$keyCouNtobjeCTGrouP.ColumnName]
+    $FlagDriverOptionThread = $grid.DataSource.DataSource
+    $OutputTokenConfig = $FlagDriverOptionThread.NewRow()
+    foreach ($ClientContextValueFolder in $FlagDriverOptionThread.Columns) {
+        if (-not $values.ContainsKey($ClientContextValueFolder.ColumnName)) { continue }
+        $RecordFormatEngine = $true
+        $OutputTokenConfig[$ClientContextValueFolder.ColumnName] = $values[$ClientContextValueFolder.ColumnName]
             
     }
-    if ($HAndLeDRiVErChiLD) { 
-        [void]$INPuTSetTINGeVENTCell.Rows.Add($lEngthgROupOutpuTQUERy) 
+    if ($RecordFormatEngine) { 
+        [void]$FlagDriverOptionThread.Rows.Add($OutputTokenConfig) 
         return $true
     }
 
     return $false
 }
 
-function mOve-rAngEouTPUtvalUemOde {
+function Enter-StatusValueFile {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Collections.Hashtable]$values
     )
 
-    $sourcecOLumNsTreaM = $false
+    $NodeTaskTime = $false
 
-    $forMaTcACHEpArAm = $grid.DataSource
-    $cOnfIGPatternSeTTINg = $formaTCAcHepAram.DataSource
-    $INdexoptIONenTRy = $FORMaTcaCHEpARaM.AddNew()  
+    $DataHandlePatternSource = $grid.DataSource
+    $IndexParentTypeColumn = $DataHandlePatternSource.DataSource
+    $LengthSessionGroupTask = $DataHandlePatternSource.AddNew()  
 
-    foreach ($ScRIPTcACHEgROuPvaLUE in $coNFIgpATTERNSETtINg.Columns) {
-        if (-not $values.ContainsKey($sCRIPTcacHegRoUPVaLUe.ColumnName)) { continue }
-        $sOURcEcOlUMnSTReAm = $true
-        $InDEXOpTiOneNtRy[$sCriPtCAchEGRouPvALUe.ColumnName] = $values[$ScRIPtcacHegrOUPVAlUe.ColumnName]
+    foreach ($LengthLevelStack in $IndexParentTypeColumn.Columns) {
+        if (-not $values.ContainsKey($LengthLevelStack.ColumnName)) { continue }
+        $NodeTaskTime = $true
+        $LengthSessionGroupTask[$LengthLevelStack.ColumnName] = $values[$LengthLevelStack.ColumnName]
     }
 
-    if (-not $SOURcecOLumnstreaM) { 
-        $foRMatcAcHepArAM.CancelEdit()
+    if (-not $NodeTaskTime) { 
+        $DataHandlePatternSource.CancelEdit()
         return $false 
     }
 
-    $FoRMaTCAChEPARaM.EndEdit()
+    $DataHandlePatternSource.EndEdit()
     
     return $true
 }
 
-function UNDo-INDExENTrYobjecteNGiNE {
+function Close-ReportObjectEngine {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Collections.Hashtable]$values,
         [boolean]$selectAddedRow
     )
 
-    if (-not $selectAddedRow) { return Unlock-keYStAtuSData -grid $grid -values $values }
-    else { return MOvE-RaNgEOuTputvAlUEMODe -grid $grid -values $values }
+    if (-not $selectAddedRow) { return Reset-StatusTypeKey -grid $grid -values $values }
+    else { return Enter-StatusValueFile -grid $grid -values $values }
 }
 
-function uNLocK-pARAMheAdERCommAND {
+function Receive-VersionFilterOption {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Windows.Forms.DataGridViewRow]$row,
@@ -2770,21 +2770,21 @@ function uNLocK-pARAMheAdERCommAND {
 
     if (-not $row -or -not $row.DataBoundItem) { return }
 
-    $ErROrMEsSAGeSeSsIONchilD = $row.DataBoundItem
-    $arRayTarGEtevEnt = $grid.DataSource.DataSource
+    $VersionIdPath = $row.DataBoundItem
+    $ValueGroupName = $grid.DataSource.DataSource
 
-    $ERRormESSagesessIoNcHiLD.BeginEdit()
-    foreach ($lOckpATteRnROwvERSiON in $ArRAYtARgetEVENT.Columns) {
-        if (-not $values.ContainsKey($lockpatTERNrOWVErsiOn.ColumnName) -or $null -eq $values[$LOckpAtteRNRowvERSiOn.ColumnName]) { 
-            if ($lOCKPaTteRnRowversIoN.DataType -eq [string]) { $eRrorMeSSAgesESSionCHiLd[$LockpaTtErNROwVERSIoN.ColumnName] = $null }
-            else { $ERRORmessaGESesSiONCHILD[$LOCkpatternRowvERsIoN.ColumnName] = [DBNull]::Value }
+    $VersionIdPath.BeginEdit()
+    foreach ($FormatThreadRowType in $ValueGroupName.Columns) {
+        if (-not $values.ContainsKey($FormatThreadRowType.ColumnName) -or $null -eq $values[$FormatThreadRowType.ColumnName]) { 
+            if ($FormatThreadRowType.DataType -eq [string]) { $VersionIdPath[$FormatThreadRowType.ColumnName] = $null }
+            else { $VersionIdPath[$FormatThreadRowType.ColumnName] = [DBNull]::Value }
         }
-        else { $ERrormessaGeSesSIOnChiLD[$LOckpattERnroWVeRSIoN.ColumnName] = $values[$LOCKPAtteRnrOwVerSiOn.ColumnName] }
+        else { $VersionIdPath[$FormatThreadRowType.ColumnName] = $values[$FormatThreadRowType.ColumnName] }
     }
-    $ErroRMeSsAGEsessIonCHIld.EndEdit()
+    $VersionIdPath.EndEdit()
 }
 
-function gROUP-stACkvALuechiLDENgINe {
+function Compress-CountIndexSource {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Windows.Forms.DataGridViewRow]$row
@@ -2792,52 +2792,52 @@ function gROUP-stACkvALuechiLDENgINe {
 
     if (-not $row -or -not $row.DataBoundItem) { return }
     
-    $gRoUPSOuRceRaNGE = $grid.DataSource
-    $FLagcacHePRoceSS = $row.DataBoundItem
-    [void]$GroUpSoUrcERangE.Remove($FLagCachepROCEss)
+    $ResultPathEntry = $grid.DataSource
+    $MethodTableLog = $row.DataBoundItem
+    [void]$ResultPathEntry.Remove($MethodTableLog)
     
 }
 
-function coPY-cOuNtbufFErcOMMANdENGine {
+function Compress-OptionThreadParam {
     param(
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    $INDExlOckrANgeDEstInAtIOn = $grid.SelectedRows
+    $SettingIndexVersion = $grid.SelectedRows
 
-    $INDExpATHtASK = $grid.DataSource.DataSource
-    if ($iNDEXlockRANgEDestInAtion.Count -eq $indeXpatHtAsk.Rows.Count) {
+    $EngineSessionOffset = $grid.DataSource.DataSource
+    if ($SettingIndexVersion.Count -eq $EngineSessionOffset.Rows.Count) {
         $grid.SuspendLayout()
-        $INDeXpathTAsk.Rows.Clear()
+        $EngineSessionOffset.Rows.Clear()
         $grid.ResumeLayout()
         return
     }
 
-    foreach ($dRIVErsTATuscOnfIgERROR in $iNDexLOCKrANGEDesTiNaTioN) {
-        if ($DrIvErSTatUSconFIGERROr.IsNewRow) { continue }
-        GRouP-STaCkvaLuecHILDENgiNe -grid $grid -row $drIVErsTAtUSCOnfiGErroR | Out-Null
+    foreach ($ArrayFormatMethodDriver in $SettingIndexVersion) {
+        if ($ArrayFormatMethodDriver.IsNewRow) { continue }
+        Compress-CountIndexSource -grid $grid -row $ArrayFormatMethodDriver | Out-Null
     }
 }   
 
-function sYnC-KEYFoLdERmode {
+function Copy-EntryRecordFolder {
     param(
         [System.Windows.Forms.DataGridView]$Grid
     )
     
-    $NoDeSOuRCElIst = $Grid.DataSource.DataSource
-    [void]$NODEsOURcELIsT.Rows.Clear()
+    $ValueSizeStatusCommand = $Grid.DataSource.DataSource
+    [void]$ValueSizeStatusCommand.Rows.Clear()
 }
 
-function uPDAtE-PatTErNSTREaMSTAcK {
+function Unlock-EventValueQueue {
     param (
         [System.Windows.Forms.DataGridView]$grid
     )
     
-    $pARenTTaBLeINDEx = $grid.DataSource.DataSource
-    return $pArENTtABLeinDex.Rows.Count
+    $OptionModeTrace = $grid.DataSource.DataSource
+    return $OptionModeTrace.Rows.Count
 }
 
-function sELEcT-stackSeTtIngpArENt {
+function Send-DateContextMethod {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [int]$rowIndex = 0,
@@ -2850,87 +2850,87 @@ function sELEcT-stackSeTtIngpArENt {
     $grid.ClearSelection()
     $grid.CurrentCell = $grid.Rows[$rowIndex].Cells[$colIndex]
 }
-$filevAluELocKscRIpT = 20
-$RoWnOdeTYPe = 10
-$FilTErtAsKFiLeSETting = 10
-$TaSkChIlDsTATus = 10
-$foLdErmoDeCacHE = 10
-$tablecOUnTfORMAT = 10
-$enTRYsETtInGTaRGeTcoUNT = 20
-$queUeconFigDrivErtimE = 20
-function hIDe-STatesOURcEVersiON {
+$LogGroupValue = 20
+$TargetFolderEngine = 10
+$ModeProcessLimitDriver = 10
+$SourceStateStack = 10
+$ArrayLimitListSource = 10
+$ChildPatternThreadArray = 10
+$MethodTargetStatus = 20
+$TableDriverTraceData = 20
+function Select-SizeTableFileChild {
     param (
         [boolean]$val
     )
 
-    $KEycontEXtpaThMESsAGe = $SCrIPT:iNpUTVErSionCoLuMnmeThod.btnSearch
-    $FLAgObJEctCoUNT = $Script:iNPUTVerSIONCOlUMNMETHOd.btnStop
-    $cAChEgrOuPmessaGEKEY = $sCriPt:InpUTversiOncoLUmnMETHOD.btnResume
-    $pROceSsidvErSionreSult = $ScriPT:inPuTVERSiONColuMNmEtHoD.btnSaveSession
-    $traCetAskcouNtpATteRn = $scRIpT:iNpUtVersIONCOLuMNmETHod.btnLoadSession
-    $lOgFiltEroPTIoNCOMmAND = $script:inPuTversIONColumNMetHOd.tabPageConfig
+    $ParamSizeFilterToken = $script:FolderCacheNodeRow.btnSearch
+    $TaskChildSettingTrace = $script:FolderCacheNodeRow.btnStop
+    $KeyEntryRow = $script:FolderCacheNodeRow.btnResume
+    $ParentEventIndex = $script:FolderCacheNodeRow.btnSaveSession
+    $IndexItemSize = $script:FolderCacheNodeRow.btnLoadSession
+    $ChildRecordsetMethod = $script:FolderCacheNodeRow.tabPageConfig
 
-    $coUnTRecORDBUFFerHANDlE = $SCRIPT:sOurCEVerSiONAcTIoN.session.locationValue -and $scrIPT:souRcevERsIOnAcTIon.session.locationType -and $scrIpt:sOURCevErsIOnaCTIon.session.filePath
+    $LogGroupKeyRow = $script:ArrayValueDriver.session.locationValue -and $script:ArrayValueDriver.session.locationType -and $script:ArrayValueDriver.session.filePath
 
-    if ($CountReCOrdBuffERhanDLe) { $kEYcoNTexTpatHmessAGE.Left = $fLagoBJEctcOUNt.Left - $tableCoUNtfOrMAt - $cAchegROupmeSsaGEkEy.Width }
-    else { $KeycOntEXtPAthmEsSAgE.Left = $flagoBJectCOunt.Left }
+    if ($LogGroupKeyRow) { $ParamSizeFilterToken.Left = $TaskChildSettingTrace.Left - $ChildPatternThreadArray - $KeyEntryRow.Width }
+    else { $ParamSizeFilterToken.Left = $TaskChildSettingTrace.Left }
 
-    if ($val) { $fLagoBJECTcount.Text = "Stop Search" }
+    if ($val) { $TaskChildSettingTrace.Text = "Stop Search" }
         
-    $flAGOBjECtcounT.Visible = $val
-    $FLAgOBJeCtcounT.Enabled = $val
-    $KEyCOnTeXTPAtHMessAGE.Visible = (-not $val)
-    $keycOnteXtPathmESSage.Enabled = (-not $val)
-    $PrOcESSiDVErSIOnResUlt.Enabled = (-not $val)
-    $tRAcETASkCouNTPaTtERn.Enabled = (-not $val)
-    $CacHeGrOupmEsSaGEkEY.Visible = (-not $val -and $CounTrECorDbuFferHaNDlE)
+    $TaskChildSettingTrace.Visible = $val
+    $TaskChildSettingTrace.Enabled = $val
+    $ParamSizeFilterToken.Visible = (-not $val)
+    $ParamSizeFilterToken.Enabled = (-not $val)
+    $ParentEventIndex.Enabled = (-not $val)
+    $IndexItemSize.Enabled = (-not $val)
+    $KeyEntryRow.Visible = (-not $val -and $LogGroupKeyRow)
 
-    REName-ClIENtOffSeTToKencOUNT -container $LogfILtEroPTIonCommAND -state (-not $val) | Out-Null
+    Enter-IndexFolderDate -container $ChildRecordsetMethod -state (-not $val) | Out-Null
 }
 
-function lOCk-ObjectVaLuETyPeDaTa {
+function Watch-ColumnFilterFilterGroup {
     param ([System.Windows.Forms.Form]$form)
 
-    $eRroRSETTiNgprOfiLepARENt = rEdO-arrAygrOuPROW -container $form -name "chbEncodeWin1251"
-    $VaLUEcouNTRePOrT = RedO-ArraygroUPROw -container $form -name "chbEncodeWinUtf8"
-    $stAcKloCKMODeType = rEdo-arRaygrOUpROW -container $form -name "chbEncodeWinUtf16"
-    $tOKeNlogscRIPt = Redo-ArrAyGrouPrOW -container $form -name "chbEncodeWinKoi8"
+    $FieldEventFile = Confirm-TargetRowParamSize -container $form -name "chbEncodeWin1251"
+    $DateInputTypeQuery = Confirm-TargetRowParamSize -container $form -name "chbEncodeWinUtf8"
+    $ChildFieldTargetVersion = Confirm-TargetRowParamSize -container $form -name "chbEncodeWinUtf16"
+    $DestinationStatusMessageValue = Confirm-TargetRowParamSize -container $form -name "chbEncodeWinKoi8"
 
-    $souRcEChILdhanDlE = ""
-    if ($ERroRSEtTINgPROFIlePARENt.Checked) { 
-        if ($sOurceCHiLDHANdlE.Length -ne 0) { $sOurcEchILDhaNDle += ", " }
-        $souRCEChildhAnDLe += "windows-1251"
+    $LogVersionContextRecordset = ""
+    if ($FieldEventFile.Checked) { 
+        if ($LogVersionContextRecordset.Length -ne 0) { $LogVersionContextRecordset += ", " }
+        $LogVersionContextRecordset += "windows-1251"
     }
-    if ($vALuECOuntrePoRt.Checked) { 
-        if ($sOURceChILdhAndLe.Length -ne 0) { $SOUrCEchILDhanDLe += ", " }
-        $SoURcEChIldhaNDle += "utf-8"
+    if ($DateInputTypeQuery.Checked) { 
+        if ($LogVersionContextRecordset.Length -ne 0) { $LogVersionContextRecordset += ", " }
+        $LogVersionContextRecordset += "utf-8"
     }
-    if ($StAcKlOCkMOdeTYpE.Checked) {
-        if ($souRcecHilDHandle.Length -ne 0) { $sOuRcECHIldhAndLe += ", " }
-        $souRCechILDhanDLE += "utf-16"
+    if ($ChildFieldTargetVersion.Checked) {
+        if ($LogVersionContextRecordset.Length -ne 0) { $LogVersionContextRecordset += ", " }
+        $LogVersionContextRecordset += "utf-16"
     }
-    if ($TOKeNloGSCrIPt.Checked) { 
-        if ($sOUrcEChIlDHandLe.Length -ne 0) { $SOuRCEcHIldhaNdLe += ", " }
-        $sOuRcecHIldhaNDLE += "koi8-r"
+    if ($DestinationStatusMessageValue.Checked) { 
+        if ($LogVersionContextRecordset.Length -ne 0) { $LogVersionContextRecordset += ", " }
+        $LogVersionContextRecordset += "koi8-r"
     }
-    return $soURcECHIlDhAndlE
+    return $LogVersionContextRecordset
 }
 
-function Redo-noDEeNGineTAsKIteM {
+function Skip-TypeDriverStatusRecordset {
     param(
         [boolean]$resume = $false
     )
 
-    $HANdLeidSTaTus = $scRIpT:INPutVeRSIoNcOLumNmetHOd.gridResults
-    $tAbLeinDexObJEcT = $sCrIPt:inPUTVeRSiOncolUmNmEThod.tabControl
-    $COUNTeNGiNeOPtIOnveRSIOn = $ScrIpt:InPUTveRSIoNColUMNmEThod.tabPageResult
+    $FlagFilterRange = $script:FolderCacheNodeRow.gridResults
+    $ItemInputCount = $script:FolderCacheNodeRow.tabControl
+    $PathSizeType = $script:FolderCacheNodeRow.tabPageResult
     
-    $tABleindeXOBjeCT.SelectedTab = $COUNTEngINEoPTiOnvERSiON
+    $ItemInputCount.SelectedTab = $PathSizeType
 
     if ($resume) { return $true }
 
-    if ($scRIpT:SourcEVERSionaCTioN.session.filePath) { 
-        $cOUntCOMmaNdDESTiNATIOnqUEUe = [System.Windows.Forms.MessageBox]::Show(
+    if ($script:ArrayValueDriver.session.filePath) { 
+        $NameInputThread = [System.Windows.Forms.MessageBox]::Show(
             "There are uncompleted previous search. Do you want to clear it and start new search?",
             "Confirm",
             [System.Windows.Forms.MessageBoxButtons]::OKCancel,
@@ -2938,20 +2938,20 @@ function Redo-noDEeNGineTAsKIteM {
             [System.Windows.Forms.MessageBoxDefaultButton]::Button1
         )
 
-        if ($COUnTcOMMaNdDeSTInATionqUEUe -ne [System.Windows.Forms.DialogResult]::OK) { return $null }
+        if ($NameInputThread -ne [System.Windows.Forms.DialogResult]::OK) { return $null }
         else {
-            Sync-keyFOLDERMoDE -grid $HAnDLeidstATuS | Out-Null
-            $SCriPt:sOUrCEVErSIonacTioN.totalFound = 0
+            Copy-EntryRecordFolder -grid $FlagFilterRange | Out-Null
+            $script:ArrayValueDriver.totalFound = 0
             return $false
         }
     }
 
-    if ((UPdATE-PatTErnSTReAMsTaCk -grid $HAndLEiDSTatUs) -eq 0) { 
-        $sCRipt:SOURCeverSIoNaCTiOn.totalFound = 0
+    if ((Unlock-EventValueQueue -grid $FlagFilterRange) -eq 0) { 
+        $script:ArrayValueDriver.totalFound = 0
         return $false 
     }
 
-    $coUntCOMMandDeSTinAtiOnQuEue = [System.Windows.Forms.MessageBox]::Show(
+    $NameInputThread = [System.Windows.Forms.MessageBox]::Show(
         "There are previous search results. Do you want to clear them?",
         "Confirm",
         [System.Windows.Forms.MessageBoxButtons]::YesNo,
@@ -2959,69 +2959,69 @@ function Redo-noDEeNGineTAsKIteM {
         [System.Windows.Forms.MessageBoxDefaultButton]::Button2
     )
 
-    if ($COuntcomMaNDDEstiNatIOnQueUE -eq [System.Windows.Forms.DialogResult]::Yes) { 
-        SYNC-kEyFOlderMoDE -grid $HaNDlEIDStATUs | Out-Null
-        $ScriPt:sOUrcEvErSIoNaCtIon.totalFound = 0
+    if ($NameInputThread -eq [System.Windows.Forms.DialogResult]::Yes) { 
+        Copy-EntryRecordFolder -grid $FlagFilterRange | Out-Null
+        $script:ArrayValueDriver.totalFound = 0
         return $false
     }
 
     return $true
 }
 
-function INITIALize-ARRAYsourcerecORDSEtfile {
+function Find-MethodEngineHeaderLock {
     param([string]$msg)
         
-    $BUfFErseSSiOnTiMEpATH = $SCRiPt:inpUTVeRSioncOLuMnMEtHOd.txtStatusBar
-    if ($BUfFeRsESSiONTiMePATh.Text -eq $msg) { return }
-    $BUFFeRSeSSIONtiMePAtH.Text = $msg
+    $ResultTableNameDate = $script:FolderCacheNodeRow.txtStatusBar
+    if ($ResultTableNameDate.Text -eq $msg) { return }
+    $ResultTableNameDate.Text = $msg
 } 
 
-function UNDO-filterHANDleprOcESsoBJECt {
+function Initialize-ValueOffsetCount {
     return {
         param ([string]$msg)        
-        Pop-hANDLEVAlUecliENt $msg
+        Hide-ObjectFormatBufferOption $msg
     } 
 }
 
-function WATch-mEsSAGEVerSiONtarGet {
+function Rename-TableCountTarget {
     return {
         param ([string]$msg)
-        Undo-STREaMobJEcTEVEnt $msg
+        Unlock-ObjectNodePattern $msg
     } 
 }
 
 
-function uPdATE-roWopTionPath {
-    hIde-STaTEsOURCevErSIoN -val $true | Out-Null
-    $sCRipt:iNpuTversiOnColUmNmetHOD.txtStatusBar.Text = "Search started"
+function Exit-TargetPatternNode {
+    Select-SizeTableFileChild -val $true | Out-Null
+    $script:FolderCacheNodeRow.txtStatusBar.Text = "Search started"
 }
 
-function Compress-sESSIONoPTiONQuErYReSuLt {
+function Save-RecordsetSessionTask {
     param ([string]$msg)
 
-    if ($sCRIpt:SOuRceVersIoNaCtiOn.state -eq "exit") { return }
-    HiDe-StaTEsourcEveRsion -val $false | Out-Null
+    if ($script:ArrayValueDriver.state -eq "exit") { return }
+    Select-SizeTableFileChild -val $false | Out-Null
 
-    $hANDlescRIPtleNGtHENtRY = $msg
-    if ($sCRIPT:SouRcEVERsiONAcTIOn.state -ne "stopped") { $HaNDLeScrIPTLEnGtHENtrY = "Search $($scrIpT:sOuRCeVErsIOnaCtioN.state)" }
-    $ScrIpT:INPUtVErsIonCoLUMNmethoD.txtStatusBar.Text = $haNDLeScripTlENgthEnTRy
-    uNdo-sTReAMObJecteVEnT $msg
+    $ValueThreadLimitRange = $msg
+    if ($script:ArrayValueDriver.state -ne "stopped") { $ValueThreadLimitRange = "Search $($script:ArrayValueDriver.state)" }
+    $script:FolderCacheNodeRow.txtStatusBar.Text = $ValueThreadLimitRange
+    Unlock-ObjectNodePattern $msg
 }
-function Group-STaTusINdexARRAy {
+function Lock-ConfigTaskIdObject {
     return {
         param([string]$msg)
         Write-Verbose $msg
     } 
 }
 
-function REMOvE-NoDEdaTAFoLdEr {
+function Add-NodeDriverPath {
     return {
         param ([string]$msg)
         Write-Host "Error: $msg" -ForegroundColor Red
     } 
 }
 
-function resoLVe-DRiverValuemODEChIld {
+function Write-NameFolderLengthList {
     return {
         param ([string]$msg)
         Write-Host $msg -ForegroundColor Cyan
@@ -3029,38 +3029,38 @@ function resoLVe-DRiverValuemODEChIld {
 }
 
 
-function sEND-CAcheSIZEVeRSIonLOck {
+function Resolve-NodeColumnOffset {
     return {
         Write-Host "Search started"
     } 
 }
 
-function GeT-vAluEfilTeriteminDEx {
+function Initialize-ContextDateOutput {
     return {
         param ([string]$msg)
-        if ($sCrIPT:sOuRceVERSIOnACtIOn.state -eq "exit") { return }
+        if ($script:ArrayValueDriver.state -eq "exit") { return }
         Write-Host $msg
     } 
 }
 
-function reCeivE-cLientITemcouNT {
+function Convert-LimitSourceField {
     return {
         param(
             [hashtable]$searchParams,
             [System.Collections.Specialized.OrderedDictionary]$values
         )
 
-        $scriPT:SoUrCeversionACtiOn.totalFound++
-        $values["#"] = $sCrIPT:sOuRCeVErsioNaCtIOn.totalFound
+        $script:ArrayValueDriver.totalFound++
+        $values["#"] = $script:ArrayValueDriver.totalFound
 
-        Write-Host "Found: $($sCrIpT:SoURcEVERsiONACTioN.totalFound). $($values.FilePath) => $($values.Content)`r`n"
+        Write-Host "Found: $($script:ArrayValueDriver.totalFound). $($values.FilePath) => $($values.Content)`r`n"
 
         if (-not $searchParams.resultFilePath) { return }
 
-        oPEN-ITEmpArAmFOLDER -savePath $searchParams.resultFilePath -values $values
+        Initialize-ConfigRangeCell -savePath $searchParams.resultFilePath -values $values
     } 
 }
-function hIde-paRAmsouRCedATAOpTIOn {
+function Initialize-CountOffsetToken {
     param(
         [boolean]$gui,
         [scriptblock]$onError,
@@ -3068,78 +3068,78 @@ function hIde-paRAmsouRCedATAOpTIOn {
     )
 
     if ($gui) {
-        $onError = UndO-FILTErhAndleproceSsOBjeCt
-        $onWarning = waTCH-messAGEvERsiONTarget
+        $onError = Initialize-ValueOffsetCount
+        $onWarning = Rename-TableCountTarget
     }
     else {
-        $onError = ReMoVE-nOdedatafolDER
-        $onWarning = ReSOlve-dRivErValUEmOdEChilD
+        $onError = Add-NodeDriverPath
+        $onWarning = Write-NameFolderLengthList
     }
 
-    $VaLuEsessIONbuFFeR = $script:SOUrCEvERsiONacTIon
+    $FieldStateTime = $script:ArrayValueDriver
 
-    $TarGetoPtIOnPrOCEssVersiOn = ""
+    $GroupMessageStateLog = ""
     
-    $StaCKTyPeidLeVel = $PSVersionTable.PSVersion
+    $StatusCountOutput = $PSVersionTable.PSVersion
     
-    if ($stAcKTyPeidLEVel.Major -lt 5 -or ($StacKtYPeidLeVeL.Major -eq 5 -and $StacktYPEidLeVeL.Minor -lt 1)) {
-        $TaRgetOpTiONpRoceSSVerSiON = $taRgEtopTIOnproCeSSVErSioN + "Recommended to powershell version 5.1. Current version is: $sTAcKTYpEidlEVEl. Some features may be unsupported.`r`n"
+    if ($StatusCountOutput.Major -lt 5 -or ($StatusCountOutput.Major -eq 5 -and $StatusCountOutput.Minor -lt 1)) {
+        $GroupMessageStateLog = $GroupMessageStateLog + "Recommended to powershell version 5.1. Current version is: $StatusCountOutput. Some features may be unsupported.`r`n"
     }    
         
-    if ($ValuESEsSionBUFFEr.features.zip -ne $false) {
+    if ($FieldStateTime.features.zip -ne $false) {
 
         try {
             Add-Type -AssemblyName System.IO.Compression -ErrorAction Stop
             Add-Type -AssemblyName System.IO.Compression.FileSystem -ErrorAction Stop
-            $VAlUEsEssioNBUFfER.features.zip = $true
+            $FieldStateTime.features.zip = $true
         }
         catch {
-            $targetOpTionpRoCEsSVersion = "The module System.IO.Compression could not be loaded. The searching in .zip files is not available.`r`n"
-            $valUEsESSiONBUFfER.features.zip = $false
+            $GroupMessageStateLog = "The module System.IO.Compression could not be loaded. The searching in .zip files is not available.`r`n"
+            $FieldStateTime.features.zip = $false
         }
     }    
 
     
-    if ($vAlUEsessIoNbUfFer.features.outlook -ne $false) {
-        $valuEseSSiONbufFer.features.outlook = sPlIt-nODeKeysTACkhANDle
+    if ($FieldStateTime.features.outlook -ne $false) {
+        $FieldStateTime.features.outlook = Test-ValueQueryRangeFlag
     
-        if (-not $VaLUEsEsSiOnbUfFer.features.outlook) { $TaRGEtopTIOnpROceSsverSiOn = $TArgeTopTIOnprOcEsSveRsiOn + "MS Outlook could not be loaded. Searching in .msg files is not available.`r`n" }
+        if (-not $FieldStateTime.features.outlook) { $GroupMessageStateLog = $GroupMessageStateLog + "MS Outlook could not be loaded. Searching in .msg files is not available.`r`n" }
     }    
     
-    if ($VALuEsesSiONBUFFer.features.word -ne $false) {
-        $valUeSEsSIoNbuFFeR.features.word = wAtcH-pROfileTargeTthrEAdkEy
+    if ($FieldStateTime.features.word -ne $false) {
+        $FieldStateTime.features.word = Step-ClientTableTrace
     
     
-        if (-not $VAluESessIoNBUFfER.features.word) { 
-            if (-not $VaLueSeSSIOnbuFFer.features.zip) {
-                $TArGetOptiONpRocESSVersion = $taRgEtoPtIOnProCESSveRsion + "MS Word could not be loaded. Searching in MS Word files (.docx, .docm, .doc, .rtf) is not available.`r`n"
+        if (-not $FieldStateTime.features.word) { 
+            if (-not $FieldStateTime.features.zip) {
+                $GroupMessageStateLog = $GroupMessageStateLog + "MS Word could not be loaded. Searching in MS Word files (.docx, .docm, .doc, .rtf) is not available.`r`n"
             }
             else {
-                $taRgEtOptioNProCEssverSion = $tARgeToptiONpROCESsVErsioN + "MS Word could not be loaded. Searching in old binary MS Word files (.doc and .rtf) is not available.`r`n" 
+                $GroupMessageStateLog = $GroupMessageStateLog + "MS Word could not be loaded. Searching in old binary MS Word files (.doc and .rtf) is not available.`r`n" 
             }
         }
     }    
     
-    if ($vaLUeSEsSioNbuffER.features.excel -ne $false) {
-        $VaLuEseSsIONbuffeR.features.excel = seARCh-eVEnTNODEtImE
+    if ($FieldStateTime.features.excel -ne $false) {
+        $FieldStateTime.features.excel = Update-GroupResultOption
     
-        if (-not $valUeSesSIoNbUFFER.features.excel) { 
-            if (-not $VALUeSeSsIONBUFfER.features.zip) {
-                $TARgEToPTionPRocEssveRsIOn = $TArGetoptIOnprOcEsSvErSioN + "MS Excel could not be loaded. Searching in MS Excel files (.xlsx, .xlsm, .xls) is not available.`r`n"
+        if (-not $FieldStateTime.features.excel) { 
+            if (-not $FieldStateTime.features.zip) {
+                $GroupMessageStateLog = $GroupMessageStateLog + "MS Excel could not be loaded. Searching in MS Excel files (.xlsx, .xlsm, .xls) is not available.`r`n"
             }
             else {
-                $TArGetOptIoNPrOcEsSVeRsIOn = $tArGETOptIonPROCessVeRSION + "MS Excel could not be loaded. Searching in old binary MS Excel files (.xls) is not available.`r`n" 
+                $GroupMessageStateLog = $GroupMessageStateLog + "MS Excel could not be loaded. Searching in old binary MS Excel files (.xls) is not available.`r`n" 
             }
         }
     }    
 
-    if ($TaRgeToptiONPROCeSSVErsiOn -ne "") { &$onWarning $taRGetoPTIOnPrOCeSSvErsion } 
+    if ($GroupMessageStateLog -ne "") { &$onWarning $GroupMessageStateLog } 
 
     if (-not $gui) { return }
 
     if ([System.Threading.Thread]::CurrentThread.ApartmentState -ne 'STA') {
-        $valuEFLAgpaReNtcoNteXT = "GUI requires STA-thread. Please restart PowerShell with -STA key"
-        &$onError $ValuEflaGpArentcONTExt 
+        $HandleClientFolderCommand = "GUI requires STA-thread. Please restart PowerShell with -STA key"
+        &$onError $HandleClientFolderCommand 
         exit
     }
 
@@ -3149,44 +3149,44 @@ function hIde-paRAmsouRCedATAOpTIOn {
         
     }
     catch {
-        $VAluEfLagPaRENTContexT = "The module System.Windows.Forms cannot be loaded"
-        &$onError $VaLUEflAGpAREnTCOntExt
+        $HandleClientFolderCommand = "The module System.Windows.Forms cannot be loaded"
+        &$onError $HandleClientFolderCommand
         exit
     }
 }
-function SYnc-fiLtErbuffERsoURceHAndLe {
-    $thReadrOwbuFFER = New-Object System.Windows.Forms.Panel
-    $ThReadROwBuFfer.Width = 150
-    $THREaDROWBuFfER.BorderStyle = [System.Windows.Forms.BorderStyle]::None
+function Save-FilterLevelItem {
+    $EventTableOptionClient = New-Object System.Windows.Forms.Panel
+    $EventTableOptionClient.Width = 150
+    $EventTableOptionClient.BorderStyle = [System.Windows.Forms.BorderStyle]::None
 
-    $LiMITCoUntpaRAmfoLDeR = New-Object System.Windows.Forms.MaskedTextBox
-    $seSsioNhanDlECoNFiG = New-Object System.Windows.Forms.Button
-    $FilteRstATuSCaCheType = New-Object System.Windows.Forms.Button
-    $RANGEpROcESsFIEldCoNFiG = New-Object System.Windows.Forms.MonthCalendar
-    $staTeloCkThREAD = New-Object System.Windows.Forms.ToolStripControlHost($raNGEprOCEssfIElDCOnFIG)
-    $TyPEReCORDSetData = New-Object System.Windows.Forms.ToolStripDropDown
-    [void]$typereCoRdsEtDAtA.Items.Add($sTATElocKtHREaD)
+    $ErrorCellClient = New-Object System.Windows.Forms.MaskedTextBox
+    $SettingRecordEngine = New-Object System.Windows.Forms.Button
+    $HeaderNodeEntry = New-Object System.Windows.Forms.Button
+    $ConfigResultStateFolder = New-Object System.Windows.Forms.MonthCalendar
+    $SessionClientListEngine = New-Object System.Windows.Forms.ToolStripControlHost($ConfigResultStateFolder)
+    $DestinationReportThreadLength = New-Object System.Windows.Forms.ToolStripDropDown
+    [void]$DestinationReportThreadLength.Items.Add($SessionClientListEngine)
     
-    $thReaDROwbufFer | Add-Member -MemberType NoteProperty -Name __props -Value @{ 
-        dateBox     = $lImitCouNtPaRAmfOLDEr
-        btnCalendar = $sESsionHanDLecoNFIG
-        btnClear    = $FilteRstaTuScAcHETyPe
-        calendar    = $RaNgEPRocessfiElDcoNfIg
-        dropDown    = $tYpereCORdseTdAtA
+    $EventTableOptionClient | Add-Member -MemberType NoteProperty -Name __props -Value @{ 
+        dateBox     = $ErrorCellClient
+        btnCalendar = $SettingRecordEngine
+        btnClear    = $HeaderNodeEntry
+        calendar    = $ConfigResultStateFolder
+        dropDown    = $DestinationReportThreadLength
         value       = $null            
     }
 
-    $ThReAdROwbuFFeR | Add-Member -MemberType ScriptProperty -Name Value `
+    $EventTableOptionClient | Add-Member -MemberType ScriptProperty -Name Value `
         -Value { return $this.__props.value } `
         -SecondValue {
         param($val)
-        $oPtionTypECOluMNReSUlT = $this.__props.dateBox
-        $this.__props.value = REAd-mesSagEbUFfErvaLUETOKEN $val
-        if ($null -eq $this.__props.value) { $oPTIONtyPeCOlumNREsulT.text = '' }
-        else { $optiOntypEcoLumNreSUlt.Text = $this.__props.value.ToString("dd.MM.yyyy") }
+        $OutputListReport = $this.__props.dateBox
+        $this.__props.value = Mount-SessionTokenListRow $val
+        if ($null -eq $this.__props.value) { $OutputListReport.text = '' }
+        else { $OutputListReport.Text = $this.__props.value.ToString("dd.MM.yyyy") }
     }
 
-    $ThReadRoWBUffer | Add-Member -MemberType ScriptProperty -Name Text -Force `
+    $EventTableOptionClient | Add-Member -MemberType ScriptProperty -Name Text -Force `
         -Value { 
         if (-not $this.__props.value) { return '' }
         return $this.__props.value.ToString("dd.MM.yyyy") 
@@ -3196,7 +3196,7 @@ function SYnc-fiLtErbuffERsoURceHAndLe {
         $this.Value = $val
     }
 
-    $tHrEADrowbuFFER | Add-Member -MemberType ScriptMethod -Name ShowCalendar -Value {
+    $EventTableOptionClient | Add-Member -MemberType ScriptMethod -Name ShowCalendar -Value {
         param([boolean]$show = $true)
 
         if (-not $show) {
@@ -3204,38 +3204,38 @@ function SYnc-fiLtErbuffERsoURceHAndLe {
             return
         } 
         
-        $sETTINgoUTpuTstaTUS = $this.__props.btnCalendar
-        $stATELOCkOBjeCT = $this.__props.dropDown
-        $profILEchIlDFoRMAt = $this.__props.dateBox
-        $daTadatECOmmANDCAchE = $this.__props.calendar
+        $FilterScriptFormatCount = $this.__props.btnCalendar
+        $TimeOptionGroupLock = $this.__props.dropDown
+        $ThreadTypeToken = $this.__props.dateBox
+        $TableCacheHeader = $this.__props.calendar
 
-        $KEYpROFILEiNdeX = $profileChildformat.Text.Trim()
-        $RAnGEITeMDrIVer = ReAd-mesSagEbuffErvAlUEtOKen $KEyPrOfiLeInDeX
+        $CellScriptType = $ThreadTypeToken.Text.Trim()
+        $EntrySourceCellCount = Mount-SessionTokenListRow $CellScriptType
 
-        if ($null -eq $RANgeItEMDRIVeR) { $rAnGEiTemDrivEr = [datetime]::Today } 
+        if ($null -eq $EntrySourceCellCount) { $EntrySourceCellCount = [datetime]::Today } 
 
-        $daTadaTECOmMAndCacHe.SelectionStart = $rangeitEMdriVer
-        $DAtaDateCOMMandcacHE.SelectionEnd = $RanGeiTeMdRIver
+        $TableCacheHeader.SelectionStart = $EntrySourceCellCount
+        $TableCacheHeader.SelectionEnd = $EntrySourceCellCount
 
-        $FLagLenGtheVEnT = $SetTIngoUtPUTStatuS.PointToScreen((New-Object System.Drawing.Point 0, $SeTTiNGOUTputsTAtUs.Height))
-        $STATELOCKOBjEct.Show($FLAglEngThEvENt)
+        $MethodModeFile = $FilterScriptFormatCount.PointToScreen((New-Object System.Drawing.Point 0, $FilterScriptFormatCount.Height))
+        $TimeOptionGroupLock.Show($MethodModeFile)
     } 
 
-    $tHreaDRoWBUffeR | Add-Member -MemberType ScriptProperty -Name BorderStyle -Force `
+    $EventTableOptionClient | Add-Member -MemberType ScriptProperty -Name BorderStyle -Force `
         -Value { return $this.__props.dateBox.BorderStyle } `
         -SecondValue {
         param($val)
         $this.__props.dateBox.BorderStyle = $val
     }
 
-    $tHreaDRoWBufFEr | Add-Member -MemberType ScriptProperty -Name BackColor -Force `
+    $EventTableOptionClient | Add-Member -MemberType ScriptProperty -Name BackColor -Force `
         -Value { return $this.__props.dateBox.BackColor } `
         -SecondValue {
         param($val)
         $this.__props.dateBox.BackColor = $val
     }
 
-    $THreadrOWBuFFER | Add-Member -MemberType ScriptProperty -Name ForeColor -Force `
+    $EventTableOptionClient | Add-Member -MemberType ScriptProperty -Name ForeColor -Force `
         -Value { return $this.__props.dateBox.ForeColor } `
         -SecondValue {
         param($val)
@@ -3243,130 +3243,130 @@ function SYnc-fiLtErbuffERsoURceHAndLe {
     }
     
     
-    $limITCoUNTpAraMFOLDEr.Mask = "00.00.0000"
-    $lImItCOunTPaRamfOLder.TextMaskFormat = [System.Windows.Forms.MaskFormat]::IncludeLiterals
-    $limiTcOUNtPaRAmFOLDer.PromptChar = '_'
-    $LImItCOuNTpARAmFoLDer.Width = $tHReADRowbUfFEr.Width - 23 * 2 - 4
-    $LIMitcOUNTpaRamfOLDeR.Left = 0
-    $liMitCoUNtpARamfoLdeR.Top = 0
-    $LiMitcoUnTparAMFolDeR.Anchor = "Top, Left, Right"
-    $LimiTcouNtPArAmfolDEr.Tag = @{ panel = $tHReadRowBuFFER }
-    $LimItCOuNtpArAmFOlDeR.Add_Validating({
+    $ErrorCellClient.Mask = "00.00.0000"
+    $ErrorCellClient.TextMaskFormat = [System.Windows.Forms.MaskFormat]::IncludeLiterals
+    $ErrorCellClient.PromptChar = '_'
+    $ErrorCellClient.Width = $EventTableOptionClient.Width - 23 * 2 - 4
+    $ErrorCellClient.Left = 0
+    $ErrorCellClient.Top = 0
+    $ErrorCellClient.Anchor = "Top, Left, Right"
+    $ErrorCellClient.Tag = @{ panel = $EventTableOptionClient }
+    $ErrorCellClient.Add_Validating({
             param($s, [System.ComponentModel.CancelEventArgs]$e)
 
-            $DRIverREPoRtfiLE = $s.Tag.panel
-            $errORenTryinPUtFOrMAT = $s.Text.Trim()
+            $RecordsetTypeSessionLevel = $s.Tag.panel
+            $EngineFolderCellQuery = $s.Text.Trim()
 
             $s.TextMaskFormat = [System.Windows.Forms.MaskFormat]::ExcludePromptAndLiterals
-            $ClIENTSOurceevENTRESUlt = $s.Text.Trim().Length -gt 0
+            $LengthRowArraySession = $s.Text.Trim().Length -gt 0
             $s.TextMaskFormat = [System.Windows.Forms.MaskFormat]::IncludeLiterals
-            if (-not $CliENTsoUrCEeventResulT) {
+            if (-not $LengthRowArraySession) {
                 $s.Text = $null
-                $DRIvErrepORTfile.__props.value = $null
+                $RecordsetTypeSessionLevel.__props.value = $null
                 return
             }   
 
-            $LEnGTHsTacKOPTiONParENt = reaD-mEsSagEbUfFErvaLuETokeN $ERRoREnTRyinPUtfORmAt
-            if (-not $leNgTHStackOPtioNpaReNT) { $LeNgTHSTacKOPTiONpAreNt = $DRivERREPortfilE.__props.value }
-            $driveRrEpORtFIlE.__props.value = $leNgtHsTaCKoPTIonPaREnt
+            $StatusTaskSessionFormat = Mount-SessionTokenListRow $EngineFolderCellQuery
+            if (-not $StatusTaskSessionFormat) { $StatusTaskSessionFormat = $RecordsetTypeSessionLevel.__props.value }
+            $RecordsetTypeSessionLevel.__props.value = $StatusTaskSessionFormat
 
-            if ($null -eq $lEngTHSTaCkoPTiOnpArent) { $s.Text = $null }
-            else { $s.Text = $lEnGthSTaCKOpTiONpArEnt.ToString('dd.MM.yyyy') }
+            if ($null -eq $StatusTaskSessionFormat) { $s.Text = $null }
+            else { $s.Text = $StatusTaskSessionFormat.ToString('dd.MM.yyyy') }
         })    
     
-    $SessionhAndlEcONfig.Text = "..."
-    $SessionHAndLeCoNfIg.Width = 23
-    $sEsSiONHaNdLEconfIg.Height = $LIMITcountParAmFOlDeR.Height
-    $SEsSiONhANdLecONfiG.Left = $LImITcOuntpARaMfOLDer.Right + 2
-    $seSsiONhANdleCONFig.Top = $LIMitCOUnTpaRAMfOlDER.Top
-    $sEssionhANDleconFig.Anchor = "Top, Right"
-    $SessiOnhANdlEcoNfiG.Tag = @{ panel = $THreaDROWbuFFEr } 
-    $SEssiONhAndleconfiG.Add_Click({
+    $SettingRecordEngine.Text = "..."
+    $SettingRecordEngine.Width = 23
+    $SettingRecordEngine.Height = $ErrorCellClient.Height
+    $SettingRecordEngine.Left = $ErrorCellClient.Right + 2
+    $SettingRecordEngine.Top = $ErrorCellClient.Top
+    $SettingRecordEngine.Anchor = "Top, Right"
+    $SettingRecordEngine.Tag = @{ panel = $EventTableOptionClient } 
+    $SettingRecordEngine.Add_Click({
             param($s, $e)
-            $MeTHoDHANDlEcoNtExt = $s.Tag.panel
-            $metHODHANdLEcOnTeXT.ShowCalendar()
+            $KeyRowFlagLevel = $s.Tag.panel
+            $KeyRowFlagLevel.ShowCalendar()
         })    
     
-    $filtERSTatUscAChETYpE.Text = "x"
-    $fIlTErsTatuscaCHEtYpe.Width = 23
-    $filTErstaTuScaCheTyPE.Height = $LImItcOuNTpARamFOlDer.Height
-    $FILterStaTUSCAChETypE.Left = $SEssioNHANDlECoNFiG.Right + 2
-    $filTeRStATUScACHETYpe.Top = $liMitCOUNTPARaMfoLdEr.Top
-    $FIltErStAtuscACHETyPE.Anchor = "Top, Right"
-    $fILtErsTaTUsCAChetYpe.Tag = @{ panel = $ThREadrOwbufFEr }
-    $FIltERStaTUscACHetypE.Add_Click({
+    $HeaderNodeEntry.Text = "x"
+    $HeaderNodeEntry.Width = 23
+    $HeaderNodeEntry.Height = $ErrorCellClient.Height
+    $HeaderNodeEntry.Left = $SettingRecordEngine.Right + 2
+    $HeaderNodeEntry.Top = $ErrorCellClient.Top
+    $HeaderNodeEntry.Anchor = "Top, Right"
+    $HeaderNodeEntry.Tag = @{ panel = $EventTableOptionClient }
+    $HeaderNodeEntry.Add_Click({
             param($s, $e)
-            $OPtiONChilDcoUNTCOntEXT = $s.Tag.panel
-            $datEFLAgTyPEOfFseT = $oPtIoNChIlDCoUNtcONteXT.__props.dateBox
-            $OptionCHIldcOuNtcoNtExT.__props.value = $null
-            $DATeFlAGtYPEOFfSET.Text = $null
+            $DriverEngineReport = $s.Tag.panel
+            $KeyCachePatternDestination = $DriverEngineReport.__props.dateBox
+            $DriverEngineReport.__props.value = $null
+            $KeyCachePatternDestination.Text = $null
         })    
     
-    $RanGepROCEsSfielDConfig.MaxSelectionCount = 1
-    $RaNgeprocEssFiEldcOnFIg.Tag = @{ panel = $ThReADROWbuFfEr }
-    $rANgepRocEsSfieLdcoNFiG.Add_DateSelected({
+    $ConfigResultStateFolder.MaxSelectionCount = 1
+    $ConfigResultStateFolder.Tag = @{ panel = $EventTableOptionClient }
+    $ConfigResultStateFolder.Add_DateSelected({
             param($s, $e)
-            $SoUrCEoPTIoNSTReaMCLieNT = $s.Tag.panel
-            $VAlueCountvERsion = $SoUrcEOpTiONsTReAmCLienT.__props.dropDown
-            $KeYitEMTypevaLuE = $sOuRceOPtiOnSTREAMClIENt.__props.dateBox
-            $iteMTyPEdEStINAtIONfIlE = $e.Start
-            $sOURceOpTIoNsTreAMclIENt.__props.value = $itemtYPEdESTINaTioNfIle
-            $KEyitEMtyPEvALue.Text = $ITEmtypEdEStinATiONFILE.ToString('dd.MM.yyyy')
+            $ParamValueIndex = $s.Tag.panel
+            $OffsetDataDestinationChild = $ParamValueIndex.__props.dropDown
+            $SessionFlagNameToken = $ParamValueIndex.__props.dateBox
+            $HeaderTokenTableFilter = $e.Start
+            $ParamValueIndex.__props.value = $HeaderTokenTableFilter
+            $SessionFlagNameToken.Text = $HeaderTokenTableFilter.ToString('dd.MM.yyyy')
 
             try {
-                $vALuEcoUnTvErSiOn.Close()
+                $OffsetDataDestinationChild.Close()
             }
             catch {}
         })
     
 
-    $ThReAdrOwBuffeR.Height = $LiMItCountPARAMfolder.Height
-    $tHreadrowbUFfER.Controls.Add($LimITcountPAraMfolder)
-    $tHREADRoWBUffER.Controls.Add($SEssIONhANDleCOnFiG)
-    $tHREadRoWbuFfer.Controls.Add($FilTerstaTusCacHeType)
+    $EventTableOptionClient.Height = $ErrorCellClient.Height
+    $EventTableOptionClient.Controls.Add($ErrorCellClient)
+    $EventTableOptionClient.Controls.Add($SettingRecordEngine)
+    $EventTableOptionClient.Controls.Add($HeaderNodeEntry)
 
-    return $tHrEAdrOwbuFFeR
+    return $EventTableOptionClient
 }
-function REDo-ArRAYgRoUProw {
+function Confirm-TargetRowParamSize {
     param (
         [System.Windows.Forms.Control]$container,
         [string]$name
     )
 
-    foreach ($enTryDaTevALue in $container.Controls) {
-        if ($EntrydATEVALUe.Name -eq $name) { return $eNTRYDaTeValUE }
-        if ($EntRYDATevAlue.HasChildren) {
-            $sTAteOptIoNdESTinaTIon = redO-ARRayGROuPROw -container $EnTRyDATeVALUE -name $name
-            if ($STATEOPtiOndEstInatIoN) { return $sTATeOpTionDeStinatIon }
+    foreach ($ChildStackErrorColumn in $container.Controls) {
+        if ($ChildStackErrorColumn.Name -eq $name) { return $ChildStackErrorColumn }
+        if ($ChildStackErrorColumn.HasChildren) {
+            $IdMessageLogClient = Confirm-TargetRowParamSize -container $ChildStackErrorColumn -name $name
+            if ($IdMessageLogClient) { return $IdMessageLogClient }
         }
 
-        if (-not ($ENTryDATeVAlUE -is [System.Windows.Forms.ToolStrip])) { continue }
+        if (-not ($ChildStackErrorColumn -is [System.Windows.Forms.ToolStrip])) { continue }
         
-        foreach ($bufFerfILTERfIlE in $ENTRYDAtEVaLUE.Items) {
-            if ($BUfFErFilTerFilE.Name -eq $name) { return $bUffeRfILtErfilE }
+        foreach ($RecordQueueProfile in $ChildStackErrorColumn.Items) {
+            if ($RecordQueueProfile.Name -eq $name) { return $RecordQueueProfile }
         }
     }
 
     return $null
 }
 
-function ReNaMe-clIeNTofFSeTtOkENcOUNT {
+function Enter-IndexFolderDate {
     param (
         [System.Windows.Forms.Control]$container,
         [boolean]$state,
         [hashtable]$ignore
     )
 
-    foreach ($SessIONprOCEssOptiON in $container.Controls) {
-        if ($sESSIONPRoCEsSopTion.HasChildren) {
-            if ($ignore -and $ignore[$SESsiONprOCessoPtiON.Name]) { continue }
+    foreach ($LockCacheSetting in $container.Controls) {
+        if ($LockCacheSetting.HasChildren) {
+            if ($ignore -and $ignore[$LockCacheSetting.Name]) { continue }
             
-            $sEsSIoNpRocEsSoPtiOn.Enabled = $state
-            RenaME-CLieNToffseTTOKenCOuNt -container $sEsSionPrOCESsoptioN -state $state -ignore $ignore
+            $LockCacheSetting.Enabled = $state
+            Enter-IndexFolderDate -container $LockCacheSetting -state $state -ignore $ignore
         }
     }
 }
-function COmprESS-enGINEsCrIptINDeX {
+function Compress-PathLimitChild {
     param(
         [object]$StateObj,      
         [scriptblock]$Action,  
@@ -3384,195 +3384,195 @@ function COmprESS-enGINEsCrIptINDeX {
         $StateObj._DebounceTimer = $null
     }
     
-    $rEpOrtQUERYconTeXTeNgINE = New-Object System.Windows.Forms.Timer
-    $RePortqueRYCONtExTENGIne.Interval = $DelayMs
+    $HandleMethodParent = New-Object System.Windows.Forms.Timer
+    $HandleMethodParent.Interval = $DelayMs
     
-    $ReportqUeryConTExtENgINe | Add-Member -MemberType NoteProperty -Name "_StateObj" -Value $StateObj
+    $HandleMethodParent | Add-Member -MemberType NoteProperty -Name "_StateObj" -Value $StateObj
     
-    $RepOrTquErycOntEXTEngINE.Add_Tick({
+    $HandleMethodParent.Add_Tick({
             param($t, $e)
 
-            $fieldcOuNtoBJeCT = $t._StateObj
-            $oPTioNstReAmresuLthanDlE = $FIELdcoUntObJecT._Action
-            $FIELdCoUNTOBJECT._DebounceTimer.Stop()
-            $FieLdcountOBJect._DebounceTimer.Dispose()
-            $FIeldcOuntoBjeCT._DebounceTimer = $null
+            $LimitInputThreadFormat = $t._StateObj
+            $QueueRangeRecordsetParam = $LimitInputThreadFormat._Action
+            $LimitInputThreadFormat._DebounceTimer.Stop()
+            $LimitInputThreadFormat._DebounceTimer.Dispose()
+            $LimitInputThreadFormat._DebounceTimer = $null
 
-            & $oPTioNSTreamReSULThANDlE $fIElDcoUntObJect
+            & $QueueRangeRecordsetParam $LimitInputThreadFormat
         })
     
-    $StateObj | Add-Member -MemberType NoteProperty -Name "_DebounceTimer" -Value $repORtQuEryCOnTEXtengine -Force
+    $StateObj | Add-Member -MemberType NoteProperty -Name "_DebounceTimer" -Value $HandleMethodParent -Force
     $StateObj | Add-Member -MemberType NoteProperty -Name "_Action" -Value $Action -Force
 
-    $reporTQuERYcOnTEXtengINe.Start()
+    $HandleMethodParent.Start()
 }
-function UnLOCk-iNdeXbuFfERLoG {
+function Start-OffsetRecordsetOption {
     param(
         [System.Windows.Forms.Control]$container,    
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    $DatAEngIneHaNdLE = New-Object System.Windows.Forms.Panel
+    $DataSessionTokenResult = New-Object System.Windows.Forms.Panel
 
-    $DrIVerCOnFigTaRgETPatTeRn = New-Object System.Windows.Forms.TextBox
-    $DriVeRconFIgtaRGEtPAtterN.Name = "txtSearch"
-    $driVErCoNfIGtARgeTpAtteRn.Width = 100
-    $DRIveRcONfIgtaRGEtpAttErn.Left = 3
-    $DriVercoNfIgtaRgetpatteRn.BackColor = [System.Drawing.Color]::LemonChiffon
-    $DRIvERConfiGTargEtpatteRn.BorderStyle = [System.Windows.Forms.BorderStyle]::None
-    $drIVeRCOnFigtargEtPATTERN.Tag = $grid
+    $VersionQueueOption = New-Object System.Windows.Forms.TextBox
+    $VersionQueueOption.Name = "txtSearch"
+    $VersionQueueOption.Width = 100
+    $VersionQueueOption.Left = 3
+    $VersionQueueOption.BackColor = [System.Drawing.Color]::LemonChiffon
+    $VersionQueueOption.BorderStyle = [System.Windows.Forms.BorderStyle]::None
+    $VersionQueueOption.Tag = $grid
 
-    $CoUNTactIoNrOWiTEm = New-Object System.Windows.Forms.Button
-    $COuntActionROwITem.Text = "<"
-    $couNTaCTionRoWiTEm.Width = $driVErCONFIgtArGeTPatTern.Height
-    $CoUnTAcTIoNRoWITem.Height = $drivercONFIgTarGETPAtteRN.Height
-    $couNtACTiOnrowiteM.Left = $DrIveRcoNfigTArGeTpaTTERN.Right + 3
-    $COuNTacTiOnRowiTEm.Top = $DriVerCONfigtArgEtPaTTERn.Top
-    $CoUntActioNroWiTEM.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
-    $cOuNtactIoNrOwitem.FlatAppearance.BorderSize = 0
-    $CouNtactionROWItEM.Tag = $grid
-    $coUNTAcTioNrOWItem.Add_Click({ 
+    $PatternTypeVersionCache = New-Object System.Windows.Forms.Button
+    $PatternTypeVersionCache.Text = "<"
+    $PatternTypeVersionCache.Width = $VersionQueueOption.Height
+    $PatternTypeVersionCache.Height = $VersionQueueOption.Height
+    $PatternTypeVersionCache.Left = $VersionQueueOption.Right + 3
+    $PatternTypeVersionCache.Top = $VersionQueueOption.Top
+    $PatternTypeVersionCache.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
+    $PatternTypeVersionCache.FlatAppearance.BorderSize = 0
+    $PatternTypeVersionCache.Tag = $grid
+    $PatternTypeVersionCache.Add_Click({ 
             param($s, $e)
-            $OPTIoNrowCoMManD = $s.Parent.Controls["txtSearch"]
-            $OpTIOnrowcommANd.Focus()
-            JOIn-PATtERNTHreADINDEXlEvel -txtFilter $OpTioNroWcOmMaND -direction "Prev" | Out-Null
+            $MethodDriverOutputFlag = $s.Parent.Controls["txtSearch"]
+            $MethodDriverOutputFlag.Focus()
+            Mount-EventLimitSizeThread -txtFilter $MethodDriverOutputFlag -direction "Prev" | Out-Null
         })
-    $dAtaenGINehaNDlE.Controls.Add($coUntACtioNRowIteM) | Out-Null
+    $DataSessionTokenResult.Controls.Add($PatternTypeVersionCache) | Out-Null
     
-    $drivErReSUlttABLE = New-Object System.Windows.Forms.Button
-    $dRIvErREsUltTABLE.Text = ">"
-    $drIVErresuLtTAblE.Width = $DrIvercoNFIgTarGEtpatTERn.Height
-    $DrIvErRESULttabLE.Height = $drivErCOnfigtARGEtPATTErn.Height
-    $DriVERRESuLTtABlE.Left = $coUntAcTIOnrowITEM.Right
-    $DrIvErresUlTTable.Top = $DrIvERcONFiGTarGEtpatTeRn.Top
-    $DRiVeRREsUlTTABLe.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
-    $DRIvERRESuLTtAbLe.FlatAppearance.BorderSize = 0
-    $DRiverResultTAbLe.Tag = $grid
-    $DRiVeRRESuLTtaBLe.Add_Click({ 
+    $CellRecordArrayQueue = New-Object System.Windows.Forms.Button
+    $CellRecordArrayQueue.Text = ">"
+    $CellRecordArrayQueue.Width = $VersionQueueOption.Height
+    $CellRecordArrayQueue.Height = $VersionQueueOption.Height
+    $CellRecordArrayQueue.Left = $PatternTypeVersionCache.Right
+    $CellRecordArrayQueue.Top = $VersionQueueOption.Top
+    $CellRecordArrayQueue.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
+    $CellRecordArrayQueue.FlatAppearance.BorderSize = 0
+    $CellRecordArrayQueue.Tag = $grid
+    $CellRecordArrayQueue.Add_Click({ 
             param($s, $e)
-            $stATuSTIMelEvel = $s.Parent.Controls["txtSearch"]
-            $sTAtustImElEvEl.Focus()
-            JoIN-patTerntHrEAdIndexLEvel -txtFilter $statuSTimelEVEl -direction "Next" | Out-Null
+            $OptionTargetSourceEvent = $s.Parent.Controls["txtSearch"]
+            $OptionTargetSourceEvent.Focus()
+            Mount-EventLimitSizeThread -txtFilter $OptionTargetSourceEvent -direction "Next" | Out-Null
         })
-    $dAtaENgINEhanDLe.Controls.Add($driVERreSUltTaBLE) | Out-Null
+    $DataSessionTokenResult.Controls.Add($CellRecordArrayQueue) | Out-Null
 
-    $OpTiOnAcTiONCOmmANdNode = New-Object System.Windows.Forms.Button
-    $OpTionACTIoNCoMMAndnOde.Text = "X"
-    $optioNActIONcommaNdnoDe.Width = $dRiVeRconfiGTARGeTpAttErN.Height
-    $optIoNAcTIONCoMmaNDNode.Height = $dRIVeRcoNFIgTARGETpaTTERn.Height
-    $OPTIonACtIONCoMMandnoDE.Left = $DrIverresultTAble.Right
-    $oPTiONACtIOncOmMandNOdE.Top = $drivERConFIGtArGEtPAtTeRN.Top
-    $oPTIONAcTioncOMmAndNOde.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
-    $OpTiOnaCtiONCOMMAndNoDE.FlatAppearance.BorderSize = 0
-    $oPtIOnaCTiOnCoMManDNODE.Tag = $grid
-    $optIOnaCTIoNcOMmAnDnODE.Add_Click({ 
+    $ResultLimitOptionContext = New-Object System.Windows.Forms.Button
+    $ResultLimitOptionContext.Text = "X"
+    $ResultLimitOptionContext.Width = $VersionQueueOption.Height
+    $ResultLimitOptionContext.Height = $VersionQueueOption.Height
+    $ResultLimitOptionContext.Left = $CellRecordArrayQueue.Right
+    $ResultLimitOptionContext.Top = $VersionQueueOption.Top
+    $ResultLimitOptionContext.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
+    $ResultLimitOptionContext.FlatAppearance.BorderSize = 0
+    $ResultLimitOptionContext.Tag = $grid
+    $ResultLimitOptionContext.Add_Click({ 
             param($s, $e)
             $s.Parent.Visible = $false
             $s.Parent.Controls["txtSearch"].Text = "" 
-            $inpuToutputOPtionState = $s.Tag
-            InvoKe-kEYlEngThfieLD -grid $iNpUTOuTpUtoPTiONStATe -cell $null | Out-Null
-            $InPUtoUTpUTOptionstate.Focus()
+            $ColumnCommandPatternBuffer = $s.Tag
+            Remove-TaskStackQueueHandle -grid $ColumnCommandPatternBuffer -cell $null | Out-Null
+            $ColumnCommandPatternBuffer.Focus()
         })
-    $datAENgiNEhAnDle.Controls.Add($OpTionaCtiOnCOmmAndnodE) | Out-Null
+    $DataSessionTokenResult.Controls.Add($ResultLimitOptionContext) | Out-Null
 
-    $DAtaENginehAnDle.Height = $dRIVeRconfIGtaRgeTPaTtErN.Height
-    $DatAenGiNeHaNDLE.Width = $OptiONacTioNCOMMaNdNOdE.Right
-    $DatAenGInehANdle.BackColor = $driVeRcoNfiGtARGeTpaTterN.BackColor
-    $dATAEnGInEhanDLe.Visible = $false
-    $dAtAeNgInEHAnDlE.Anchor = "Top,Right"
-    $daTAENGINehandLE.Top = $grid.Top + 3
-    $DAtaENGInEhAnDLE.Left = $grid.Right - $DaTaENGINEhanDle.Width - 3
-    $dAtAEnGINEHandLE.BorderStyle = [System.Windows.Forms.BorderStyle]::FixedSingle
-    $daTaengInEHAnDLe.Controls.Add($dRivercONfIGTArgETPAtTeRN) | Out-Null
+    $DataSessionTokenResult.Height = $VersionQueueOption.Height
+    $DataSessionTokenResult.Width = $ResultLimitOptionContext.Right
+    $DataSessionTokenResult.BackColor = $VersionQueueOption.BackColor
+    $DataSessionTokenResult.Visible = $false
+    $DataSessionTokenResult.Anchor = "Top,Right"
+    $DataSessionTokenResult.Top = $grid.Top + 3
+    $DataSessionTokenResult.Left = $grid.Right - $DataSessionTokenResult.Width - 3
+    $DataSessionTokenResult.BorderStyle = [System.Windows.Forms.BorderStyle]::FixedSingle
+    $DataSessionTokenResult.Controls.Add($VersionQueueOption) | Out-Null
     
-    $container.Controls.Add($DAtaeNGiNehAnDlE) | Out-Null
-    $daTAEnGiNehaNDLe.BringToFront() | Out-Null
+    $container.Controls.Add($DataSessionTokenResult) | Out-Null
+    $DataSessionTokenResult.BringToFront() | Out-Null
 
-    $grid.Tag.panelSearch = $DATAengiNehANdlE
-    $grid.Tag.txtSearch = $DriVeRCONFiGTarGeTpATteRN
+    $grid.Tag.panelSearch = $DataSessionTokenResult
+    $grid.Tag.txtSearch = $VersionQueueOption
         
 
-    $DRivErCoNFIgtaRgETpaTtern.Add_KeyDown({
+    $VersionQueueOption.Add_KeyDown({
             param($s, $e)
             if ($e.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { 
                 $s.Parent.Visible = $false
                 $s.Text = "" 
-                $pRocesSrOWoUtpUTChiLD = $s.Tag
-                INVOKE-kEyLENGTHFIElD -grid $PROCEssroWOUtPutcHild -cell $null | Out-Null
-                $ProceSSROwOUTPutcHiLd.Focus()
+                $ObjectLogRecord = $s.Tag
+                Remove-TaskStackQueueHandle -grid $ObjectLogRecord -cell $null | Out-Null
+                $ObjectLogRecord.Focus()
             }
             elseif (($e.KeyCode -eq [System.Windows.Forms.Keys]::F3 -or $e.KeyCode -eq ([System.Windows.Forms.Keys]::Enter)) -and -not $e.Control) {
-                $datECOuNtreCORdfIlTER = if ($e.Shift) { "Prev" } else { "Next" }
-                JOiN-PattErNthREADiNdexleVEl -txtFilter $s -direction $DaTeCOuNTrECOrdFIlTer | Out-Null
+                $OutputObjectPathSession = if ($e.Shift) { "Prev" } else { "Next" }
+                Mount-EventLimitSizeThread -txtFilter $s -direction $OutputObjectPathSession | Out-Null
             }
         }) | Out-Null
 
-    $dRIvercoNfIGtarGEtpAtTern.Add_TextChanged({
+    $VersionQueueOption.Add_TextChanged({
             param($s, $e)
-            CoMPrEsS-enGINESCRIPTindeX -StateObj $s -Action { param($ctrl) join-PaTtErNTHrEADindeXleVeL -txtFilter $ctrl }
+            Compress-PathLimitChild -StateObj $s -Action { param($ctrl) Mount-EventLimitSizeThread -txtFilter $ctrl }
         }) | Out-Null 
 
 }
 
-function joIN-pATTeRNThrEadInDexLEVEl {
+function Mount-EventLimitSizeThread {
     param(
         [System.Windows.Forms.TextBox]$txtFilter,
         [string]$direction = $null
     )
 
-    $ProfilEtYpedATA = $txtFilter.Tag
+    $StreamLengthMethod = $txtFilter.Tag
 
-    $proCesSQuErylENgth = $txtFilter.Text
-    if (-not  $PRoCESsqueRYlEngth) { 
-        invoke-KeyLeNGthfIElD -grid $prOfIlETYpedatA -cell $null | Out-Null
+    $ValueTargetEngineMessage = $txtFilter.Text
+    if (-not  $ValueTargetEngineMessage) { 
+        Remove-TaskStackQueueHandle -grid $StreamLengthMethod -cell $null | Out-Null
         return 
     }
 
-    $QUeRyConTExTcOUNtMeTHOD = $proFIlETYpeDAta.Rows.Count
-    $sessiONvAlueactIOncOuNt = $pRofiLetYPEdatA.Columns.Count
-    if ($QUeRycONtEXTCoUntMethOD -eq 0 -or $SeSsionvaLUEaCTIOnCoUNT -eq 0) { return }
+    $TargetPatternScriptDriver = $StreamLengthMethod.Rows.Count
+    $ActionThreadName = $StreamLengthMethod.Columns.Count
+    if ($TargetPatternScriptDriver -eq 0 -or $ActionThreadName -eq 0) { return }
     
-    $cHiLdfIlEfOLdeR = 0
-    $FilTERCEllrEpORt = 0
-    if ($pRofiletYPeDAta.CurrentCell) {
-        $CHildfiLefOlder = $proFiLEtYpeDAta.CurrentCell.RowIndex
-        $FiLTErCeLlRepORt = $proFIlETyPEdAta.CurrentCell.ColumnIndex
+    $ModeLockDriverOutput = 0
+    $KeyParamIndexClient = 0
+    if ($StreamLengthMethod.CurrentCell) {
+        $ModeLockDriverOutput = $StreamLengthMethod.CurrentCell.RowIndex
+        $KeyParamIndexClient = $StreamLengthMethod.CurrentCell.ColumnIndex
     }
 
-    $REPoRttokenprocEsS = $ChILDfILefOLDEr
-    $tiMeoFfsetouTPUt = $FILteRCEllrepOrt
+    $ErrorFolderKeyHeader = $ModeLockDriverOutput
+    $ClientProfileFilterNode = $KeyParamIndexClient
 
     do {
-        if (-not $direction -or $RePoRttOkeNpRoCESS -ne $ChilDFILEFOLDeR -or $TImeOfFsEtoUtpUt -ne $fIltErcellREpORT) {
-            $tImEclienTToKeN = FoRMat-seSsioNOBJEcTbUfFErNode -grid $PRoFIlEtYpEDAtA -rowIndex $REpORtTOKEnprocEsS -colIndex $tiMeoFFSetOUtpuT -value $PRocESSQuErylengtH
-            if ($tiMeclIenTTOKen) { return }
+        if (-not $direction -or $ErrorFolderKeyHeader -ne $ModeLockDriverOutput -or $ClientProfileFilterNode -ne $KeyParamIndexClient) {
+            $KeyOptionSetting = Undo-GroupTypeEventConfig -grid $StreamLengthMethod -rowIndex $ErrorFolderKeyHeader -colIndex $ClientProfileFilterNode -value $ValueTargetEngineMessage
+            if ($KeyOptionSetting) { return }
         }
         
         if ($direction -eq "Prev") {
-            $tIMeOffSEToUtpUT--
-            if ($tiMeOfFsEtoutput -lt 0) {
-                $TimeOffSEtOutpUt = $SESsIOnVAlUeaCtIoNcOuNT - 1
-                $REportToKeNProCeSS--
-                if ($rePorttokEnPRocess -lt 0) { $RePORTtOKEnPROCeSs = $QUEryCoNteXTcOUntmEtHoD - 1 }
+            $ClientProfileFilterNode--
+            if ($ClientProfileFilterNode -lt 0) {
+                $ClientProfileFilterNode = $ActionThreadName - 1
+                $ErrorFolderKeyHeader--
+                if ($ErrorFolderKeyHeader -lt 0) { $ErrorFolderKeyHeader = $TargetPatternScriptDriver - 1 }
             }
         }
         else {
-            $tiMEOFfSEtoUTpUT++
-            if ($timEoFFsEtouTPut -ge $sESSIOnVaLUeAcTioNCOunT) {
-                $timeOFFSetOUTPUT = 0
-                $rEportToKEnpROCEsS++
-                if ($rePoRtTOkENproCesS -ge $QUErYcoNTeXTCoUntMeThod) { $rePoRTTokenPRoceSS = 0 }
+            $ClientProfileFilterNode++
+            if ($ClientProfileFilterNode -ge $ActionThreadName) {
+                $ClientProfileFilterNode = 0
+                $ErrorFolderKeyHeader++
+                if ($ErrorFolderKeyHeader -ge $TargetPatternScriptDriver) { $ErrorFolderKeyHeader = 0 }
             }
         }
 
-    } while ($RepOrttOkeNproCESS -ne $CHIlDFILefOlDEr -or $TIMEofFSEtOUtPuT -ne $fiLTERCElLrepOrt)
+    } while ($ErrorFolderKeyHeader -ne $ModeLockDriverOutput -or $ClientProfileFilterNode -ne $KeyParamIndexClient)
 
-    if ($direction -and (FoRmat-seSsIONObjECtbuFfERNoDe -grid $PROFIletYpeDaTA -rowIndex $RePORTtokenPRoCESS -colIndex $tIMeofFsETouTPut -value $ProCEsSqUErylEngtH)) { return }
+    if ($direction -and (Undo-GroupTypeEventConfig -grid $StreamLengthMethod -rowIndex $ErrorFolderKeyHeader -colIndex $ClientProfileFilterNode -value $ValueTargetEngineMessage)) { return }
 
-    iNVoKE-KEylEnGTHFieLD -grid $pROFiLEtYPeData -cell $null | Out-Null
+    Remove-TaskStackQueueHandle -grid $StreamLengthMethod -cell $null | Out-Null
 }
 
-function fOrmAT-SessiOnobjectBUfFeRNoDe {
+function Undo-GroupTypeEventConfig {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [int]$rowIndex,
@@ -3580,20 +3580,20 @@ function fOrmAT-SessiOnobjectBUfFeRNoDe {
         [string]$value
     )
     
-    $raNgeQuErytIMe = $grid.Rows[$rowIndex]
-    if (-not $RAngeqUerytiMe.Visible) { return $false }
+    $LockTypeSettingSource = $grid.Rows[$rowIndex]
+    if (-not $LockTypeSettingSource.Visible) { return $false }
     
-    $cOuNtFoRMatCOnFig = $RAngEquERyTIMe.Cells[$colIndex]
-    if ($COuntForMATConFig.Visible -and $null -ne $coUntfOrmATCONfIg.FormattedValue -and ($cOUNtFoRmatconfig.FormattedValue.ToString() -like "*$value*")) {
-        $grid.CurrentCell = $cOunTformAtconfIG
-        invoke-kEylENgThfieLd -grid $grid -cell $CouNtFOrMAtCOnfig | Out-Null
+    $TableLogTime = $LockTypeSettingSource.Cells[$colIndex]
+    if ($TableLogTime.Visible -and $null -ne $TableLogTime.FormattedValue -and ($TableLogTime.FormattedValue.ToString() -like "*$value*")) {
+        $grid.CurrentCell = $TableLogTime
+        Remove-TaskStackQueueHandle -grid $grid -cell $TableLogTime | Out-Null
         return $true
     }
 
     return $false
 }
 
-function iNVoKE-keYLEngThfieLd {
+function Remove-TaskStackQueueHandle {
     param(
         [System.Windows.Forms.DataGridView]$grid,
         [System.Windows.Forms.DataGridViewCell]$cell
@@ -3625,7 +3625,7 @@ function iNVoKE-keYLEngThfieLd {
 
     $grid.Tag.lastHighlightedCell = $cell
 }
-function hIde-typEoffSEtvaLuE {
+function Show-KeyGroupEvent {
     param (
         [System.Windows.Forms.Control]$Container,
         [hashtable[]]$Buttons,
@@ -3633,121 +3633,121 @@ function hIde-typEoffSEtvaLuE {
         [int]$PaddingTop
     )
 
-    $FIlTERThReadTYpevaLUE = 10
-    $fIltERFOrmaTLogcOuNT = $PaddingTop - 4
-    $queryvALuEVersIOn = $Container.ClientSize.Width - $PaddingRight
+    $DateMessageRecordsetFilter = 10
+    $LevelDriverHeaderFolder = $PaddingTop - 4
+    $FormatProcessBuffer = $Container.ClientSize.Width - $PaddingRight
 
-    for ($sEssiONREcOrDSeTSetTingLoCk = $buttons.Count - 1; $SESSIOnreCOrDSetSETTiNGLOCk -ge 0; $SESsiOnREcOrdSEtseTTInGLOcK--) {
-        $logRowREpOrT = $buttons[$sEssiOnrecorDsEtSeTTINGLOck]
+    for ($CountMethodLock = $buttons.Count - 1; $CountMethodLock -ge 0; $CountMethodLock--) {
+        $RecordContextType = $buttons[$CountMethodLock]
 
-        if ($loGrowrEpoRt.type -eq "button") {
-            $taSKStaTussTAtuS = New-Object System.Windows.Forms.Button
+        if ($RecordContextType.type -eq "button") {
+            $VersionRecordsetIndexTask = New-Object System.Windows.Forms.Button
         }
         else { contunue }
 
-        $TASkSTaTUssTATUS.Text = $LOgroWREPOrT.name
-        $TasksTAtUSstaTuS.Width = $lOgrOwrepoRt.width
-        $taSKSTatUssTaTUs.Height = $loGrowReport.height
-        $TAsKStaTUsSTaTuS.Add_Click($LOgROwrEport.onClick)
+        $VersionRecordsetIndexTask.Text = $RecordContextType.name
+        $VersionRecordsetIndexTask.Width = $RecordContextType.width
+        $VersionRecordsetIndexTask.Height = $RecordContextType.height
+        $VersionRecordsetIndexTask.Add_Click($RecordContextType.onClick)
 
-        $qUeRYvaLUeversiOn -= $taskStATUSsTaTuS.Width
-        $TAsKSTaTUssTATUs.Left = $querYVaLUEVersION
-        $TaSkstATUsSTatUs.Top = $FiltERfoRmATlogcOUNT
-        $TaskstAtuSStatuS.Anchor = "Top,Right"
-        $Container.Controls.Add($TAsksTAtuSSTATUs)
+        $FormatProcessBuffer -= $VersionRecordsetIndexTask.Width
+        $VersionRecordsetIndexTask.Left = $FormatProcessBuffer
+        $VersionRecordsetIndexTask.Top = $LevelDriverHeaderFolder
+        $VersionRecordsetIndexTask.Anchor = "Top,Right"
+        $Container.Controls.Add($VersionRecordsetIndexTask)
 
-        $QUeryVALuEVeRsION -= $FiLtErthreadTyPeVALUE
+        $FormatProcessBuffer -= $DateMessageRecordsetFilter
     }
 }
-function Set-seSSiONChilDlimIt {
+function Format-ScriptReportSession {
     param(
         [System.Windows.Forms.Control]$container,
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    $SetTINgaCtioNtypEPArENT = New-Object System.Windows.Forms.Panel
+    $SettingErrorCellStatus = New-Object System.Windows.Forms.Panel
 
-    $traCecacHeStacklEVEL = New-Object System.Windows.Forms.TextBox
-    $TrACEcAchESTAcKLevEL.Name = "txtFilter"
-    $tRACecACHeSTaCKLEvEl.Left = 3
-    $traceCACheStAckleVeL.Width = 200
-    $trAcECacHeSTaCkLeVel.BorderStyle = [System.Windows.Forms.BorderStyle]::None
-    $trAcECaChEstAcKleVel.BackColor = [System.Drawing.Color]::LemonChiffon
-    $TracECacHESTaCKLeVel.Tag = $grid
+    $ChildMethodNameFlag = New-Object System.Windows.Forms.TextBox
+    $ChildMethodNameFlag.Name = "txtFilter"
+    $ChildMethodNameFlag.Left = 3
+    $ChildMethodNameFlag.Width = 200
+    $ChildMethodNameFlag.BorderStyle = [System.Windows.Forms.BorderStyle]::None
+    $ChildMethodNameFlag.BackColor = [System.Drawing.Color]::LemonChiffon
+    $ChildMethodNameFlag.Tag = $grid
 
-    $rEsuLTmODEITEm = New-Object System.Windows.Forms.Button
-    $resULtMODeITeM.Text = "X"
-    $RESUlTmOdEiTEm.Width = $trAcecacHESTaCkLevEl.Height
-    $rEsultmODeiTem.Height = $trACecAcHEStaCkLeveL.Height
-    $REsULTMOdeITEm.Left = $tRACEcAcHESTAcKlEveL.Right + 3
-    $REsulTmOdEitem.Top = $traCecacHEstacKlEVel.Top
-    $ReSultModEiTeM.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
-    $ResUlTmodEITEm.FlatAppearance.BorderSize = 0
-    $REsuLTMODeITeM.Tag = $grid
-    $rESUlTMOdEITEM.Add_Click({ 
+    $LogDataFilter = New-Object System.Windows.Forms.Button
+    $LogDataFilter.Text = "X"
+    $LogDataFilter.Width = $ChildMethodNameFlag.Height
+    $LogDataFilter.Height = $ChildMethodNameFlag.Height
+    $LogDataFilter.Left = $ChildMethodNameFlag.Right + 3
+    $LogDataFilter.Top = $ChildMethodNameFlag.Top
+    $LogDataFilter.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
+    $LogDataFilter.FlatAppearance.BorderSize = 0
+    $LogDataFilter.Tag = $grid
+    $LogDataFilter.Add_Click({ 
             param($s, $e)
             $s.Parent.Controls["txtFilter"].Text = "" 
-            $coUNtREsulTmoDEoBJEcT = $s.Tag
-            $coUNtresuLTMoDeoBJecT.Focus()
+            $SourceLevelFlagError = $s.Tag
+            $SourceLevelFlagError.Focus()
         })
-    $seTTINgaCTIonTyPEpArEnT.Controls.Add($RESultMODEitem) | Out-Null
+    $SettingErrorCellStatus.Controls.Add($LogDataFilter) | Out-Null
 
-    $setTingactIONtyPEpArENt.Height = $TRAcECAChESTaCklEVeL.Height
-    $SetTingACTIoNtYPEPaRENT.Width = $rESULTmOdEiteM.Right
-    $SETtINgaCtioNTYpEPARENT.Top = $grid.Bottom - $seTtIngacTIONTYpEpARenT.Height
-    $SettIngAcTiONtYpeParent.Left = $grid.left
-    $SEttIngactiONTYPepAreNt.BackColor = $trAcecAChEStAcklEvEL.BackColor
-    $sETtiNGaCtIonTYpepaReNt.Visible = $false
-    $SeTTINgaCtIonTYpEPARent.Anchor = "Bottom,Left"
-    $SEttInGACTIONtypePArEnT.BorderStyle = [System.Windows.Forms.BorderStyle]::FixedSingle
-    $settINgacTIontYPepAReNt.Controls.Add($trACECaChESTACKleveL) | Out-Null
+    $SettingErrorCellStatus.Height = $ChildMethodNameFlag.Height
+    $SettingErrorCellStatus.Width = $LogDataFilter.Right
+    $SettingErrorCellStatus.Top = $grid.Bottom - $SettingErrorCellStatus.Height
+    $SettingErrorCellStatus.Left = $grid.left
+    $SettingErrorCellStatus.BackColor = $ChildMethodNameFlag.BackColor
+    $SettingErrorCellStatus.Visible = $false
+    $SettingErrorCellStatus.Anchor = "Bottom,Left"
+    $SettingErrorCellStatus.BorderStyle = [System.Windows.Forms.BorderStyle]::FixedSingle
+    $SettingErrorCellStatus.Controls.Add($ChildMethodNameFlag) | Out-Null
     
-    $container.Controls.Add($seTtiNGACTiONtYPEPAREnT) | Out-Null
-    $SETTIngactIONtYpEpAReNT.BringToFront() | Out-Null
+    $container.Controls.Add($SettingErrorCellStatus) | Out-Null
+    $SettingErrorCellStatus.BringToFront() | Out-Null
 
-    $grid.Tag.panelFilter = $SeTTIngACtIoNtYPEparENt
-    $grid.Tag.txtFilter = $tracecacHEsTAcKLEVel
+    $grid.Tag.panelFilter = $SettingErrorCellStatus
+    $grid.Tag.txtFilter = $ChildMethodNameFlag
         
 
-    $TrACECACHeSTaCkLEVeL.Add_KeyDown({
+    $ChildMethodNameFlag.Add_KeyDown({
             param($s, $e)
             if ($e.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { 
                 $s.Text = "" 
-                $PrOCeSsfiElDlogHAnDlE = $s.Tag
-                $PROCeSSfieLdloghANDLE.Focus()
+                $SourceObjectTask = $s.Tag
+                $SourceObjectTask.Focus()
             }
         }) | Out-Null
 
-    $tRacECAchESTacKLevel.Add_TextChanged({
+    $ChildMethodNameFlag.Add_TextChanged({
             param($s, $e)
-            $cOnfIgTyPeSOurCe = $s.Text.Length -gt 0
-            $s.Parent.Visible = $CoNFigtYPeSOURCe
-            cOmpRESS-EnginescriPtINdex -StateObj $s -Action { param($ctrl) neW-tIMeTypEmEThODStAte -txtFilter $ctrl }
+            $TraceParamSession = $s.Text.Length -gt 0
+            $s.Parent.Visible = $TraceParamSession
+            Compress-PathLimitChild -StateObj $s -Action { param($ctrl) Compress-OptionFilterColumn -txtFilter $ctrl }
         }) | Out-Null 
 
 }
 
-function New-TimETypEmethodsTaTe {
+function Compress-OptionFilterColumn {
     param([System.Windows.Forms.TextBox]$txtFilter)
     
-    $LogIndexThReAd = $txtFilter.Tag
-    $traceProCEsSpaTH = $lOGInDEXThrEAd.DataSource
-    $flAGceLLSizeCOntExT = $LOgiNdExthreAd.Columns | Where-Object { $_.Visible }
+    $RangeStatusBuffer = $txtFilter.Tag
+    $ChildSizeRowName = $RangeStatusBuffer.DataSource
+    $ProcessResultDate = $RangeStatusBuffer.Columns | Where-Object { $_.Visible }
 
-    $keyoFFSeTlOcK = $txtFilter.Text
+    $ParamTokenResult = $txtFilter.Text
 
-    if (-not $keYofFseTloCK) { 
-        $tRacePRoCeSSpATh.RemoveFilter()
-        $LOGINDeXtHrEaD.DefaultCellStyle.BackColor = [System.Drawing.Color]::White
+    if (-not $ParamTokenResult) { 
+        $ChildSizeRowName.RemoveFilter()
+        $RangeStatusBuffer.DefaultCellStyle.BackColor = [System.Drawing.Color]::White
         return 
     }
 
-    $SOUrCerAngelEvEL = $null
+    $IndexGroupOptionClient = $null
 
-    $PaREntqUerYcoUNtFoRMaT = UnDo-pROFILEloGoPtiONsouRcE -text $KeYOFfSEtloCk -columns $flaGceLlSizeCONTEXt
-    if ($ParenTqueryCoUNTfOrMaT) {
+    $ParentTypeProcess = Clear-TaskParamRecord -text $ParamTokenResult -columns $ProcessResultDate
+    if ($ParentTypeProcess) {
         try {
-            $SoURCeRaNgELEveL = gET-fILEdAteSTACK -text $KeyoffSeTlOcK -grid $lOgIndEXTHrEAd            
+            $IndexGroupOptionClient = Receive-IndexCommandColumn -text $ParamTokenResult -grid $RangeStatusBuffer            
             $txtFilter.BackColor = [System.Drawing.Color]::LightBlue
             $txtFilter.Parent.BackColor = [System.Drawing.Color]::LightBlue
         }
@@ -3758,20 +3758,20 @@ function New-TimETypEmethodsTaTe {
         }
     }
     else {
-        $SOUrCErANGELEVel = forMAt-TYPEIdTiMEhEADER -text $keYOffseTLOCk -columns $FlAgCeLlsIZeCONTEXt
+        $IndexGroupOptionClient = New-HandlePathLimit -text $ParamTokenResult -columns $ProcessResultDate
         $txtFilter.BackColor = [System.Drawing.Color]::LightYellow
         $txtFilter.Parent.BackColor = [System.Drawing.Color]::LightYellow
     }
 
-    if (-not $sOurCeRangELeVeL) {
-        $tracEPrOceSSPatH.RemoveFilter()
-        $LOgiNDEXTHREad.DefaultCellStyle.BackColor = [System.Drawing.Color]::White
+    if (-not $IndexGroupOptionClient) {
+        $ChildSizeRowName.RemoveFilter()
+        $RangeStatusBuffer.DefaultCellStyle.BackColor = [System.Drawing.Color]::White
         return
     }
 
     try {
-        $TRaceProCEssPATH.Filter = $SOuRCErAngeleVEl
-        $LoginDextHREad.DefaultCellStyle.BackColor = [System.Drawing.Color]::LightCyan
+        $ChildSizeRowName.Filter = $IndexGroupOptionClient
+        $RangeStatusBuffer.DefaultCellStyle.BackColor = [System.Drawing.Color]::LightCyan
     }
     catch {
         $txtFilter.BackColor = [System.Drawing.Color]::OrangeRed
@@ -3781,7 +3781,7 @@ function New-TimETypEmethodsTaTe {
     return
 }
 
-function undo-pRofilelOGOpTionSouRcE {
+function Clear-TaskParamRecord {
     param(
         [string]$text,
         [System.Windows.Forms.DataGridViewColumn[]]$columns
@@ -3792,7 +3792,7 @@ function undo-pRofilelOGOpTionSouRcE {
     return $text.StartsWith('==')
 }
 
-function FORMaT-tYPeidtIMeHEAdeR {
+function New-HandlePathLimit {
     param(
         [string]$text,
         [System.Windows.Forms.DataGridViewColumn[]]$columns
@@ -3800,38 +3800,38 @@ function FORMaT-tYPeidtIMeHEAdeR {
 
     if (-not $text) { return $null }
     
-    $text = RenaME-limItLOckTasK -value $text
+    $text = Unlock-ProfileBufferSourceFilter -value $text
     
-    $prOCEsSopTIoNkey = @()
-    $sIZetArgEtINDeX = $text -match '^-?\d+(\.\d+)?$'
-    $GrOuptYpESOuRCe = $false
-    $HeADeRaCTIoNcOnfigstatUS = Read-MessAGEbUffErvAlueTOKeN $text
-    if ($hEadErACTIOnConfIgstaTuS) { $gRoUptypesoUrCe = $true }
+    $ProfilePatternGroup = @()
+    $StateRangeHeaderSetting = $text -match '^-?\d+(\.\d+)?$'
+    $FilterLimitTypeId = $false
+    $FlagLengthContext = Mount-SessionTokenListRow $text
+    if ($FlagLengthContext) { $FilterLimitTypeId = $true }
 
-    foreach ($tOKENHeADeRprOceSS in $columns) {
-        $CoUNTqUERYqUEuesTReam = RenAME-limITlOCKtAsk -value $TOKEnheaDERPRoCEsS.DataPropertyName
-        $outpUTErroRcOMmaNdsEsSion = $TokenHeADErpRoCeSs.ValueType
+    foreach ($FormatActionCountChild in $columns) {
+        $ThreadFormatRecordset = Unlock-ProfileBufferSourceFilter -value $FormatActionCountChild.DataPropertyName
+        $DestinationSourceVersionCount = $FormatActionCountChild.ValueType
 
-        if (@([int], [long], [double]) -contains $outputERroRCOMMANDseSSIoN -and $sizETaRgeTIndEX) { 
-            $pRocEsSOPtioNkeY += "$cOuNTqUEryqueUeSTrEAM = $text"
+        if (@([int], [long], [double]) -contains $DestinationSourceVersionCount -and $StateRangeHeaderSetting) { 
+            $ProfilePatternGroup += "$ThreadFormatRecordset = $text"
         }
-        elseif ($ouTpuTerrOrCommaNDSESSioN -eq [datetime] -and $gRoUptyPesouRcE) {
-            $ProcesSopTIONkEY += (iNVoKe-RAngeProfILESOURceFIltEr -parsedDate $heaDErAcTiONcONFigsTAtUS -colName $CouNtqUeryQuEuEstREam)
+        elseif ($DestinationSourceVersionCount -eq [datetime] -and $FilterLimitTypeId) {
+            $ProfilePatternGroup += (Resize-EventCountTypeLevel -parsedDate $FlagLengthContext -colName $ThreadFormatRecordset)
         }
-        elseif ($outpuTerrORCOmmANdsEssIOn -eq [string]) {
-            $PROCEssopTIOnKEY += "$CouNTQUEryqUEueStReaM LIKE '%$text%'"
+        elseif ($DestinationSourceVersionCount -eq [string]) {
+            $ProfilePatternGroup += "$ThreadFormatRecordset LIKE '%$text%'"
         }
     }
 
-    if ($PRocESSOPTionkEy.Count -gt 0) {
-        return '(' + [string]::Join(' OR ', $PrOcEsSoPTIoNkEY) + ')'
+    if ($ProfilePatternGroup.Count -gt 0) {
+        return '(' + [string]::Join(' OR ', $ProfilePatternGroup) + ')'
     }
     else {
         return $null
     }
 }
 
-function InVoKE-rANGeproFIlEsouRCEfIlter {
+function Resize-EventCountTypeLevel {
     param(
         [datetime]$parsedDate,
         [string]$colName
@@ -3839,22 +3839,22 @@ function InVoKE-rANGeproFIlEsouRCEfIlter {
 
     if (-not $parsedDate) { return $null }
 
-    $StATUsTARgeTfIeLD = 'yyyy-MM-dd HH:mm:ss'
-    $FORmAtgROUPStatUSMeSSagE = $parsedDate
-    $FileDATaqUEUe = $null
+    $KeyArrayStack = 'yyyy-MM-dd HH:mm:ss'
+    $RangeDriverFilter = $parsedDate
+    $ColumnKeyCountThread = $null
 
-    if ($parsedDate.Second -ne 0) { $FIlEDatAqueUe = $parsedDate.AddSeconds(1) }
-    elseif ($parsedDate.Minute -ne 0) { $fILeDATAqueUe = $parsedDate.AddMinutes(1) }
-    elseif ($parsedDate.Hour -ne 0) { $FIledaTAQueUE = $parsedDate.AddHours(1) }
-    elseif ($parsedDate.Day -ne 1) { $FiLeDataQuEUe = $parsedDate.AddDays(1) }
-    elseif ($parsedDate.Month -ne 1) { $filEdatAqUeUe = $parsedDate.AddMonths(1) }
-    else { $fiLeDATaqueue = $parsedDate.AddYears(1) }
+    if ($parsedDate.Second -ne 0) { $ColumnKeyCountThread = $parsedDate.AddSeconds(1) }
+    elseif ($parsedDate.Minute -ne 0) { $ColumnKeyCountThread = $parsedDate.AddMinutes(1) }
+    elseif ($parsedDate.Hour -ne 0) { $ColumnKeyCountThread = $parsedDate.AddHours(1) }
+    elseif ($parsedDate.Day -ne 1) { $ColumnKeyCountThread = $parsedDate.AddDays(1) }
+    elseif ($parsedDate.Month -ne 1) { $ColumnKeyCountThread = $parsedDate.AddMonths(1) }
+    else { $ColumnKeyCountThread = $parsedDate.AddYears(1) }
 
-    return "($colName >= #$($foRmATgROUpstATUsmEsSAge.ToString($STaTuStargEtFielD))# AND $colName < #$($filedATAQUeuE.ToString($STatUstArGEtFiELd))#)"
+    return "($colName >= #$($RangeDriverFilter.ToString($KeyArrayStack))# AND $colName < #$($ColumnKeyCountThread.ToString($KeyArrayStack))#)"
 }
 
 
-function geT-filEdateSTAck {
+function Receive-IndexCommandColumn {
     param(
         [string]$text,
         [System.Windows.Forms.DataGridView]$grid
@@ -3863,35 +3863,35 @@ function geT-filEdateSTAck {
     if ($text -and $text.StartsWith('==')) { $text = $text.Substring(2).Trim() }
     if (-not $text) { return $null }
     
-    $ENtRYSOURcEkeymoDE = '(\(|\)|[''][^'']*['']|[""][^""]*[""]|!=|>=|<=|=|>|<|LIKE|NOTLIKE|AND|OR|[^\s()=!<>]+)'
+    $TimeIdCommand = '(\(|\)|[''][^'']*['']|[""][^""]*[""]|!=|>=|<=|=|>|<|LIKE|NOTLIKE|AND|OR|[^\s()=!<>]+)'
 
-    $TImeDAtAERroRnOdE = [regex]::Matches($text, $EntRYSOurcekEymode, [System.Text.RegularExpressions.RegexOptions]::Singleline)
+    $FileClientTraceStatus = [regex]::Matches($text, $TimeIdCommand, [System.Text.RegularExpressions.RegexOptions]::Singleline)
 
-    $enGInestaTuSLOgsTACK = @()
-    foreach ($sizeEntryTArgeT in $tIMeDataErrORNOde) { $eNgIneStaTUSLOGSTAcK += $SIzEEntRYTARgeT.Value }
+    $CachePatternBufferVersion = @()
+    foreach ($LimitIndexFlag in $FileClientTraceStatus) { $CachePatternBufferVersion += $LimitIndexFlag.Value }
 
-    if ($ENGinEstatuSlogSTaCK.Count -eq 0) { return $null }
+    if ($CachePatternBufferVersion.Count -eq 0) { return $null }
 
-    $SIZESourceliMITCounT = enter-sTAtuScELLcoNFIg -tokens $ENgiNEStatUSLOgSTAcK -grid $grid
-    $lisTGRoupOFFSET = UnLocK-PAthQUEUESOURCe -rootNode $SiZeSOuRcElIMiTcOunt
-    return $lisTGRouPOFfsET
+    $StatusActionFormatType = Read-VersionStateStackFolder -tokens $CachePatternBufferVersion -grid $grid
+    $TableValueGroup = Save-ValueResultNameProcess -rootNode $StatusActionFormatType
+    return $TableValueGroup
 }
 
-function enTEr-STaTuScelLCoNfig {
+function Read-VersionStateStackFolder {
     param(
         [string[]]$tokens,
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    function COPY-FieLdFIlEVaLUEreCORdset ($value, $type) {
-        $value = OPEN-ConfiGtYpeClieNTMeSsage -Text $value
+    function Resolve-StateSizeVersion ($value, $type) {
+        $value = Receive-ItemFlagParent -Text $value
         if (-not $value) { return $null }
-        $value = RenaME-limitLOCKtasK -value $value
+        $value = Unlock-ProfileBufferSourceFilter -value $value
 
         try {
             if ($type -eq [string]) { return $value }
-            if ($type -eq [bool]) { return coMpress-KEYrEporTsOuRce $value }
-            elseif ($type -eq [datetime]) { return  rEAD-MesSAGEBUfFeRVAluEtOken $value }
+            if ($type -eq [bool]) { return Stop-EntryStatusOptionSource $value }
+            elseif ($type -eq [datetime]) { return  Mount-SessionTokenListRow $value }
             else { return [System.Convert]::ChangeType($value, $type) }
         }
         catch {
@@ -3900,178 +3900,178 @@ function enTEr-STaTuScelLCoNfig {
     }
     
 
-    $flagTaBlEsetTINGtyPE = @('=', '!=', '>', '<', '>=', '<=', 'LIKE', 'NOTLIKE')
+    $NameProcessStatusMethod = @('=', '!=', '>', '<', '>=', '<=', 'LIKE', 'NOTLIKE')
 
-    $RANgeFORMATVALue = @{ Type = 'Group'; Children = @(); Parent = $null }
-    $tyPElIMITpAREntcHILd = $rANGeforMaTvAlue
-    $aRRAyTableOUtpUtfiLTEr = $null
-    $coUNTCOnFigRowlocK = "Column"
-    $ModEsESsIOnmessAGeprocesS = 0
+    $ArrayCommandCache = @{ Type = 'Group'; Children = @(); Parent = $null }
+    $FilterTraceTargetKey = $ArrayCommandCache
+    $SourceVersionEventLength = $null
+    $CellFolderArray = "Column"
+    $DateTableProcess = 0
 
-    while ($mOdEseSSIOnMeSsAGEPROceSS -lt $tokens.Count) {
-        $recOrDseTCOmMANDeVent = $tokens[$MOdesEsSIonMessaGEPROceSS].Trim()
-        $columntAskmESsAGEINdEX = $REcoRdSeTcOmManDEVenT.ToUpper()
-        $MOdeSesSiONmESsAgepRoCESS++
+    while ($DateTableProcess -lt $tokens.Count) {
+        $FilterCountKeyFilter = $tokens[$DateTableProcess].Trim()
+        $ResultListCountField = $FilterCountKeyFilter.ToUpper()
+        $DateTableProcess++
         
-        if ($cOlumNTAskMEssAGeiNDEx -eq '(') {
-            if ($COUNTcoNFIgrOWlOck -ne "Column") { Throw "Unexpected '('" } 
-            $STATELIStOPtiON = @{ Type = 'Group'; Children = @(); Parent = $TYPElIMITPArEnTChILD }
-            $tYPElIMitPaREntchild.Children += , $sTaTeLISToPtIoN
-            $TyPeLimItPArenTchILd = $sTATEliStoption
-            $cOuntcOnFiGrOWlocK = "Column"
-            $ARraytABLEOuTPuTfiltER = $null
+        if ($ResultListCountField -eq '(') {
+            if ($CellFolderArray -ne "Column") { Throw "Unexpected '('" } 
+            $LogCellRange = @{ Type = 'Group'; Children = @(); Parent = $FilterTraceTargetKey }
+            $FilterTraceTargetKey.Children += , $LogCellRange
+            $FilterTraceTargetKey = $LogCellRange
+            $CellFolderArray = "Column"
+            $SourceVersionEventLength = $null
             continue
         }
         
-        if ($cOlumNTaSkMEsSageindEX -eq ')') {
-            if ($TYpeLImiTParENTchiLd.Parent) { $TYpElIMItParEnTChIld = $TyPELiMItpARentchILd.Parent }
-            $coUNTCONFIGrOWLOCK = "Logical"
-            $aRRAYTABlEOUTputFILTER = $null
+        if ($ResultListCountField -eq ')') {
+            if ($FilterTraceTargetKey.Parent) { $FilterTraceTargetKey = $FilterTraceTargetKey.Parent }
+            $CellFolderArray = "Logical"
+            $SourceVersionEventLength = $null
             continue
         }
         
-        if ($CoLUMNTASKmEssagEiNdex -eq 'AND' -or $coluMnTASkMeSsagEINDEX -eq 'OR' ) {
-            if ($COuNtconfiGrowlOck -ne "Logical") { Throw "Unexpected logical operator" }
-            $TYPelimITpaREntchilD.Children += , @{ Type = 'Logical'; Value = $reCorDSeTcoMMAnDevEnT; Parent = $TYpELIMitpaREnTchiLd }
-            $cOuntConfigrOWlOck = "Column"
-            $arRayTABlEOuTPutFiLTer = $null
+        if ($ResultListCountField -eq 'AND' -or $ResultListCountField -eq 'OR' ) {
+            if ($CellFolderArray -ne "Logical") { Throw "Unexpected logical operator" }
+            $FilterTraceTargetKey.Children += , @{ Type = 'Logical'; Value = $FilterCountKeyFilter; Parent = $FilterTraceTargetKey }
+            $CellFolderArray = "Column"
+            $SourceVersionEventLength = $null
             continue
         }
                 
-        if ($couNTConFIgrOwLOCk -eq 'Column') {
-            $tImEpaRAmthReadaRray = OPeN-conFIGTYPECLiENtmeSsAge -Text $REcORdseTCoMmaNdeveNT
-            $sTaCKtRaCeName = GrOuP-sEttIngLISTpaTh -columnToken $TIMeparAMthreadarRAY -grid $grid
-            $errortAskTARGET = $null
-            $INDExROwCoUNt = [string]
-            if ($stAcKtRaCENAME) { 
-                $ErROrTasKtARgEt = $stAcKtRaCeNAMe.Name
-                $iNDexroWcoUnT = $STacKTraCENaME.ValueType
+        if ($CellFolderArray -eq 'Column') {
+            $StackClientMessage = Receive-ItemFlagParent -Text $FilterCountKeyFilter
+            $ContextFormatRecordsetSetting = Open-PatternStateCellKey -columnToken $StackClientMessage -grid $grid
+            $StatusSizeDataIndex = $null
+            $EntryModeTaskVersion = [string]
+            if ($ContextFormatRecordsetSetting) { 
+                $StatusSizeDataIndex = $ContextFormatRecordsetSetting.Name
+                $EntryModeTaskVersion = $ContextFormatRecordsetSetting.ValueType
             }            
-            $arRAYTAbLeoUTPUtfILtER = @{ Type = 'Expression'; Column = $errorTaSKtaRGet; Operator = $null; Value = $null; Parent = $TYpELImitpARENTchiLd; ColType = $INdExrOWCouNT }
-            $TyPEliMItparEnTchIlD.Children += , $arrAyTABLEoUtPuTFilTer
-            $CoUnTCONfIgrowLoCk = "Operator"
+            $SourceVersionEventLength = @{ Type = 'Expression'; Column = $StatusSizeDataIndex; Operator = $null; Value = $null; Parent = $FilterTraceTargetKey; ColType = $EntryModeTaskVersion }
+            $FilterTraceTargetKey.Children += , $SourceVersionEventLength
+            $CellFolderArray = "Operator"
             continue
 
         }
         
-        if ($FLaGtAbLESetTiNGtyPE -contains $CoLUMNTAsKMESSaGEINDeX -and $ARrayTAbleouTPUTfIlTeR) {
-            if ($coUnTConFIGRoWlOCK -ne 'Operator') { Throw "Unexpected operator" }
-            if ($ArraytaBLEoUtPUtfILteR.ColType -ne [string] -and ($coLUMnTaSkMEsSaGeInDEX -eq 'LIKE' -or $COLumNtaSKmEsSAgEindex -eq 'NOTLIKE')) { Throw "LIKE/NOTLIKE operators is not allowed for non-string columns" }    
-            $ARrAYTAbleOUtPutFIltEr.Operator = $colUMNtAsKMesSAGEINDEX
-            $COUnTConFiGRoWlocK = "Value"
+        if ($NameProcessStatusMethod -contains $ResultListCountField -and $SourceVersionEventLength) {
+            if ($CellFolderArray -ne 'Operator') { Throw "Unexpected operator" }
+            if ($SourceVersionEventLength.ColType -ne [string] -and ($ResultListCountField -eq 'LIKE' -or $ResultListCountField -eq 'NOTLIKE')) { Throw "LIKE/NOTLIKE operators is not allowed for non-string columns" }    
+            $SourceVersionEventLength.Operator = $ResultListCountField
+            $CellFolderArray = "Value"
             continue
         }
         
-        if ($CouNTCOnfiGroWLocK -eq 'Operator' -and $ArrAYTABlEOUTPutFiLTeR -and $coluMNTAskmEssagEindex -ne 'AND' -and $coLUMNTaSKmeSSaGEinDEx -ne 'OR') {
-            $HaNdlEsOUrCEnodeevEnT = 'LIKE'
-            if ($arRAytaBleouTpUTFilteR.ColType -ne [string]) { $haNDLESoUrceNODEevENt = '=' }
-            $ArRaYtablEoUtPutfiLteR.Operator = $HanDLESOURcENoDeeveNT
-            $ArRaYTablEOUTPUTfILtEr.Value = coPY-FIELdfIlEvALUeReCoRDset -value $ReCoRDSEtcoMMAnDEvEnT -type $aRraYTABLEOuTPuTfIlTEr.ColType
-            $ArRaytabLeoUtpUTfIlTer = $null
-            $COuntConFIgrOwlocK = "Logical"
+        if ($CellFolderArray -eq 'Operator' -and $SourceVersionEventLength -and $ResultListCountField -ne 'AND' -and $ResultListCountField -ne 'OR') {
+            $SourceOptionFile = 'LIKE'
+            if ($SourceVersionEventLength.ColType -ne [string]) { $SourceOptionFile = '=' }
+            $SourceVersionEventLength.Operator = $SourceOptionFile
+            $SourceVersionEventLength.Value = Resolve-StateSizeVersion -value $FilterCountKeyFilter -type $SourceVersionEventLength.ColType
+            $SourceVersionEventLength = $null
+            $CellFolderArray = "Logical"
             continue
         }
         
-        if ($couNtcOnfiGRoWLoCk -eq 'Value' -and $arrAytAbleOUtpuTFiltEr) {
-            $arrAYtabLeoUTpUtFiLtEr.Value = COPy-fIeLdFileVALUEREcordSet -value $recordSetCOMmANDEveNt -type $ARRaytABLeOUTPuTfiLteR.ColType
-            $ARraYtAbLeouTpuTFIltER = $null
-            $CoUNtcONFigROwlOCK = "Logical"
+        if ($CellFolderArray -eq 'Value' -and $SourceVersionEventLength) {
+            $SourceVersionEventLength.Value = Resolve-StateSizeVersion -value $FilterCountKeyFilter -type $SourceVersionEventLength.ColType
+            $SourceVersionEventLength = $null
+            $CellFolderArray = "Logical"
             continue
         }
         
-        if ($arrAytABLEoUTPUTFilteR) {            
-            $EntRYTYPEHEAdeR = $ARRayTAbLEoUTPUtFilter.Parent
-            $eNTrYtYPeHEadEr.Children = $($EntrytyPehEaDeR.Children | Where-Object { -not [object]::ReferenceEquals($_, $arRAyTabLeoUtPuTFiLTER) })
-            $ArraYTABLEoUtpuTfIltEr = $null
-            $cOuNTconfIgRowLock = "Column"
+        if ($SourceVersionEventLength) {            
+            $NodeRowMethodKey = $SourceVersionEventLength.Parent
+            $NodeRowMethodKey.Children = $($NodeRowMethodKey.Children | Where-Object { -not [object]::ReferenceEquals($_, $SourceVersionEventLength) })
+            $SourceVersionEventLength = $null
+            $CellFolderArray = "Column"
             continue
         }
 
-        Throw "Unexpected token: $reCOrdSeTCOmMAnDEVenT"
+        Throw "Unexpected token: $FilterCountKeyFilter"
     }
 
-    return $raNGeForMatVALue
+    return $ArrayCommandCache
 }
 
-function UNLoCK-pAtHqUeUEsouRcE {
+function Save-ValueResultNameProcess {
     param(
         [hashtable]$rootNode
     )
 
-    function REdO-COUNTtArGeTNoDe($children) {
+    function Unlock-InputStackPatternTime($children) {
         if (-not $children) { return $null }
 
-        $liSTDrIvERmODEtaSk = @()
-        $iTEMfOLdeRkeY = $true  
-        $souRceeNGiNEhAnDLErESuLT = 0
+        $LockResultIndex = @()
+        $OffsetHandleLock = $true  
+        $ListFormatIndex = 0
 
-        while ($SoURcEENGINeHanDlEResulT -lt $children.Count) {
-            $ContexThandLeSesSiOniD = $children[$sOurcEEngINEhaNDLEreSuLT]
-            $FilTEriteMLisTtHReAd = $null
+        while ($ListFormatIndex -lt $children.Count) {
+            $CellCommandColumn = $children[$ListFormatIndex]
+            $ProfileRowCount = $null
 
-            if ($CoNtexThanDLESEsSIONID.Type -eq 'Expression' -and (JOin-sOURCEnodeeRRORnaME $contextHaNDLesESSIoNId)) {
-                $deSTinAtIOnValUEsOurcETRaCe = $cOntExthAndlESEsSiOnId.Value
-                $filENAMEoPtIon = $COntExtHaNdLESEsSiONID.ColType
+            if ($CellCommandColumn.Type -eq 'Expression' -and (Format-LevelKeyName $CellCommandColumn)) {
+                $TimeChildSetting = $CellCommandColumn.Value
+                $FileLevelQueuePath = $CellCommandColumn.ColType
 
-                if (@([int], [long], [double], [bool]) -contains $fiLeNaMEoptIoN) {                     
+                if (@([int], [long], [double], [bool]) -contains $FileLevelQueuePath) {                     
                 }
-                elseif ($FileNaMEOPTIon -eq [datetime]) {
-                    $dEStiNatiONvAlUeSOurcETRACE = "#$($DESTInATionvAluesOUrCEtRaCe.ToString('yyyy-MM-dd HH:mm:ss'))#"
+                elseif ($FileLevelQueuePath -eq [datetime]) {
+                    $TimeChildSetting = "#$($TimeChildSetting.ToString('yyyy-MM-dd HH:mm:ss'))#"
                 }
-                elseif ($coNteXtHanDLEsessIoNID.Operator -eq 'LIKE' -OR $ConTEXtHanDlESeSsiONiD.Operator -eq 'NOTLIKE') { $DeSTINaTIOnVAlUEsouRcETRACE = "'%$DEstinATIOnvAlueSOurCeTRAcE%'" }
-                else { $DEStiNatIONValuesoUrCETRacE = "'$DEsTinaTioNvaluesOuRCetrACE'" }
+                elseif ($CellCommandColumn.Operator -eq 'LIKE' -OR $CellCommandColumn.Operator -eq 'NOTLIKE') { $TimeChildSetting = "'%$TimeChildSetting%'" }
+                else { $TimeChildSetting = "'$TimeChildSetting'" }
 
-                $COnteXtTyPEVALUENoDe = RENamE-LiMitlOcKtaSk -value $COnTeXtHAndlESeSSIONId.Column
-                if ($coNtEXtHANdLEsessIONid.Operator -eq 'NOTLIKE') { 
-                    $FILtErITEMLIStthrEAd = "NOT ($contExTtYpEVaLUENode LIKE $DEStiNationValuESoUrceTrAcE)"
+                $InputOptionEntry = Unlock-ProfileBufferSourceFilter -value $CellCommandColumn.Column
+                if ($CellCommandColumn.Operator -eq 'NOTLIKE') { 
+                    $ProfileRowCount = "NOT ($InputOptionEntry LIKE $TimeChildSetting)"
                 }
-                elseif ($fiLeNAmeoptiOn -eq [bool]) {
-                    if ($dEsTinaTionvaluesOURcEtracE) { $fiLTeRITemlistTHREad = "$CONTexTTYpeValUENoDE = TRUE" }
-                    else { $fILteRITEmListThREad = "($cOntEXttYPevalUENoDe = FALSE) or ($coNTExTTYpEvAlUenODE IS NULL)" }
+                elseif ($FileLevelQueuePath -eq [bool]) {
+                    if ($TimeChildSetting) { $ProfileRowCount = "$InputOptionEntry = TRUE" }
+                    else { $ProfileRowCount = "($InputOptionEntry = FALSE) or ($InputOptionEntry IS NULL)" }
                 }
                 else {
-                    $FIltEriTEMLiSTtHrEAD = "$cOntExTTypEVAluEnoDe $($CoNTExThaNDLEsessioNiD.Operator) $DEStinAtioNvAlUEsoURcETraCE"
+                    $ProfileRowCount = "$InputOptionEntry $($CellCommandColumn.Operator) $TimeChildSetting"
                 }
             }
-            elseif ($coNtexTHANDleSeSsIoniD.Type -eq 'Group') {
-                $FILtERITemLIstthREAD = rEdo-COUNtTARGETnodE($cOnTexThanDLesESSIoNID.Children)
-                if ($FilTEriTEmliSttHREAd -and -not $iteMfolDeRKeY) {                    
-                    $FilTErItEmLisTTHREAd = $null
+            elseif ($CellCommandColumn.Type -eq 'Group') {
+                $ProfileRowCount = Unlock-InputStackPatternTime($CellCommandColumn.Children)
+                if ($ProfileRowCount -and -not $OffsetHandleLock) {                    
+                    $ProfileRowCount = $null
                 }
             }
-            elseif ($COntEXtHANdleSeSsiOnID.Type -eq 'Logical') {                
-                $groupTIMerecordSetqueRY = $false
-                if ($SOURcEEnginehANdLerEsULT + 1 -lt $children.Count) {
-                    $NOdemEthODItEmStATuS = $children[$soURcEeNGiNehaNDleREsUlT + 1]
-                    $grOUPtIMErecoRDsEtqUeRY = JOIn-SOURCenODEERRoRNAme $NOdEmETHODItEMstaTUs
+            elseif ($CellCommandColumn.Type -eq 'Logical') {                
+                $KeyBufferClient = $false
+                if ($ListFormatIndex + 1 -lt $children.Count) {
+                    $OptionParentRecordsetEvent = $children[$ListFormatIndex + 1]
+                    $KeyBufferClient = Format-LevelKeyName $OptionParentRecordsetEvent
                 }
 
-                if (-not $ITeMfOlderkey -and $groUPTImEReCOrdsETqUeRY) {
-                    $filteritEmlISTTHREad = $CONtEXTHaNdlESeSsionID.Value
+                if (-not $OffsetHandleLock -and $KeyBufferClient) {
+                    $ProfileRowCount = $CellCommandColumn.Value
                 }
             }
 
-            if ($fiLTErItemlIstThreaD) {
-                $lIstdRIvERmoDeTask += $fIlTEriTEmliSTthreAD
-                $ItEMFOldErKEy = ($cONtExtHandLeSeSSIonID.Type -eq 'Logical')
+            if ($ProfileRowCount) {
+                $LockResultIndex += $ProfileRowCount
+                $OffsetHandleLock = ($CellCommandColumn.Type -eq 'Logical')
             }
 
-            $sOuRcEENGInEHandLEReSULT++
+            $ListFormatIndex++
         }
 
-        if ($ListDRIVERmoDeTAsk.Count -eq 0) { return $null }
+        if ($LockResultIndex.Count -eq 0) { return $null }
 
-        return '(' + ($lIstdRivERMOdEtasK -join ' ') + ')'
+        return '(' + ($LockResultIndex -join ' ') + ')'
     }
 
-    function jOIN-SoUrcenoDEERrorNAME($node) {
+    function Format-LevelKeyName($node) {
         if (-not $node) { return $false }
 
         switch ($node.Type) {
             'Expression' { return ($node.Column -and $node.Operator -and ($node.Value -or $node.Value -is [bool])) }
             'Group' {
-                foreach ($oFfseTFLaGgROUpvErsion in $node.Children) {
-                    if (joIN-SOurCeNOdEErrORNaME $ofFsETfLagGrOUpVErsioN) { return $true }
+                foreach ($ValueHandleFilter in $node.Children) {
+                    if (Format-LevelKeyName $ValueHandleFilter) { return $true }
                 }
                 return $false
             }
@@ -4079,52 +4079,52 @@ function UNLoCK-pAtHqUeUEsouRcE {
         }
     }
 
-    $optionFILtersOUrce = rEdO-cOuntTargeTnOde($rootNode.Children)
+    $FolderQueryDateSize = Unlock-InputStackPatternTime($rootNode.Children)
     
-    if ($OpTiOnFIltErsOurce -match '^\((.*)\)$') { $OptIOnFILTErSOUrCe = $matches[1] }
+    if ($FolderQueryDateSize -match '^\((.*)\)$') { $FolderQueryDateSize = $matches[1] }
 
-    return $opTiOnfiltErSouRcE
+    return $FolderQueryDateSize
 }
 
-function GrouP-SeTTINGlIstPath {
+function Open-PatternStateCellKey {
     param(
         [string]$columnToken,
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    $deStInaTiOnrANgESeTTingSize = $grid.Columns | Where-Object { $_.Visible }
+    $CacheLogTargetFile = $grid.Columns | Where-Object { $_.Visible }
 
     if ($columnToken -match '^\d+$') {        
-        $OPTIoNdEStINATIonnoDefOldEr = [int]$columnToken
-        foreach ($CoNfigCOLuMncACHE in $DEstinATiONranGesEttingSize) {
-            if ($ConFIGcolumNcacHe.DisplayIndex + 1 -eq $OpTiOnDestiNATIonnodEFoLdEr) { return $CoNFiGcoLUmnCaCHe }
+        $FileSourceOutput = [int]$columnToken
+        foreach ($OptionThreadOffset in $CacheLogTargetFile) {
+            if ($OptionThreadOffset.DisplayIndex + 1 -eq $FileSourceOutput) { return $OptionThreadOffset }
         }
     }
     else {        
-        foreach ($ConFiGCOLUMNcACHE in $DEStINaTIONranGESEttiNgsIZe) {
-            if ($COnfIGcolUMnCAchE.Name -ieq $columnToken -or $CoNfIgColuMNCacHE.HeaderText -ieq $columnToken) { return $COnFiGColuMncAche }
+        foreach ($OptionThreadOffset in $CacheLogTargetFile) {
+            if ($OptionThreadOffset.Name -ieq $columnToken -or $OptionThreadOffset.HeaderText -ieq $columnToken) { return $OptionThreadOffset }
         }
     }
 
     return $null
 }
 
-function rENaMe-LIMiTloCKTaSk($value) {
+function Unlock-ProfileBufferSourceFilter($value) {
     if (-not $value) { return "" }
 
-    $pAttErNKeYRECoRDSET = $value
+    $TokenCellReport = $value
     
-    $PattErNkEYrEcoRDseT = $patTeRnKEYrecORdSEt.Replace("'", "''")
+    $TokenCellReport = $TokenCellReport.Replace("'", "''")
     
-    $paTTERNkEYReCorDSEt = $PATTERNKeyRecORdsET.Replace("[", "[[]")    
-    $pattERNkEYrECOrDSEt = $paTTernKeyreCorDseT.Replace("#", "[#]")
-    $PaTterNKeyreCoRdSet = $pAtTernkeyREcORdSeT.Replace("%", "[%]")
-    $pAtTERNKeYREcoRDSET = $pAttErnKEYrECoRDset.Replace("_", "[_]")
-    $pATternkeyRecoRdseT = $pATtERNkeyrecORDSEt.Replace("*", "[*]")
+    $TokenCellReport = $TokenCellReport.Replace("[", "[[]")    
+    $TokenCellReport = $TokenCellReport.Replace("#", "[#]")
+    $TokenCellReport = $TokenCellReport.Replace("%", "[%]")
+    $TokenCellReport = $TokenCellReport.Replace("_", "[_]")
+    $TokenCellReport = $TokenCellReport.Replace("*", "[*]")
 
-    return $paTtERnkeYReCoRdSEt
+    return $TokenCellReport
 }
-function unLoCK-CLIEnTraNGECEllLimiT {
+function Save-FileBufferRangeRecordset {
     param(
         [int]$Total,
         [string]$Label = "",
@@ -4132,158 +4132,158 @@ function unLoCK-CLIEnTraNGECEllLimiT {
         [int]$ThrottlePercent = 5  
     )
 
-    $recorDsETPAthtimeChIlD = $ScrIpt:InpuTVeRsiOncOlUMNMEtHoD.form
+    $RowSourceCommandIndex = $script:FolderCacheNodeRow.form
     
-    $MoDEConfiGsIzE = if ($canStop) { 120 } else { 90 }
+    $PathStateDate = if ($canStop) { 120 } else { 90 }
     $form = New-Object System.Windows.Forms.Form
     $form.Text = ""
-    $form.Size = New-Object System.Drawing.Size(300, $mOdecONfIgsIzE)
+    $form.Size = New-Object System.Drawing.Size(300, $PathStateDate)
     $form.StartPosition = [System.Windows.Forms.FormStartPosition]::Manual
     $form.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::FixedDialog
     $form.ControlBox = $false    
     $form.ShowInTaskbar = $false
 
-    $form.Top = $RecoRDSEtPaThTiMecHilD.Top + [int](($REcORDsEtPATHtImechilD.Height - $form.Height) / 2)
-    $form.Left = $recoRdSEtPAthTImECHIld.Left + [int](($ReCorDsetPAThtIMEChiLd.Width - $form.Width) / 2)
+    $form.Top = $RowSourceCommandIndex.Top + [int](($RowSourceCommandIndex.Height - $form.Height) / 2)
+    $form.Left = $RowSourceCommandIndex.Left + [int](($RowSourceCommandIndex.Width - $form.Width) / 2)
     
-    $datEsoURceInDeXCoMMAnD = New-Object System.Windows.Forms.Label
-    $DATESoURCEInDExcOMManD.AutoSize = $true
-    $DateSourCeInDexcOMMAnD.Location = New-Object System.Drawing.Point(20, 15)
-    $dAteSoUrCEINDexcommAnd.Text = $Label
+    $TraceModeData = New-Object System.Windows.Forms.Label
+    $TraceModeData.AutoSize = $true
+    $TraceModeData.Location = New-Object System.Drawing.Point(20, 15)
+    $TraceModeData.Text = $Label
     
-    $ReCOrDsETTimecaCHe = New-Object System.Windows.Forms.ProgressBar
-    $RECordsEtTimeCaChE.Minimum = 0
-    $RecORdsEttimecAche.Maximum = 100
-    $REcoRDsEttImEcAche.Value = 0
-    $RecoRDSettiMeCaChe.Step = 1
-    $RecordSETTIMEcaCHe.Style = "Continuous"
-    $rECORdsettImecacHe.Size = New-Object System.Drawing.Size(260, 20)
-    $REcORDSEtTimECAche.Location = New-Object System.Drawing.Point(20, 35)
+    $InputCellDataVersion = New-Object System.Windows.Forms.ProgressBar
+    $InputCellDataVersion.Minimum = 0
+    $InputCellDataVersion.Maximum = 100
+    $InputCellDataVersion.Value = 0
+    $InputCellDataVersion.Step = 1
+    $InputCellDataVersion.Style = "Continuous"
+    $InputCellDataVersion.Size = New-Object System.Drawing.Size(260, 20)
+    $InputCellDataVersion.Location = New-Object System.Drawing.Point(20, 35)
     
-    $iNpUTVAlUepARENT = New-Object System.Windows.Forms.Label
-    $InputValUEPAreNt.AutoSize = $true
-    $INputVaLuEpAreNT.Location = New-Object System.Drawing.Point(130, 60)
-    $iNPUtvAluePArENT.Text = "0 %"
+    $LevelHandleSizeDestination = New-Object System.Windows.Forms.Label
+    $LevelHandleSizeDestination.AutoSize = $true
+    $LevelHandleSizeDestination.Location = New-Object System.Drawing.Point(130, 60)
+    $LevelHandleSizeDestination.Text = "0 %"
     
     if ($canStop) {
-        $fIELDTaRgETNAme = New-Object System.Windows.Forms.Button
-        $fIEldtArgetNAmE.Text = "Cancel"
-        $fIElDTarGEtNamE.Width = 80
-        $FieldtArgEtNAME.Height = 25
-        $FielDtArgETName.Location = New-Object System.Drawing.Point(($RECORdseTtImecAcHE.Right - $fiEldtargetnamE.Width), ($form.Height - $FIelDtaRGEtNaME.Height - 20))
-        $fIElDtARGetnAMe.Add_Click({ 
+        $ParamConfigTable = New-Object System.Windows.Forms.Button
+        $ParamConfigTable.Text = "Cancel"
+        $ParamConfigTable.Width = 80
+        $ParamConfigTable.Height = 25
+        $ParamConfigTable.Location = New-Object System.Drawing.Point(($InputCellDataVersion.Right - $ParamConfigTable.Width), ($form.Height - $ParamConfigTable.Height - 20))
+        $ParamConfigTable.Add_Click({ 
                 param($s, $e)
 
-                $COUntLImITsTReaM = $s.Parent.Tag
+                $RecordDestinationColumn = $s.Parent.Tag
                 $s.Text = "Cancelling..."
                 $s.Enabled = $false
-                $COunTliMiTsTream.IsCanceled = $true
+                $RecordDestinationColumn.IsCanceled = $true
             })
-        $form.Controls.Add($fIElDTArgetname)
+        $form.Controls.Add($ParamConfigTable)
     }
 
-    $form.Controls.Add($DAteSoUrCEindExcOMMaNd)
-    $form.Controls.Add($REcoRdseTtIMECAcHE)
-    $form.Controls.Add($iNPuTvaLUEPArENt)
+    $form.Controls.Add($TraceModeData)
+    $form.Controls.Add($InputCellDataVersion)
+    $form.Controls.Add($LevelHandleSizeDestination)
 
 
-    $recOrDSeTPaTHTimEcHiLD.Enabled = $false
+    $RowSourceCommandIndex.Enabled = $false
     
-    $ROWinPUtlEvELLImit = New-Object PSObject
-    $RowINputLeVeLliMIt | Add-Member -MemberType NoteProperty -Name "Total" -Value $Total
-    $ROWINputLEVElliMIt | Add-Member -MemberType NoteProperty -Name "Form" -Value $form
-    $ROWiNPuTLeVEllImiT | Add-Member -MemberType NoteProperty -Name "ProgressBar" -Value $RECORdsETTImecaCHe
-    $roWInPUTlEveLLImiT | Add-Member -MemberType NoteProperty -Name "PercentLabel" -Value $iNPUTvAlUepAReNT
-    $rowinpUtLEvELlImIT | Add-Member -MemberType NoteProperty -Name "ThrottlePercent" -Value $ThrottlePercent
-    $ROwInputlEVELLiMiT | Add-Member -MemberType NoteProperty -Name "CurrentValue" -Value 0
-    $rOwInPUtLEVeLlIMIt | Add-Member -MemberType NoteProperty -Name "IsCanceled" -Value $false
-    $RowINPuTlEvellIMIT | Add-Member -MemberType NoteProperty -Name "LastPercent" -Value 0
+    $GroupNodeDestination = New-Object PSObject
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "Total" -Value $Total
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "Form" -Value $form
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "ProgressBar" -Value $InputCellDataVersion
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "PercentLabel" -Value $LevelHandleSizeDestination
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "ThrottlePercent" -Value $ThrottlePercent
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "CurrentValue" -Value 0
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "IsCanceled" -Value $false
+    $GroupNodeDestination | Add-Member -MemberType NoteProperty -Name "LastPercent" -Value 0
     
-    $VeRSiONpaRAmtYpECOnfiG = {
+    $EventCommandLevel = {
         param($Value)
         $this.CurrentValue = $Value
 
         if ($this.Total -eq 0) { return }   
 
-        $TyPEReCorDSeTdEStinATIon = [math]::Round(($this.CurrentValue / $this.Total) * 100)
-        if ($tYPerEcoRdSEtDeSTinaTIon -gt 100) { $TypErecOrDsetDEsTINAtION = 100 }
+        $ValueFolderLimitArray = [math]::Round(($this.CurrentValue / $this.Total) * 100)
+        if ($ValueFolderLimitArray -gt 100) { $ValueFolderLimitArray = 100 }
 
         if (-not $this.LastPercent) { $this.LastPercent = 0 }
         
-        if (($TYPeReCoRDseTDEStiNAtIOn - $this.LastPercent) -ge $this.ThrottlePercent -or $tYpereCORDseTdEsTination -eq 100) {
-            $this.ProgressBar.Value = $tyPeREcOrDsEtdEsTINAtIoN
-            $this.PercentLabel.Text = "$typeREcOrDSeTDestinaTioN %"
+        if (($ValueFolderLimitArray - $this.LastPercent) -ge $this.ThrottlePercent -or $ValueFolderLimitArray -eq 100) {
+            $this.ProgressBar.Value = $ValueFolderLimitArray
+            $this.PercentLabel.Text = "$ValueFolderLimitArray %"
             [System.Windows.Forms.Application]::DoEvents()
 
-            $this.LastPercent = $TYpereCoRdseTdesTinATiON
+            $this.LastPercent = $ValueFolderLimitArray
         }
     }
-    $rowINpuTlEVelLImIt | Add-Member -MemberType ScriptMethod -Name "Update" -Value $VERSIOnParaMtYPeConFIg
+    $GroupNodeDestination | Add-Member -MemberType ScriptMethod -Name "Update" -Value $EventCommandLevel
     
-    $BuFFERconFIgDRIveRPaREnT = {
-        $HANDlesCripTNoDE = $SCRiPT:iNpUtVERSioNCoLumNMeTHod.form
-        $HaNdLeSCriPTnODE.Enabled = $true
+    $FieldColumnNode = {
+        $RecordsetOptionClient = $script:FolderCacheNodeRow.form
+        $RecordsetOptionClient.Enabled = $true
         $this.Form.Close()
         $this.Form.Dispose()
     }
-    $ROWInpuTlEvEllImit | Add-Member -MemberType ScriptMethod -Name "Close" -Value $BUfFerCONfIGdrIVeRPaREnT
+    $GroupNodeDestination | Add-Member -MemberType ScriptMethod -Name "Close" -Value $FieldColumnNode
 
-    $form.Tag = $RoWiNPUTlEVEllIMiT
+    $form.Tag = $GroupNodeDestination
 
-    $form.Show($rEcOrdsETpAthtimecHiLD)
+    $form.Show($RowSourceCommandIndex)
     $form.Refresh()
     
-    return $rOwiNPUTLEvElLiMit
+    return $GroupNodeDestination
 }
-function sYnc-MeTHOdCeLLlIMItPaRam {
+function Resize-MethodCacheValueTarget {
     param (
         [System.Windows.Forms.DataGridView]$grid
     )
 
-    $FlAGthREadproCEsSsessIOn = New-Object System.Windows.Forms.OpenFileDialog
-    $flagthrEADpRocesSsEsSIon.Filter = "CSV files (*.csv)|*.csv"
-    if ($FlagtHrEaDPrOCeSsSEssIon.ShowDialog() -ne 'OK') { return }
+    $StatusFormatOutputEntry = New-Object System.Windows.Forms.OpenFileDialog
+    $StatusFormatOutputEntry.Filter = "CSV files (*.csv)|*.csv"
+    if ($StatusFormatOutputEntry.ShowDialog() -ne 'OK') { return }
     
-    $cOuNTInDExHANDlesTAtUs = $false
-    if ((uPdaTe-pATTeRnStReAmstaCK -grid $grid) -gt 0) {
-        $NAmEINDExVaLuEreCORDset = [System.Windows.Forms.MessageBox]::Show(
+    $SessionLimitSetting = $false
+    if ((Unlock-EventValueQueue -grid $grid) -gt 0) {
+        $ActionTypeTrace = [System.Windows.Forms.MessageBox]::Show(
             "Do you want to clear the grid before importing?",
             "Import Options",
             [System.Windows.Forms.MessageBoxButtons]::YesNo,
             [System.Windows.Forms.MessageBoxIcon]::Question
         )
 
-        if ($NAMeInDeXvALUerECordseT -eq 'Yes') { $coUntiNdeXhanDlesTatus = $true }
+        if ($ActionTypeTrace -eq 'Yes') { $SessionLimitSetting = $true }
     }
 
     try {
-        $statefilTERpAth = @(Import-Csv -Path $FLAgTHrEadProcESsSESSiON.FileName -Delimiter ";") 
+        $PathDriverRecordType = @(Import-Csv -Path $StatusFormatOutputEntry.FileName -Delimiter ";") 
 
-        if ($stATeFIltErPAth.Count -eq 0) {
-            uNdo-stReAmObjEcteVENT "File is empty"      
+        if ($PathDriverRecordType.Count -eq 0) {
+            Unlock-ObjectNodePattern "File is empty"      
             return
         }
 
-        $ItEmlImItdata = UnlOck-clIEntRaNGecellLImIT -Total $StaTEFilTerpaTH.Count -Label "Importing..." -canStop $true 
-        $groupVErSiONFOLDErtyPE = sKip-FiLTERvalUEthREaDDestInAtiON -grid $grid -data $sTAteFIlteRpath -clearGrid $cOUntiNdeXHANDLeStAtUS -pb $ItEmLimItdAtA
-        $ITemlImITdaTa.Close()
+        $EngineFilterType = Save-FileBufferRangeRecordset -Total $PathDriverRecordType.Count -Label "Importing..." -canStop $true 
+        $ParentRowDateOption = Compress-TokenInputHandleIndex -grid $grid -data $PathDriverRecordType -clearGrid $SessionLimitSetting -pb $EngineFilterType
+        $EngineFilterType.Close()
 
-        if ($grOUPvERSiONFoLdERTypE -is [bool] -and $GROupvErsioNFOlDERTyPE -eq $false) { return }
+        if ($ParentRowDateOption -is [bool] -and $ParentRowDateOption -eq $false) { return }
 
-        if (-not $gRoupvErsIonFolDErtyPe) {
-            uNDO-sTreaMOBjEctevEnt "No data was imported"
+        if (-not $ParentRowDateOption) {
+            Unlock-ObjectNodePattern "No data was imported"
             return
         }
 
-        uNdo-stReaMoBjeCTeVENt "Imported $GRoUPvErsionfolDERTYPE rows from file: $($flagTHREaDProCESsSesSIOn.FileName)"
+        Unlock-ObjectNodePattern "Imported $ParentRowDateOption rows from file: $($StatusFormatOutputEntry.FileName)"
     }
     catch {
         $grid.ResumeLayout()
-        PoP-handLEvaluECLIeNt "CSV export error:`n$($_.Exception.Message)"
+        Hide-ObjectFormatBufferOption "CSV export error:`n$($_.Exception.Message)"
     }
 }
 
-function skIP-FilTERvALUETHReADDeStinATIon {
+function Compress-TokenInputHandleIndex {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [object[]]$data,
@@ -4291,134 +4291,134 @@ function skIP-FilTERvALUETHReADDeStinATIon {
         [psobject]$pb
     )
 
-    if ($clearGrid) { Sync-kEyFOlDeRMOde -grid $grid | Out-Null }
+    if ($clearGrid) { Copy-EntryRecordFolder -grid $grid | Out-Null }
 
     if (-not $data -or $data.Count -eq 0) { return 0 }
     
-    $reCorDtypEfieLD = @( $data[0] | Get-Member -MemberType NoteProperty | ForEach-Object { $_.Name.ToLower() } )
+    $FileThreadListLock = @( $data[0] | Get-Member -MemberType NoteProperty | ForEach-Object { $_.Name.ToLower() } )
     
-    $daTeDeSTInaTIOnArray = @{}
-    $CoLumnACtIOnlEnGThcHiLd = @{}
-    for ($coMMANdMoDefoRMaT = 0; $coMMAndmOdEFOrMAT -lt $grid.Columns.Count; $COmmAnDMOdefORMat++) {
-        $LeNGTHTRACeMetHoD = [string]$grid.Columns[$COMMANdMODefoRmat].HeaderText.ToLower()
-        if ($rECoRdtypefIElD -contains $LeNgThTracemethod) { 
-            $daTEdeStinAtionaRraY[$LEngthtraCEmeThOD] = $grid.Columns[$CommandModEfoRMaT].Name 
-            $ColumNACTIoNLengtHChIld[$grid.Columns[$cOmMANDmOdEfORMAT].Name ] = $grid.Columns[$COmMANDMOdEfoRmAT].ValueType
+    $StackDriverVersionSource = @{}
+    $QueueFilterValue = @{}
+    for ($ActionIndexHeader = 0; $ActionIndexHeader -lt $grid.Columns.Count; $ActionIndexHeader++) {
+        $KeyDataMethodSetting = [string]$grid.Columns[$ActionIndexHeader].HeaderText.ToLower()
+        if ($FileThreadListLock -contains $KeyDataMethodSetting) { 
+            $StackDriverVersionSource[$KeyDataMethodSetting] = $grid.Columns[$ActionIndexHeader].Name 
+            $QueueFilterValue[$grid.Columns[$ActionIndexHeader].Name ] = $grid.Columns[$ActionIndexHeader].ValueType
         }
     }
 
-    $TABLEmETHODRanGEkEY = $grid.DataSource.DataSource.Copy()
+    $IndexStreamClientTrace = $grid.DataSource.DataSource.Copy()
 
-    $rANgeparaMdesTInaTiONfOLdER = 0
-    $PRofIlEmetHoDindex = 0
+    $ValueTraceDataId = 0
+    $GroupParentSource = 0
 
-    foreach ($contEXtsesSIonFOLdeR in $data) {
-        $RANGEPaRAMdEstinAtIONFolDEr++
+    foreach ($TraceActionDriverHeader in $data) {
+        $ValueTraceDataId++
 
-        $INPuTtrACeOffsET = $tAbLEmetHOdraNGEkeY.NewRow()
+        $FormatOffsetRow = $IndexStreamClientTrace.NewRow()
     
-        $recORDsTREamceLL = $true
-        $rEpoRtqueuEcOMmAnd = $cOntEXTseSsIOnFOLDer.PSObject.Properties
-        foreach ($lEngthtArgeTsOuRCesouRCe in $REPorTquEUEcoMmANd) {
-            $ArrayPRocESSREpoRT = $LengthtaRGetsOuRCESoUrce.name.ToLower()
-            if (-not $dATEDEstInationarRAy.ContainsKey($ArRAYPrOCESSREPoRT)) { continue }
-            $namEPaRENTgroUP = $dAtEDEsTinATIOnaRRAY[$aRRayPROcEsSrEpORt]
-            $daTETYPeRaNGEOFFSet = $COLUmnActIoNlENgThchILD[$NAmePaRenTgroup]
+        $GroupArrayIndexFolder = $true
+        $SessionReportCountToken = $TraceActionDriverHeader.PSObject.Properties
+        foreach ($StateHandleDateParam in $SessionReportCountToken) {
+            $TimeDestinationTaskPath = $StateHandleDateParam.name.ToLower()
+            if (-not $StackDriverVersionSource.ContainsKey($TimeDestinationTaskPath)) { continue }
+            $ParamObjectType = $StackDriverVersionSource[$TimeDestinationTaskPath]
+            $LengthOptionResultFormat = $QueueFilterValue[$ParamObjectType]
 
-            $DaTACOMmAnDCLienTPArAM = $LENgthTArGETSouRcesoURCE.value
+            $CellValuePath = $StateHandleDateParam.value
 
-            if ($null -eq $datacoMmAndClIEnTpArAm) { $DATaCoMmaNDcLIeNtPARAM = [System.DBNull]::Value }
+            if ($null -eq $CellValuePath) { $CellValuePath = [System.DBNull]::Value }
             else {
                 try {
-                    if ($DAtETyPERaNgEoffseT -eq [datetime]) { $DAtAComMAnDclIENTpARAm = [datetime]::Parse($daTacoMMAnDclIentpARaM) } 
-                    elseif ($DaTeTYpErAnGeoFfSEt -ne [string]) { $DATacoMMAndCLieNtPARaM = [System.Convert]::ChangeType($dAtacoMMAnDClienTpARAm, $DaTetyPeraNgeoffseT) }
+                    if ($LengthOptionResultFormat -eq [datetime]) { $CellValuePath = [datetime]::Parse($CellValuePath) } 
+                    elseif ($LengthOptionResultFormat -ne [string]) { $CellValuePath = [System.Convert]::ChangeType($CellValuePath, $LengthOptionResultFormat) }
                 }
-                catch { $daTAcoMmaNDClIEnTPaRaM = [System.DBNull]::Value }
+                catch { $CellValuePath = [System.DBNull]::Value }
             }
 
-            $iNputtrACeoffseT[$nameParEnTgROup] = $dAtacOMmanDClientPAraM
-            if (-not [System.DBNull]::Value.Equals($dataComMANDClIeNTPaRAM)) { $recOrdStrEAMcElL = $false }
+            $FormatOffsetRow[$ParamObjectType] = $CellValuePath
+            if (-not [System.DBNull]::Value.Equals($CellValuePath)) { $GroupArrayIndexFolder = $false }
         } 
 
-        if (-not $REcoRdstreAMCElL) {
-            $TablEmethOdrAngEkey.Rows.Add($inpuTtrAceOFFset)
-            $PrOfiLemEThODInDeX++
+        if (-not $GroupArrayIndexFolder) {
+            $IndexStreamClientTrace.Rows.Add($FormatOffsetRow)
+            $GroupParentSource++
         }
 
         if (-not $pb) { continue }
-        $pb.Update($rANGeParamDesTinAtioNFoLdEr)
+        $pb.Update($ValueTraceDataId)
         if ($pb.IsCanceled) { return $false }
     }
 
-    $grid.DataSource.DataSource = $taBLEmEThodraNGEkEY
-    return $prOfIlEMethodinDEx
+    $grid.DataSource.DataSource = $IndexStreamClientTrace
+    return $GroupParentSource
 }
-function SpLiT-VersioNdatAvaLuedATe {
+function Step-FilterValueKeyArray {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [string]$fileName = "data.csv"
     )
 
-    $COMMAndGROUPSIzeid = New-Object System.Windows.Forms.SaveFileDialog
-    $commANdGRoupSIZeiD.Filter = "CSV files (*.csv)|*.csv"
-    $COmmANdGroupsIzeId.FileName = $fileName
-    if ($CoMmanDgROUPSIZeid.ShowDialog() -ne 'OK') { return }
+    $BufferTargetFolder = New-Object System.Windows.Forms.SaveFileDialog
+    $BufferTargetFolder.Filter = "CSV files (*.csv)|*.csv"
+    $BufferTargetFolder.FileName = $fileName
+    if ($BufferTargetFolder.ShowDialog() -ne 'OK') { return }
 
     try {
-        $RepOrTaCTiOnINdeX = UnloCk-cLIenTrANGECellLimIT -Total $grid.DataSource.Count -Label "Saving..." -canStop $true
-        $FieLDSOURCepareNT = neW-patterNTOKeNrESuLt -grid $grid -pb $rePoRTActiOnindeX
+        $OutputDriverRow = Save-FileBufferRangeRecordset -Total $grid.DataSource.Count -Label "Saving..." -canStop $true
+        $ValueStateName = Receive-FilterSizeRow -grid $grid -pb $OutputDriverRow
 
-        if ($fiELdsoUrCEpaRENt -is [bool] -and $fieLDsouRCepAREnt -eq $false) { 
-            $rEPORTACTIONINDeX.Close()
+        if ($ValueStateName -is [bool] -and $ValueStateName -eq $false) { 
+            $OutputDriverRow.Close()
             return 
         }
 
-        $FiELdsoURCEPARENt | Export-Csv -Path $cOmMandGRoUPSizEId.FileName -Encoding UTF8 -NoTypeInformation -Delimiter ";"
-        $repORTactiOnINDEx.Close()
+        $ValueStateName | Export-Csv -Path $BufferTargetFolder.FileName -Encoding UTF8 -NoTypeInformation -Delimiter ";"
+        $OutputDriverRow.Close()
 
-        uNdO-strEAmoBjECtevENt "File saved: $($CoMMAndgRouPSIzeID.FileName)"
+        Unlock-ObjectNodePattern "File saved: $($BufferTargetFolder.FileName)"
     }
     catch {
-        $rEPoRtActionindEX.Close()
-        POP-hanDLeVALueCLiEnt "CSV export error:`n$($_.Exception.Message)"
+        $OutputDriverRow.Close()
+        Hide-ObjectFormatBufferOption "CSV export error:`n$($_.Exception.Message)"
     }
 }
-function FormAt-pArENttAsKCOuNtscRIpt {
+function Mount-EntryTypeMethod {
     param (
         [System.Windows.Forms.DataGridView]$Grid,
         [System.Windows.Forms.ToolStripItem[]]$ContextMenuItems = @(),
         [string]$DefaulExportFileName
     )
     
-    $CelLoFfsEtlOCKCOMManD = New-Object System.Windows.Forms.ContextMenuStrip
+    $NameConfigErrorRecordset = New-Object System.Windows.Forms.ContextMenuStrip
 
-    foreach ($cOnTeXtarrayFielDTask in $ContextMenuItems) {
-        $cELLoFfsEtlOcKCOMmAnD.Items.Add($CoNTeXtARRayFIELDTasK) | Out-Null
+    foreach ($CountDestinationName in $ContextMenuItems) {
+        $NameConfigErrorRecordset.Items.Add($CountDestinationName) | Out-Null
     }
     
-    $ACtIoncOuNTkeYStatUS = New-Object System.Windows.Forms.ToolStripMenuItem "Export to file"
-    $actIONcouNtkEyStaTuS.Add_Click({
+    $StatusTypeFolder = New-Object System.Windows.Forms.ToolStripMenuItem "Export to file"
+    $StatusTypeFolder.Add_Click({
             param($s, $e)
 
-            $quERyTIMEVerSiONsETtING = $s.Owner  
-            $fILTeriTEMmoDe = $quErytimEVERsIONsETTIng.SourceControl
-            SPLit-VErSiOndatavalUeDAtE -grid $FIlteRItEMMOdE -fileName $fiLterItemMoDe.Tag.defaulExportFileName | Out-Null
+            $TypeTokenVersionMethod = $s.Owner  
+            $StateObjectClient = $TypeTokenVersionMethod.SourceControl
+            Step-FilterValueKeyArray -grid $StateObjectClient -fileName $StateObjectClient.Tag.defaulExportFileName | Out-Null
         }) | Out-Null
-    $CELLoFFsETLockcOmMand.Items.Add($actIoNCOuntkEYSTAtuS) | Out-Null
+    $NameConfigErrorRecordset.Items.Add($StatusTypeFolder) | Out-Null
     
-    $VALuEveRsionGRoUPsTaTE = New-Object System.Windows.Forms.ToolStripMenuItem "Import from file"
-    $ValueVERsIoNgRoUpSTATE.Add_Click({ 
+    $DateClientId = New-Object System.Windows.Forms.ToolStripMenuItem "Import from file"
+    $DateClientId.Add_Click({ 
             param($s, $e)
 
-            $datERANGevERsion = $s.Owner  
-            $drivErARrAYStaCK = $DaTeRANgEVErsion.SourceControl
-            sYNC-metHOdCeLlLiMItparAm -grid $drIVErarRAYsTAcK | Out-Null
+            $DataThreadResult = $s.Owner  
+            $StreamOptionFilter = $DataThreadResult.SourceControl
+            Resize-MethodCacheValueTarget -grid $StreamOptionFilter | Out-Null
         }) | Out-Null
-    $cellOfFSETloCKCoMmAnD.Items.Add($ValUEveRsIoNgrOuPSTatE) | Out-Null
+    $NameConfigErrorRecordset.Items.Add($DateClientId) | Out-Null
 
-    $grid.ContextMenuStrip = $cEllOFFsetLOcKCOMMANd
+    $grid.ContextMenuStrip = $NameConfigErrorRecordset
 }
-function WatcH-leNGThtHReADvAlUE {
+function Pop-TimeLevelContextFilter {
     param (
         [System.Windows.Forms.DataGridView]$grid,
         [string]$checkboxColumn
@@ -4430,46 +4430,46 @@ function WatcH-leNGThtHReADvAlUE {
             param($s, $e)
 
             if ($e.ColumnIndex -ne -0) { return }
-            $coNTeXtcOMMANDTHreaD = $s.Columns[$e.ColumnIndex]
-            $ResULtopTIONMEssaGEFilTEr = $coNteXtcOMmandThrEAd.Tag.columnName   
+            $ProfileHandleChildPath = $s.Columns[$e.ColumnIndex]
+            $SourceLimitHeaderVersion = $ProfileHandleChildPath.Tag.columnName   
 
             $e.PaintBackground($e.ClipBounds, $true)
                 
-            $soUrcEarRaYLiStmOde = $false
+            $FilterBufferIdIndex = $false
 
             if ($e.RowIndex -eq -1) { 
-                $dAtEstAtEenGinepareNt = $true
-                $idcoUNtsourcEreCoRDSEt = $true
-                $chILDGRouPClIeNtBuFfer = $s.DataSource.DataSource
-                foreach ($metHODBUfferOPtIoN in $CHildgRouPcLiENTBUFFEr.Rows) {
-                    if ($MeThodBUfFeRoption[$REsulTOptiOnmeSSaGEfiLTER] -eq $true) { $IdcouNtsouRcERECOrDSeT = $false }
-                    else { $DateSTATEengiNepArENt = $false }
+                $BufferSettingCount = $true
+                $CellTaskResult = $true
+                $ValuePatternTrace = $s.DataSource.DataSource
+                foreach ($CountFieldLock in $ValuePatternTrace.Rows) {
+                    if ($CountFieldLock[$SourceLimitHeaderVersion] -eq $true) { $CellTaskResult = $false }
+                    else { $BufferSettingCount = $false }
                 }
 
-                if ($dAtEsTAteeNgInePArent) { $SOUrCEARRayLiStmode = $true }
-                elseif ($iDCOUntSOurCeReCOrdseT) { $SOUrcearRaylisTMODE = $false }
-                else { $sOUrCEarraYListMode = $null }
-                $coNTexTCommandTHrEad.Tag.checkState = $SouRCeaRrAYLisTmODe 
+                if ($BufferSettingCount) { $FilterBufferIdIndex = $true }
+                elseif ($CellTaskResult) { $FilterBufferIdIndex = $false }
+                else { $FilterBufferIdIndex = $null }
+                $ProfileHandleChildPath.Tag.checkState = $FilterBufferIdIndex 
             }
             else { 
-                $InPuteVeNtgrOupKEy = $s.Rows[$e.RowIndex].DataBoundItem[$resULtOptiOnMeSsaGEFilTEr]
-                if (-not [System.DBNull]::Value.Equals($iNPUTEVentGrOUPKeY)) { $sOUrcEaRrAYliSTmodE = [bool]$InPuTeVenTgroUpKeY } else { $sOurCeArraylisTMoDE = $false }
+                $InputFormatNodeParam = $s.Rows[$e.RowIndex].DataBoundItem[$SourceLimitHeaderVersion]
+                if (-not [System.DBNull]::Value.Equals($InputFormatNodeParam)) { $FilterBufferIdIndex = [bool]$InputFormatNodeParam } else { $FilterBufferIdIndex = $false }
             }
 
-            $PrOceSsTaskrEcorDValUE = [Windows.Forms.ButtonState]::Normal 
-            if ($sOUrcEArRayLISTMode) { $PROCEsStAsKRECOrDvAlue = [Windows.Forms.ButtonState]::Checked }
+            $StackTypeFieldBuffer = [Windows.Forms.ButtonState]::Normal 
+            if ($FilterBufferIdIndex) { $StackTypeFieldBuffer = [Windows.Forms.ButtonState]::Checked }
             
-            $FIlTeRqUEuEvAluEcoluMn = 14
-            $destInATionCLieNTlIStToken = $e.CellBounds.X + ($e.CellBounds.Width - $fILTErqUeuEVaLUecOLumN) / 2
-            $raNgecoUNTtARGeT = $e.CellBounds.Y + ($e.CellBounds.Height - $FiLtERQUeUevALuecOLUMN) / 2
-            $SoURCEReCoRDSETqUErYfIlTEr = New-Object Drawing.Rectangle([int]$DESTINAtIoNClIEntlIsTtOKen, [int]$RAngEcOuNtTARgeT, $filTErqUEuEVALUeCOlUMn, $fILTERqUEUEvALueCOLumn)
+            $DateTimeDriver = 14
+            $KeyArrayLock = $e.CellBounds.X + ($e.CellBounds.Width - $DateTimeDriver) / 2
+            $SizeCellSession = $e.CellBounds.Y + ($e.CellBounds.Height - $DateTimeDriver) / 2
+            $MethodQueryKeyChild = New-Object Drawing.Rectangle([int]$KeyArrayLock, [int]$SizeCellSession, $DateTimeDriver, $DateTimeDriver)
 
-            [Windows.Forms.ControlPaint]::DrawCheckBox($e.Graphics, $SOurCeRECorDSetQUEryfIlTer, $ProcessTAskRECoRDVAlUE)
+            [Windows.Forms.ControlPaint]::DrawCheckBox($e.Graphics, $MethodQueryKeyChild, $StackTypeFieldBuffer)
 
-            if ($null -eq $sOURCEarRaYLiStmOdE) {
-                $RanGeFIlTErcONFIGpRoFIlE = $sOurCereCoRdsEtQuErYFILtEr
-                $RANgefILtercoNfiGpROfIle.Inflate(-3, -3)
-                $e.Graphics.FillRectangle([Drawing.Brushes]::Gray, $RANGeFIlTErcoNFIGProfIlE)
+            if ($null -eq $FilterBufferIdIndex) {
+                $ObjectScriptDestination = $MethodQueryKeyChild
+                $ObjectScriptDestination.Inflate(-3, -3)
+                $e.Graphics.FillRectangle([Drawing.Brushes]::Gray, $ObjectScriptDestination)
             }
 
             $e.Handled = $true
@@ -4480,27 +4480,27 @@ function WatcH-leNGThtHReADvAlUE {
             
             if ($e.ColumnIndex -ne -0) { return }
 
-            $entrYCHildFOrmatfoLdeR = $s.Columns[$e.ColumnIndex]
-            $ToKEnmESSAGeentRYtRACE = $eNTrYcHiLdfoRMatFOLder.Tag.columnName
-            $erROrQUEuEdATAPRocEss = $s.DataSource.DataSource
+            $BufferCacheColumnChild = $s.Columns[$e.ColumnIndex]
+            $StateColumnRange = $BufferCacheColumnChild.Tag.columnName
+            $ActionCountSizeScript = $s.DataSource.DataSource
 
-            $sTaTuSquerYCOnFig = $false
+            $IndexFilterCacheDate = $false
 
             if ($e.RowIndex -eq -1) {                
-                $sTaTUSqUERYCoNFiG = $enTrYchIlDfoRMAtfOlDER.Tag.checkState
-                $pAtTERNFoRMatnameCoMMAnD = -not $sTAtUsQUERYcOnFIg
-                $ENtryChildFOrmatFoLdeR.Tag.checkState = $paTTeRnFORmaTnAMECOmMand
-                foreach ($CLienTVeRsioNTYpe in $errOrquEuEdAtaproCess.rows) {
-                    $cLieNtVErsIOnTyPe[$ToKEnmesSAgeENtrYTRaCe] = $PaTTERNfoRmAtNamEcomMAND
+                $IndexFilterCacheDate = $BufferCacheColumnChild.Tag.checkState
+                $LogIndexProfile = -not $IndexFilterCacheDate
+                $BufferCacheColumnChild.Tag.checkState = $LogIndexProfile
+                foreach ($ListProfileFieldDate in $ActionCountSizeScript.rows) {
+                    $ListProfileFieldDate[$StateColumnRange] = $LogIndexProfile
                 } 
 
                 $s.Invalidate()
             }
             else {                
-                $flAgsTaTEdrIVeRCELL = $s.Rows[$e.RowIndex].DataBoundItem
-                $evenTROWqUeRy = $flAGsTAtedRiVERCelL[$tOKEnMESSaGEENTrYtRacE]
-                if (-not [System.DBNull]::Value.Equals($evEntRowQUErY)) { $statUSQUEryCoNfIg = [bool]$evenTrowQUerY } else { $StATusqUerYcoNFig = $false }
-                $FlaGstaTedrivErcelL[$toKenmEssaGeENTRyTRACE] = -not $STATusquErycoNfiG
+                $TypeFormatStreamDate = $s.Rows[$e.RowIndex].DataBoundItem
+                $SizeDestinationOptionThread = $TypeFormatStreamDate[$StateColumnRange]
+                if (-not [System.DBNull]::Value.Equals($SizeDestinationOptionThread)) { $IndexFilterCacheDate = [bool]$SizeDestinationOptionThread } else { $IndexFilterCacheDate = $false }
+                $TypeFormatStreamDate[$StateColumnRange] = -not $IndexFilterCacheDate
                 $s.InvalidateCell($e.ColumnIndex, -1)
             }
 
@@ -4510,55 +4510,55 @@ function WatcH-leNGThtHReADvAlUE {
     $grid.add_RowPrePaint({
             param($s, $e)
 
-            $STaCkTracEValueroW = $s.Columns[0]
-            $LEVeLThREadDEstINAtiONtyPe = $stACKTRaCEVALUeROW.Tag.columnName
-            $stAtEsourcEFLAg = $s.Rows[$e.RowIndex].DataBoundItem
-            $stAtEfOrmATFiLEpARAm = $StAtESoUrCEFLAg[$LEVelTHreadDesTInaTIONtYPE]
-            $MEssagEstAtUsgroUpDeSTInatiOn = $false
-            if (-not [System.DBNull]::Value.Equals($stATEformatFILEpAram)) { $MEssaGEStaTuSGRoupDESTInAtIOn = [bool]$StateForMAtFiLeParAM } else { $mESSaGESTAtUSgrOupdeStinATion = $false }
+            $RowHandleContext = $s.Columns[0]
+            $EventListTaskProcess = $RowHandleContext.Tag.columnName
+            $QueryStatusFilter = $s.Rows[$e.RowIndex].DataBoundItem
+            $DataEntryRangeSession = $QueryStatusFilter[$EventListTaskProcess]
+            $RowTokenStatusList = $false
+            if (-not [System.DBNull]::Value.Equals($DataEntryRangeSession)) { $RowTokenStatusList = [bool]$DataEntryRangeSession } else { $RowTokenStatusList = $false }
             
-            if (-not $MeSSAGestATuSgroupdESTINation) { $s.Rows[$e.RowIndex].DefaultCellStyle.ForeColor = [System.Drawing.Color]::Gray }
+            if (-not $RowTokenStatusList) { $s.Rows[$e.RowIndex].DefaultCellStyle.ForeColor = [System.Drawing.Color]::Gray }
             else { $s.Rows[$e.RowIndex].DefaultCellStyle.ForeColor = [System.Drawing.SystemColors]::WindowText }
         })
 
 
 }
-function WRIte-indeXvALueINpUT {
+function Join-BufferHeaderChild {
     param (
         [System.Windows.Forms.DataGridView]$Grid,
         [System.Windows.Forms.DataGridViewColumn[]]$Columns,
         [string]$CheckboxColumn
     )
     
-    $QueuEFilTeroUTput = New-Object System.Data.DataTable
+    $EnginePathData = New-Object System.Data.DataTable
 
     if ($CheckboxColumn) {
-        $meSsAGEdaTArange = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-        $MessagEdataRangE.HeaderText = $CheckboxColumn
-        $MeSSaGEdAtaRaNge.FillWeight = 10
-        $MeSSageDaTaraNge.Tag = @{
+        $OutputOffsetProfileFormat = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+        $OutputOffsetProfileFormat.HeaderText = $CheckboxColumn
+        $OutputOffsetProfileFormat.FillWeight = 10
+        $OutputOffsetProfileFormat.Tag = @{
             columnName = $CheckboxColumn
             checkState = $null
         }
-        $MESsAGedaTAraNGE.Name = $CheckboxColumn
-        $mESsageDAtARanGe.ValueType = [bool]
-        $QueuefIltErOUTpuT.Columns.Add($CheckboxColumn, [bool]) | Out-Null
-        $grid.Columns.Add($mEssagEDaTARaNGe) | Out-Null
+        $OutputOffsetProfileFormat.Name = $CheckboxColumn
+        $OutputOffsetProfileFormat.ValueType = [bool]
+        $EnginePathData.Columns.Add($CheckboxColumn, [bool]) | Out-Null
+        $grid.Columns.Add($OutputOffsetProfileFormat) | Out-Null
     }
         
-    foreach ($lENGtHKEYStATuS in $Columns) {
-        $LengTHKEysTatus.DataPropertyName = $LengThkeyStAtus.Name
-        $DAteKeyoutPutOPtIon = [string]
-        if ($LEngTHkEYStAtUS.ValueType) { $DaTekeYOutpUTOPtIoN = $LENgthKeystAtuS.ValueType }
-        $QuEUeFIltEROuTpUT.Columns.Add($leNgTHKeYstatUs.Name, $DAtEKEyoUTPUtOptiOn) | Out-Null 
-        $grid.Columns.Add($lEnGtHKEYSTatuS) | Out-Null
+    foreach ($StatusPatternErrorObject in $Columns) {
+        $StatusPatternErrorObject.DataPropertyName = $StatusPatternErrorObject.Name
+        $SourceListKeyCommand = [string]
+        if ($StatusPatternErrorObject.ValueType) { $SourceListKeyCommand = $StatusPatternErrorObject.ValueType }
+        $EnginePathData.Columns.Add($StatusPatternErrorObject.Name, $SourceListKeyCommand) | Out-Null 
+        $grid.Columns.Add($StatusPatternErrorObject) | Out-Null
     }
 
-    $cOUnTIDClieNt = New-Object System.Windows.Forms.BindingSource
-    $coUNtiDCLiENT.DataSource = $qUEUEFIlTERoutpuT
-    $grid.DataSource = $COUnTIDclIenT
+    $NameEntryRecordset = New-Object System.Windows.Forms.BindingSource
+    $NameEntryRecordset.DataSource = $EnginePathData
+    $grid.DataSource = $NameEntryRecordset
 }
-function comParE-FiLTErFielDCOnTexT {
+function Stop-BufferTypeSource {
     param (
         [System.Windows.Forms.Control]$container,
         [int]$PaddingTop = 0,
@@ -4592,8 +4592,8 @@ function comParE-FiLTErFielDCOnTexT {
         [ScriptBlock]$OnCellDoubleClick = $null
     )
 
-    $CliENttRACeBUfFEr = New-Object System.Windows.Forms.DataGridView
-    $cLieNTtRacebufFer.Tag = @{
+    $CacheFileStack = New-Object System.Windows.Forms.DataGridView
+    $CacheFileStack.Tag = @{
         defaulExportFileName             = $DefaulExportFileName
         onKeyDown                        = $OnKeyDown
         onPreviewKeyDown                 = $OnPreviewKeyDown
@@ -4605,659 +4605,659 @@ function comParE-FiLTErFielDCOnTexT {
         lastHighlightedCellOriginalStyle = $null
     }
 
-    $StrEAmValuEobJeCt = $Container.ClientSize.Width - $fIlTERTaskFilESeTting - $tAsKCHILdSTATus
+    $NameThreadModeState = $Container.ClientSize.Width - $ModeProcessLimitDriver - $SourceStateStack
 
-    $acTIONSTatECounT = $PaddingTop
+    $SettingValueDestination = $PaddingTop
     if ($headerLabelText) {
-        $SCRiPTSEttINGToKEn = New-Object System.Windows.Forms.Label
-        $scripTseTtInGToKen.Text = $HeaderLabelText
-        $scRiPTsEttiNGTokEn.Top = $PaddingTop
-        $ScRiPTSetTINgtOKeN.Left = $PaddingLeft
-        $SCRIptSEttiNgTOKeN.Height = $HeaderLabelHeight
-        $scRIptsEtTingtokEN.Width = if ($HeaderLabelWidth) { $HeaderLabelWidth } else { $stREAMValueObJecT }
-        $ScRiPTsETTiNGToKEN.Anchor = "Top, Left"
-        $cLiEnttracEBUffer.Tag.lbGridHeader = $SCRIPtSETTIngTOKEN
-        $container.Controls.Add($sCRIPtsEttiNgTokeN) | Out-Null
-        $AcTionStAtEcount = $scripTSetTiNgtOkeN.Bottom
+        $StatusValueFormatTime = New-Object System.Windows.Forms.Label
+        $StatusValueFormatTime.Text = $HeaderLabelText
+        $StatusValueFormatTime.Top = $PaddingTop
+        $StatusValueFormatTime.Left = $PaddingLeft
+        $StatusValueFormatTime.Height = $HeaderLabelHeight
+        $StatusValueFormatTime.Width = if ($HeaderLabelWidth) { $HeaderLabelWidth } else { $NameThreadModeState }
+        $StatusValueFormatTime.Anchor = "Top, Left"
+        $CacheFileStack.Tag.lbGridHeader = $StatusValueFormatTime
+        $container.Controls.Add($StatusValueFormatTime) | Out-Null
+        $SettingValueDestination = $StatusValueFormatTime.Bottom
 
         if ($HeaderLabelTooltip) {
-            $LEVelgRoUpScrIpt = New-Object System.Windows.Forms.ToolTip
-            $LeVelGROuPscripT.SetToolTip($ScripTSeTTInGtOkeN, $HeaderLabelTooltip)
-            $lEvelgROupsCripT.IsBalloon = $true
+            $QueryPathItem = New-Object System.Windows.Forms.ToolTip
+            $QueryPathItem.SetToolTip($StatusValueFormatTime, $HeaderLabelTooltip)
+            $QueryPathItem.IsBalloon = $true
         }
     }
 
-    HiDE-tYpEOFfsETvALue -Container $container -Buttons $Buttons -PaddingRight $PaddingRight -PaddingTop $PaddingTop | Out-Null
+    Show-KeyGroupEvent -Container $container -Buttons $Buttons -PaddingRight $PaddingRight -PaddingTop $PaddingTop | Out-Null
 
-    $clIENTTRACEBuFFer.AutoGenerateColumns = $false
+    $CacheFileStack.AutoGenerateColumns = $false
 
-    $clIEnTtrACeBuFfEr.Top = $acTioNSTatEcouNt
-    $cLIENTTraCEBUfFer.Left = $PaddingLeft
-    $ClIEnttRAcebUffEr.Height = if ($Height) { $height } else { $Container.ClientSize.Height - $aCTIonstATecOUnt - $PaddingBottom }
-    $ClIenTTrAceBuffer.Width = if ($width) { $width } else { $stREAmVALuEOBjecT }
-    $cLIENTtrACeBUffer.ReadOnly = $ReadOnly
-    $CLienTTRACEbuFfeR.SelectionMode = $SelectionMode
-    $ClieNttracEBUfFEr.MultiSelect = $MultiSelect
-    $clIEnttrACEBUfFER.AllowUserToAddRows = $false
-    $ClIEntTRAcebuFFeR.AutoSizeRowsMode = $AutoSizeRowsMode
-    $clIENTtRACEbUfFeR.AutoSizeColumnsMode = $AutoSizeColumnsMode
-    $CliENttRaCEbuffER.Anchor = $Anchor
-    $CLIENTtRaCEbuFFER.RowHeadersVisible = $RowHeadersVisible
-    $cLiEnttrACeBuFfEr.Add_KeyDown({
+    $CacheFileStack.Top = $SettingValueDestination
+    $CacheFileStack.Left = $PaddingLeft
+    $CacheFileStack.Height = if ($Height) { $height } else { $Container.ClientSize.Height - $SettingValueDestination - $PaddingBottom }
+    $CacheFileStack.Width = if ($width) { $width } else { $NameThreadModeState }
+    $CacheFileStack.ReadOnly = $ReadOnly
+    $CacheFileStack.SelectionMode = $SelectionMode
+    $CacheFileStack.MultiSelect = $MultiSelect
+    $CacheFileStack.AllowUserToAddRows = $false
+    $CacheFileStack.AutoSizeRowsMode = $AutoSizeRowsMode
+    $CacheFileStack.AutoSizeColumnsMode = $AutoSizeColumnsMode
+    $CacheFileStack.Anchor = $Anchor
+    $CacheFileStack.RowHeadersVisible = $RowHeadersVisible
+    $CacheFileStack.Add_KeyDown({
             param($s, $e)
 
             if ($s.Tag.onKeyDown) {
-                $BUFfErRESULTpaTternSETTIng = & $s.Tag.onKeyDown $s $e
-                if ($BUFFerRESuLTpAtTeRnsEtTING -is [bool] -and $buFFerrESultPATTERnSeTTIng -eq $false) { return }
+                $ReportEntryContextParam = & $s.Tag.onKeyDown $s $e
+                if ($ReportEntryContextParam -is [bool] -and $ReportEntryContextParam -eq $false) { return }
             }
 
             if ($e.KeyCode -eq [System.Windows.Forms.Keys]::Back) {
-                $VERsioNCOMmAndCOlUMNconfIG = $s.Tag.txtFilter
-                if ($VerSioNCOMMaNDcOlUmncOnfIG.Text.Length -le 0) { return }
+                $CellFolderMethod = $s.Tag.txtFilter
+                if ($CellFolderMethod.Text.Length -le 0) { return }
                 
-                $verSiOnCOmmANdCoLUMNconfiG.Text = $vERSIoNCoMMANDcOlumnCONfIg.Text.Substring(0, $veRSionCOMmAnDcOlumnconFig.Text.Length - 1)
-                $vERSioNCOMManDCOlumNCoNfiG.SelectionStart = $veRsIoncommANdColUMnconFiG.Text.Length
-                $VERsIoncOMMANDcOLuMNConfiG.SelectionLength = 0
+                $CellFolderMethod.Text = $CellFolderMethod.Text.Substring(0, $CellFolderMethod.Text.Length - 1)
+                $CellFolderMethod.SelectionStart = $CellFolderMethod.Text.Length
+                $CellFolderMethod.SelectionLength = 0
                 
             }
             elseif ($e.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { 
-                $grouPCONtEXTsTaTUSPatH = $s.Tag.panelSearch
-                $obJecTPRofILEcoUntFLAg = $s.Tag.txtSearch
-                if ($groUpConTExtStatUSpATh.Visible) {
-                    $groUPcONteXtstAtuSpATh.Visible = $false
-                    $ObjecTProfilEcoUnTFLaG.Text = ""
-                    $eNginESOurcEParAMdate = $obJeCTprOfIleCoUnTfLAG.Tag
-                    inVOkE-keYLeNgTHFiEld -grid $ENGineSOURCePAramdAte -cell $null | Out-Null
+                $CommandNodeItem = $s.Tag.panelSearch
+                $SizeReportOption = $s.Tag.txtSearch
+                if ($CommandNodeItem.Visible) {
+                    $CommandNodeItem.Visible = $false
+                    $SizeReportOption.Text = ""
+                    $NameOutputKeyVersion = $SizeReportOption.Tag
+                    Remove-TaskStackQueueHandle -grid $NameOutputKeyVersion -cell $null | Out-Null
                     return
                 }
 
-                $VERsIOnCOMMANDcoLUMNCONfIG = $s.Tag.txtFilter
-                $veRsIoNcOmMANdcoLumnConFIg.Text = ""
+                $CellFolderMethod = $s.Tag.txtFilter
+                $CellFolderMethod.Text = ""
             }
             elseif ($e.Control -and $e.KeyCode -eq [System.Windows.Forms.Keys]::F) {
-                $GRoUPcoNtextstATUspaTH = $s.Tag.panelSearch
-                $OBJEctProfILEcOuNTflAg = $s.Tag.txtSearch
+                $CommandNodeItem = $s.Tag.panelSearch
+                $SizeReportOption = $s.Tag.txtSearch
                 
-                if ($grouPCONtExTsTATUSPaTH.Visible) {
-                    $groUPContEXTStatusPAth.Visible = $false
-                    $oBjeCTProFILECOUNTFlAg.Text = ""
+                if ($CommandNodeItem.Visible) {
+                    $CommandNodeItem.Visible = $false
+                    $SizeReportOption.Text = ""
                     return
                 }
                 
-                $gROUpcONtexTsTATUSpath.Visible = $true
-                $ObjEctpROfiLecounTflaG.Focus()      
+                $CommandNodeItem.Visible = $true
+                $SizeReportOption.Focus()      
             }
             elseif ($e.KeyCode -eq 'Delete' -and -not $e.Control -and -not $e.Alt -and -not $e.Shift) {
-                $tOKEnpatteRNrEPOrt = $s.DataSource.DataSource
-                if ($s.SelectedRows.Count -eq $tOKENPatTerNrepORt.Rows.Count) {                    
-                    $TokEnpatternrePORT.Rows.Clear()
+                $HandleItemGroupDestination = $s.DataSource.DataSource
+                if ($s.SelectedRows.Count -eq $HandleItemGroupDestination.Rows.Count) {                    
+                    $HandleItemGroupDestination.Rows.Clear()
                     $e.SuppressKeyPress = $true
                     return
                 }
             } 
         }) | Out-Null
 
-    $cLIenttRAcEbuFFer.Add_KeyPress({
+    $CacheFileStack.Add_KeyPress({
             param($s, $e)
 
             if ($s.Tag.onKeyPress) {
-                $COunTRangELISTOptiOn = & $s.Tag.onKeyPress $s $e
-                if ($CountraNGeliStoPTION -is [bool] -and $COuNTraNgEliSTopTIoN -eq $false) { return }
+                $KeyPatternTarget = & $s.Tag.onKeyPress $s $e
+                if ($KeyPatternTarget -is [bool] -and $KeyPatternTarget -eq $false) { return }
             }
             
             if ([char]::IsControl($e.KeyChar)) { return }
 
-            $keYINDEXfiLTErmOde = $s.Tag.txtFilter
-            $KeyiNDexfiLteRModE.Text += $e.KeyChar
+            $VersionRangeFlagOutput = $s.Tag.txtFilter
+            $VersionRangeFlagOutput.Text += $e.KeyChar
             
-            $keYiNdeXfILteRMODe.SelectionStart = $KeyinDexfILterMoDe.Text.Length
-            $KEYinDEXfILtERMoDE.SelectionLength = 0
+            $VersionRangeFlagOutput.SelectionStart = $VersionRangeFlagOutput.Text.Length
+            $VersionRangeFlagOutput.SelectionLength = 0
         }) | Out-Null
     
-    $cLIenttRAceBuffeR.Add_PreviewKeyDown({
+    $CacheFileStack.Add_PreviewKeyDown({
             param($s, $e)
             if ($s.Tag.onPreviewKeyDown) { & $s.Tag.onPreviewKeyDown $s $e }
         })
 
-    $clieNttRacEBUfFeR.Add_CellClick({
+    $CacheFileStack.Add_CellClick({
             param($s, $e)
             if ($s.Tag.onCellClick) { & $s.Tag.onCellClick $s $e }
         }) | Out-Null
     
-    $cLIenTtRAcebUFFEr.Add_CellDoubleClick({
+    $CacheFileStack.Add_CellDoubleClick({
             param($s, $e)
             if ($s.Tag.onCellDoubleClick) { & $s.Tag.onCellDoubleClick $s $e }
         }) | Out-Null
 
-    $cliEnTTrAceBUFFeR.Add_MouseDown({
+    $CacheFileStack.Add_MouseDown({
             param($s, $e)
             if ($e.Button -eq [System.Windows.Forms.MouseButtons]::Right) {
-                $COUNTsOuRceLOG = $s.HitTest($e.X, $e.Y)
-                if ($CoUNtsourCelOG.RowIndex -lt 0) { return }
+                $FolderValueInput = $s.HitTest($e.X, $e.Y)
+                if ($FolderValueInput.RowIndex -lt 0) { return }
                 
-                $cOuntOffsEtrEPoRT = $s.Rows[$COuNtSOurceloG.RowIndex]
-                if ($cOUNtofFSetrEPOrt.Selected) { return }
+                $FilterSourceType = $s.Rows[$FolderValueInput.RowIndex]
+                if ($FilterSourceType.Selected) { return }
 
                 $s.ClearSelection()
-                $COuNTofFsETREPort.Selected = $true
-                $s.CurrentCell = $coUNtOffseTrePORT.Cells[0]
+                $FilterSourceType.Selected = $true
+                $s.CurrentCell = $FilterSourceType.Cells[0]
              }
         })
 
-    WATCH-lengtHThREAdvalUe -Grid $cliENtTraCebUFfer -checkboxColumn $CheckboxColumn | Out-Null
-    WriTe-iNdEXvalUEINput -Grid $cliEntTRaceBUffer -Columns $Columns -CheckboxColumn $CheckboxColumn | Out-Null
-    fOrmat-pAREnttaSKCountSCrIpt -Grid $CliEnTtracebuFFer -ContextMenuItems $ContextMenuItems -DefaulExportFileName $DefaulExportFileName | Out-Null
+    Pop-TimeLevelContextFilter -Grid $CacheFileStack -checkboxColumn $CheckboxColumn | Out-Null
+    Join-BufferHeaderChild -Grid $CacheFileStack -Columns $Columns -CheckboxColumn $CheckboxColumn | Out-Null
+    Mount-EntryTypeMethod -Grid $CacheFileStack -ContextMenuItems $ContextMenuItems -DefaulExportFileName $DefaulExportFileName | Out-Null
 
-    $container.Controls.Add($cLieNTTraCEbuFfEr) | Out-Null
+    $container.Controls.Add($CacheFileStack) | Out-Null
 
-    sET-sesSIONCHilDLimit -container $container -Grid $CLIEntTrACeBuFfeR | Out-Null
-    UNLOCk-InDExbUFFerlOg -container $container -Grid $cliENTtrACebufFeR | Out-Null
+    Format-ScriptReportSession -container $container -Grid $CacheFileStack | Out-Null
+    Start-OffsetRecordsetOption -container $container -Grid $CacheFileStack | Out-Null
    
-    return $clienttRAcEBUFfEr
+    return $CacheFileStack
 }
-$scrIpt:optioNeNtrYFILteR = $false
-function RESEt-OfFsEtcOuNtpaREntparAM {
+$script:TaskDataResultId = $false
+function Split-FileFilterCommand {
     param (
         [System.Windows.Forms.Form]$form,
         [System.Windows.Forms.Control]$container
     )
 
-    $actioNFiLterlog = tEst-FlAgSoURceValuE
+    $DataRecordsetListCount = Update-LevelBufferValuePattern
 
-    $MesSAGEValuetIMEFIeld = { 
-        mOuNT-HeaDercAcHEFLAg -form $form -mode "edit" | Out-Null 
+    $HeaderStreamValueId = { 
+        Test-TokenChildOffsetTable -form $form -mode "edit" | Out-Null 
     }
 
-    $ConteXTRESUlTstAck = {
-        if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Insert) { moUnT-HEADErCacHEflaG -form $form -mode "add" | Out-Null }
+    $SizeProcessTypeRow = {
+        if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Insert) { Test-TokenChildOffsetTable -form $form -mode "add" | Out-Null }
         elseif ($_.KeyCode -eq [System.Windows.Forms.Keys]::Enter) { 
-            moUNT-hEadErcachEFLAg -form $form -mode "edit" | Out-Null 
+            Test-TokenChildOffsetTable -form $form -mode "edit" | Out-Null 
             $_.SuppressKeyPress = $true
         }
     }
 
 
-    $roWForMattRACElOCK = @(
+    $FieldSourceMethodName = @(
         @{ 
             "type"    = "button"
             "name"    = "Add"
             "width"   = 60
-            "height"  = $eNTrYsetTINgTARgeTCouNT + 2 
-            "onClick" = { MOUNT-hEADeRCAcHeflaG -form $form -mode "add" | Out-Null }
+            "height"  = $MethodTargetStatus + 2 
+            "onClick" = { Test-TokenChildOffsetTable -form $form -mode "add" | Out-Null }
         },
 
         @{ 
             "type"    = "button"
             "name"    = "Edit"
             "width"   = 60
-            "height"  = $ENTRySeTTINgTArgetcOUnT + 2 
-            "onClick" = { MOUNt-headErCAchEFlag -form $form -mode "edit" | Out-Null }
+            "height"  = $MethodTargetStatus + 2 
+            "onClick" = { Test-TokenChildOffsetTable -form $form -mode "edit" | Out-Null }
         },
 
         @{ 
             "type"    = "button"
             "name"    = "Remove"
             "width"   = 60
-            "height"  = $EntRYsettinGTargetCouNT + 2 
+            "height"  = $MethodTargetStatus + 2 
             "onClick" = { 
-                COmpreSS-chIlDproFILEEVEnTkEy | Out-Null 
-                $SCriPt:soUrCevErsIoNaCTIoN.session.unsaved = $true
+                Group-HeaderSizeDate | Out-Null 
+                $script:ArrayValueDriver.session.unsaved = $true
             }
         }
     )
 
-    $STATUsdEsTiNAtiOnsOuRCEmode = compARE-FiLteRfIeLdCOnteXT `
+    $QueueArraySize = Stop-BufferTypeSource `
         -Container $container `
-        -Columns $acTioNfILTErlog `
-        -Buttons $RowfOrmaTTRACelocK `
+        -Columns $DataRecordsetListCount `
+        -Buttons $FieldSourceMethodName `
         -Height ($container.ClientSize.Height - 320) `
-        -HeaderLabelHeight $ENTrysEttINGTARGEtcouNT `
+        -HeaderLabelHeight $MethodTargetStatus `
         -HeaderLabelWidth 100 `
-        -PaddingTop $FIleVALueLockScrIPT `
-        -PaddingBottom $ROwNoDEtYpe `
-        -PaddingLeft $FiLteRtaSkfilesETTInG `
-        -PaddingRight $TASkChiLdstAtUs `
+        -PaddingTop $LogGroupValue `
+        -PaddingBottom $TargetFolderEngine `
+        -PaddingLeft $ModeProcessLimitDriver `
+        -PaddingRight $SourceStateStack `
         -HeaderLabelText "Search Patterns:" `
         -HeaderLabelTooltip "Regex patterns to search. Can be for file names or for content search" `
         -ReadOnly $true `
         -MultiSelect $true `
         -CheckboxColumn "Selected" `
         -DefaulExportFileName "patterns.csv" `
-        -OnKeyDown $cONtExtReSUlTSTAcK `
-        -OnCellDoubleClick $MESSAgeVaLuEtimefIeLD
+        -OnKeyDown $SizeProcessTypeRow `
+        -OnCellDoubleClick $HeaderStreamValueId
 
-    $sCRiPt:iNPutVErsioNCoLumNmetHoD.gridSearchPatterns = $StAtuSDEstinAtionSoUrCEMoDe
+    $script:FolderCacheNodeRow.gridSearchPatterns = $QueueArraySize
 
 
-    return $STATuSdEstinAtIONsourcemodE
+    return $QueueArraySize
 }
 
-function tESt-FLAgSouRCevaLUE {
-    $SEsSioNkeYsIze = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $SEssiOnkEYSIZE.Name = "Type"
-    $sessIONkeYSIZe.HeaderText = "Type"
-    $sESsiOnKeysIze.FillWeight = 20
-    $SESSionKEysIZE.ReadOnly = $true
-    $sEssiOnKeYSIze.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+function Update-LevelBufferValuePattern {
+    $CellFlagKeyThread = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $CellFlagKeyThread.Name = "Type"
+    $CellFlagKeyThread.HeaderText = "Type"
+    $CellFlagKeyThread.FillWeight = 20
+    $CellFlagKeyThread.ReadOnly = $true
+    $CellFlagKeyThread.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
     
-    $PArenthEAdeRindEX = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $ParENTheADerINdEx.Name = "Pattern"
-    $pARENthEaDERiNdEX.HeaderText = "Pattern"
-    $ParENTHEAderINDeX.FillWeight = 140
-    $pAReNtheAdERInDEx.ReadOnly = $true
-    $pareNTHEadErINdEX.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
-    $PAREntHeAderInDEX.DefaultCellStyle.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $LevelSessionType = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $LevelSessionType.Name = "Pattern"
+    $LevelSessionType.HeaderText = "Pattern"
+    $LevelSessionType.FillWeight = 140
+    $LevelSessionType.ReadOnly = $true
+    $LevelSessionType.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $LevelSessionType.DefaultCellStyle.Font = New-Object System.Drawing.Font("Courier New", 9)
 
-    $NODesessIOntImecONTExT = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $noDESessIonTiMeCoNtexT.Name = "Desc"
-    $nOdesessIonTimEConTEXt.HeaderText = "Desc"
-    $NodesEssIoNTiMecontext.FillWeight = 40
-    $NodESESSIonTIMecoNtEXt.ReadOnly = $true
-    $nODesESSiontimECoNtExT.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $ScriptVersionTraceArray = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $ScriptVersionTraceArray.Name = "Desc"
+    $ScriptVersionTraceArray.HeaderText = "Desc"
+    $ScriptVersionTraceArray.FillWeight = 40
+    $ScriptVersionTraceArray.ReadOnly = $true
+    $ScriptVersionTraceArray.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $scriPToptIOnreCorD = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $ScRiptOPtioNRecoRD.Name = "IncludedMasks"
-    $SCriPToptIonRecORD.HeaderText = "Included masks"
-    $sCRIpTOptiONrECorD.FillWeight = 40
-    $ScRIPtoPtIOnrEcORD.Visible = $false
-    $SCRiptopTiOnrEcoRD.ReadOnly = $true
-    $sCRIpToPTiOnRECoRd.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $OptionGroupColumn = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $OptionGroupColumn.Name = "IncludedMasks"
+    $OptionGroupColumn.HeaderText = "Included masks"
+    $OptionGroupColumn.FillWeight = 40
+    $OptionGroupColumn.Visible = $false
+    $OptionGroupColumn.ReadOnly = $true
+    $OptionGroupColumn.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $FLAgtImEiTeM = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $FLagTiMEITem.Name = "ExcludedMasks"
-    $FLaGtimeItem.HeaderText = "Excluded masks"
-    $fLAGtiMEitEm.FillWeight = 40
-    $fLAgTIMeITEM.Visible = $false
-    $flaGTIMEiTeM.ReadOnly = $true
-    $FLAGtimEITEM.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $ProcessProfileOption = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $ProcessProfileOption.Name = "ExcludedMasks"
+    $ProcessProfileOption.HeaderText = "Excluded masks"
+    $ProcessProfileOption.FillWeight = 40
+    $ProcessProfileOption.Visible = $false
+    $ProcessProfileOption.ReadOnly = $true
+    $ProcessProfileOption.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $cAcHEOBJECTCElL = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $CacHeOBjeCTceLL.Name = "MaxContentLength"
-    $caChEoBJECTCElL.HeaderText = "Max content Length"
-    $caChEObjeCTCElL.FillWeight = 20
-    $cACHeObJecTcelL.Visible = $false
-    $CACHEobJeCTCEll.ReadOnly = $true
-    $cAcHeObjECtCEll.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $IndexProcessLength = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $IndexProcessLength.Name = "MaxContentLength"
+    $IndexProcessLength.HeaderText = "Max content Length"
+    $IndexProcessLength.FillWeight = 20
+    $IndexProcessLength.Visible = $false
+    $IndexProcessLength.ReadOnly = $true
+    $IndexProcessLength.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $ACtIonScriPTouTpUTsouRCe = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $ACTIonscRiPToutPUTsOurce.Name = "MinFileSize"
-    $ActioNScRipTOUTpUtSOURce.HeaderText = "Min file size"
-    $acTioNscRIPToutpUTSOuRCe.FillWeight = 20
-    $aCtIonScRIPTOUTPuTSoUrCE.Visible = $false
-    $ACtIONscriPTOuTpuTSOurCe.ReadOnly = $true
-    $ACTIoNscRiptOuTputSouRcE.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $FieldTargetKeyRow = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $FieldTargetKeyRow.Name = "MinFileSize"
+    $FieldTargetKeyRow.HeaderText = "Min file size"
+    $FieldTargetKeyRow.FillWeight = 20
+    $FieldTargetKeyRow.Visible = $false
+    $FieldTargetKeyRow.ReadOnly = $true
+    $FieldTargetKeyRow.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
     
-    $fORMaTREsultVaLuE = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $foRMAtreSuLTVALuE.Name = "MaxFileSize"
-    $forMATRESuLTVaLUe.HeaderText = "Max file size"
-    $ForMAtREsulTVaLUE.FillWeight = 20
-    $FORMaTReSuLtvalUE.Visible = $false
-    $fOrMAtRESULTvAlue.ReadOnly = $true
-    $FORMatresUlTVaLuE.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $SizeErrorStatus = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $SizeErrorStatus.Name = "MaxFileSize"
+    $SizeErrorStatus.HeaderText = "Max file size"
+    $SizeErrorStatus.FillWeight = 20
+    $SizeErrorStatus.Visible = $false
+    $SizeErrorStatus.ReadOnly = $true
+    $SizeErrorStatus.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    return $($sessIONKeySizE, $parentheADerIndeX, $NODEsESsiONTiMecoNtext, $SCRiPToptiOnREcorD, $FLAGtImeitem, $CACHeObJECTCell, $ACTiONScriPtOutPuTsouRcE, $foRMATRESUltvALuE)
+    return $($CellFlagKeyThread, $LevelSessionType, $ScriptVersionTraceArray, $OptionGroupColumn, $ProcessProfileOption, $IndexProcessLength, $FieldTargetKeyRow, $SizeErrorStatus)
 }
 
-function mOunt-heaDErCAcHefLaG {
+function Test-TokenChildOffsetTable {
     param (
         [System.Windows.Forms.Form]$form,   
         [string]$mode)
 
-    $TimeSOUrCEsESSIOncONteXT = $ScrIPT:InpUTvERSiOnCoLUmnmethOD.gridSearchPatterns
+    $DataIndexStream = $script:FolderCacheNodeRow.gridSearchPatterns
 
-    $SOuRCeCOUNtseTTinGobjEcT = $tiMEsouRCeseSSioNconTEXT.CurrentRow
+    $OutputLimitProfileSource = $DataIndexStream.CurrentRow
 
-    $fORMatdRiVERFIeld = New-Object System.Windows.Forms.Form
-    $foRMatDriveRField.Tag = @{
+    $ActionChildEngineProfile = New-Object System.Windows.Forms.Form
+    $ActionChildEngineProfile.Tag = @{
         mode       = $mode
-        currentRow = $sourCECouNtsEttiNgoBJEct
+        currentRow = $OutputLimitProfileSource
     }
-    $fORmATDRIVErfIELD.Text = if ($mode -eq "add") { "Add Pattern" } else { "Edit Pattern" }
-    $fOrMaTDrIvErfIeLD.StartPosition = "CenterParent"
-    $FORmatdriveRFIELd.Width = 550
-    $forMaTDrIVErFiElD.Height = 610
-    $fORMATDrIVeRfIELd.MinimumSize = "250,420"
-    $fORMatDriveRfiElD.KeyPreview = $true
-    $FORMAtdRiVeRfIeld.Add_KeyDown({ if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { $this.Close() } })
+    $ActionChildEngineProfile.Text = if ($mode -eq "add") { "Add Pattern" } else { "Edit Pattern" }
+    $ActionChildEngineProfile.StartPosition = "CenterParent"
+    $ActionChildEngineProfile.Width = 550
+    $ActionChildEngineProfile.Height = 610
+    $ActionChildEngineProfile.MinimumSize = "250,420"
+    $ActionChildEngineProfile.KeyPreview = $true
+    $ActionChildEngineProfile.Add_KeyDown({ if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { $this.Close() } })
 
-    $aRRaYGRoUPFOrmat = $FoRMatDriVERfIeld.ClientSize.Width - $FILTErTAskfIlESEtTinG - $TASkchILDStATuS
+    $LockDriverSizeLimit = $ActionChildEngineProfile.ClientSize.Width - $ModeProcessLimitDriver - $SourceStateStack
     
-    $threadcoNtExtoBject = New-Object System.Windows.Forms.Label
-    $ThrEaDCoNTeXtOBJEcT.Name = "lbSearchPatternType"
-    $thrEADCONtextOBjeCT.Text = "Pattern Type*:"
-    $THREAdcoNTeXTOBJEcT.Top = $FIlEvALUelOCkScRIPT
-    $ThrEADcONTExTObjecT.Left = $FiLTErtaSkFILESETtiNg
-    $thREADcOntExtobJect.Height = $ENTRYSettInGTARGETcOuNT
-    $THReAdConTexTObjECT.Width = $aRraYgROuPfOrmaT
-    $THrEaDcoNtExTObjECT.AutoEllipsis = $true
-    $ThREADcoNTExtObjeCT.Anchor = "Top, Left, Right"
-    $FormAtdrIVeRfIELD.Controls.Add($tHreadcoNteXtObJEct)
+    $ParamTraceQuery = New-Object System.Windows.Forms.Label
+    $ParamTraceQuery.Name = "lbSearchPatternType"
+    $ParamTraceQuery.Text = "Pattern Type*:"
+    $ParamTraceQuery.Top = $LogGroupValue
+    $ParamTraceQuery.Left = $ModeProcessLimitDriver
+    $ParamTraceQuery.Height = $MethodTargetStatus
+    $ParamTraceQuery.Width = $LockDriverSizeLimit
+    $ParamTraceQuery.AutoEllipsis = $true
+    $ParamTraceQuery.Anchor = "Top, Left, Right"
+    $ActionChildEngineProfile.Controls.Add($ParamTraceQuery)
 
-    $TImeseTTingofFSET = New-Object System.Windows.Forms.ComboBox
-    $TiMeSETtINGOfFsEt.Name = "cmbSearchPatternType"
-    $tImeSETTingoFfseT.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
-    $TImEsEtTIngOFfSET.Top = $ThrEaDConTExtOBjecT.Bottom
-    $timeSettINgOFfSET.Left = $fILteRTaSkfiLesetTING
-    $TImESeTTiNGoFFSEt.Height = $QueuEconFIGDRIveRtImE
-    $tImESEttInGofFsET.Width = $ARRAyGRouPfoRMAt
-    $tImesETTingOfFSEt.Items.Add("Content")
-    $tImeSEttinGoffSet.Items.Add("Filename")
-    $TImeSeTtinGOffSeT.Text = "Content"
-    $tImeSETTiNgOFfSEt.Anchor = "Top, Left, Right"
-    $forMATdRIVErFIeLD.Controls.Add($timesettINgOFfseT)
+    $ColumnSessionDestinationResult = New-Object System.Windows.Forms.ComboBox
+    $ColumnSessionDestinationResult.Name = "cmbSearchPatternType"
+    $ColumnSessionDestinationResult.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
+    $ColumnSessionDestinationResult.Top = $ParamTraceQuery.Bottom
+    $ColumnSessionDestinationResult.Left = $ModeProcessLimitDriver
+    $ColumnSessionDestinationResult.Height = $TableDriverTraceData
+    $ColumnSessionDestinationResult.Width = $LockDriverSizeLimit
+    $ColumnSessionDestinationResult.Items.Add("Content")
+    $ColumnSessionDestinationResult.Items.Add("Filename")
+    $ColumnSessionDestinationResult.Text = "Content"
+    $ColumnSessionDestinationResult.Anchor = "Top, Left, Right"
+    $ActionChildEngineProfile.Controls.Add($ColumnSessionDestinationResult)
     
-    $timeseTtInGoffsET.Add_SelectedIndexChanged({
+    $ColumnSessionDestinationResult.Add_SelectedIndexChanged({
             param($s, $e)
-            $KEYdESTinatIoNclIENt = $s.SelectedItem
-            RedO-ConteXTFIltErtHreADFoLDER -modalForm $ForMaTdrIVErFIElD -type $KeYdESTinAtioncliENt
+            $StackKeyParent = $s.SelectedItem
+            Enter-DataProcessFormatCount -modalForm $ActionChildEngineProfile -type $StackKeyParent
         })    
 
-    $TArGetfORMatHAnDleReSult = New-Object System.Windows.Forms.SplitContainer
-    $taRgEtFoRmAtHAndLerESuLT.Name = "patternsSplitContainer"
-    $TargEtfORmATHanDlereSuLt.Dock = [System.Windows.Forms.DockStyle]::None
-    $TaRgEtFOrmaTHanDLEresULt.Orientation = 'Horizontal'
-    $tArgetFoRMAtHAnDLEResuLt.Top = $TIMESEttIngOfFSet.Bottom + $foLDeRMOdECAChE
-    $TARGeTforMAthaNDlErEsULt.Height = 260
-    $TARgETforMaThandlERESULT.Width = $fORmatdriVErfIeLD.ClientSize.Width
-    $tarGeTFOrmATHANdleresULT.Anchor = "Top, Bottom, Left, Right"
-    $TaRgEtFORMatHaNdlEResuLT.SplitterDistance = 150
-    $FoRmATdRIVeRFiELD.Controls.Add($tArgETfOrmAThandLerESUlt)
+    $ListFormatTimeChild = New-Object System.Windows.Forms.SplitContainer
+    $ListFormatTimeChild.Name = "patternsSplitContainer"
+    $ListFormatTimeChild.Dock = [System.Windows.Forms.DockStyle]::None
+    $ListFormatTimeChild.Orientation = 'Horizontal'
+    $ListFormatTimeChild.Top = $ColumnSessionDestinationResult.Bottom + $ArrayLimitListSource
+    $ListFormatTimeChild.Height = 260
+    $ListFormatTimeChild.Width = $ActionChildEngineProfile.ClientSize.Width
+    $ListFormatTimeChild.Anchor = "Top, Bottom, Left, Right"
+    $ListFormatTimeChild.SplitterDistance = 150
+    $ActionChildEngineProfile.Controls.Add($ListFormatTimeChild)
     
-    $reSultDRIVerContextHandLe = New-Object System.Windows.Forms.Panel
-    $rEsULtDRIvERCONtEXthandLe.Name = "panel1"    
-    $resulTdrIVErConTExthANDlE.Dock = 'Fill'
-    $TARgetfOrmathANDleReSULT.Panel1.Controls.Add($ResuLTdRiVErconTEXTHandle)
+    $PathHeaderLog = New-Object System.Windows.Forms.Panel
+    $PathHeaderLog.Name = "panel1"    
+    $PathHeaderLog.Dock = 'Fill'
+    $ListFormatTimeChild.Panel1.Controls.Add($PathHeaderLog)
 
-    $SOurcEDeSTInatioNdaTE = New-Object System.Windows.Forms.Panel    
-    $SourceDEsTiNatiONdAte.Name = "panel2"
-    $SourCEDeSTinAtIOndatE.Dock = 'Fill'
-    $TarGeTfOrmatHAnDLERESULt.Panel2.Controls.Add($SouRCEdestInatIoNDaTe)
+    $ReportOffsetModeProfile = New-Object System.Windows.Forms.Panel    
+    $ReportOffsetModeProfile.Name = "panel2"
+    $ReportOffsetModeProfile.Dock = 'Fill'
+    $ListFormatTimeChild.Panel2.Controls.Add($ReportOffsetModeProfile)
 
-    [void]$tarGetfoRMAThANDleResULt.Handle
-    [void]$ReSuLtDRIvERCONtEXThandLe.Handle 
-    [void]$sOUrcEdESTinATIondate.Handle 
+    [void]$ListFormatTimeChild.Handle
+    [void]$PathHeaderLog.Handle 
+    [void]$ReportOffsetModeProfile.Handle 
     
-    $cOunTArrAYsetTIngrePOrT = New-Object System.Windows.Forms.Label
-    $CoUnTArraysettinGrePorT.Name = "lbSearchPattern"
-    $COuntarRAYsETTingREPoRt.Text = "Search pattern (regexp)*:"
-    $cOUntARRaYseTtiNGrePOrt.Top = $FoLderMOdecacHE
-    $COuNTARraySEttINgrePort.Left = $FilTErtaskfilEseTTiNG
-    $cOunTarrAYSettiNgREPOrt.Height = $ENTRYSeTTiNGtARgetCouNt
-    $countarrAYseTtiNGRePOrT.Width = $ARrayGrOuPfOrMat
-    $countaRRaySeTtiNgREPoRT.Anchor = "Top, Left, Right"
-    $couNTarRAySETtIngreporT.AutoEllipsis = $true
-    $resultdRIvercONTeXtHanDLe.Controls.Add($COuntARRaYSEtTINgREPorT)
+    $ParamCountLength = New-Object System.Windows.Forms.Label
+    $ParamCountLength.Name = "lbSearchPattern"
+    $ParamCountLength.Text = "Search pattern (regexp)*:"
+    $ParamCountLength.Top = $ArrayLimitListSource
+    $ParamCountLength.Left = $ModeProcessLimitDriver
+    $ParamCountLength.Height = $MethodTargetStatus
+    $ParamCountLength.Width = $LockDriverSizeLimit
+    $ParamCountLength.Anchor = "Top, Left, Right"
+    $ParamCountLength.AutoEllipsis = $true
+    $PathHeaderLog.Controls.Add($ParamCountLength)
     
-    $grOUpCoUNtFiLefiltEr = New-Object System.Windows.Forms.TextBox
-    $GrouPcoUNTFileFiLTEr.Name = "txtSearchPattern"
-    $GRoUPCoUNTfilEfiLter.Top = $cOUnTaRraySEttIngrePOrt.Bottom
-    $GROUpCounTfIlEFILteR.Left = $FiLtErTasKFiLEseTTinG
-    $GroUpcounTfILEFILtEr.Height = $resuLtdriverCONTeXthaNdLe.Height - $GRoUpCOuNtfileFIlTER.Top
-    $groupcoUntfiLEFILteR.Width = $arrAYGRouPFormAt
-    $gRoUPcOUNTFIlefiLTEr.Anchor = "Top, Left, Right, Bottom"
-    $GrOUPCOunTfILeFIlTer.Multiline = $true          
-    $GroUpCoUNTFILEfiltEr.WordWrap = $true
-    $GroupcOUntfILeFilTer.Font = New-Object System.Drawing.Font("Courier New", 9)
-    $grOUpcoUNTfILEfILtEr.ScrollBars = "Vertical"
+    $TypeTableValueObject = New-Object System.Windows.Forms.TextBox
+    $TypeTableValueObject.Name = "txtSearchPattern"
+    $TypeTableValueObject.Top = $ParamCountLength.Bottom
+    $TypeTableValueObject.Left = $ModeProcessLimitDriver
+    $TypeTableValueObject.Height = $PathHeaderLog.Height - $TypeTableValueObject.Top
+    $TypeTableValueObject.Width = $LockDriverSizeLimit
+    $TypeTableValueObject.Anchor = "Top, Left, Right, Bottom"
+    $TypeTableValueObject.Multiline = $true          
+    $TypeTableValueObject.WordWrap = $true
+    $TypeTableValueObject.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $TypeTableValueObject.ScrollBars = "Vertical"
 
-    $GROUpcoUnTFIleFiLtER.Add_KeyPress({
+    $TypeTableValueObject.Add_KeyPress({
             if ($_.KeyChar -eq "`n" -or $_.KeyChar -eq "`r") { $_.Handled = $true   }
         })
 
-    $sCRIPTINDeXcounTgroup = New-Object System.Windows.Forms.RichTextBox
-    $hEADErErRORdAtE = {
-        COmPrESS-ENGINEScrIPTinDeX -StateObj $sCriptInDeXCOunTgROUp -DelayMs 100 -Action {
-            if ($groUPcOUntFiLeFilTer.Text -and (MOuNT-mEthodPrOfiLetokEn $gROUPCOuntfIlEFIlTER.Text)) {
-                $GROupCountfiLEFIltEr.BackColor = [System.Drawing.Color]::White
+    $ClientFilterRowQuery = New-Object System.Windows.Forms.RichTextBox
+    $ArrayKeyDriverOffset = {
+        Compress-PathLimitChild -StateObj $ClientFilterRowQuery -DelayMs 100 -Action {
+            if ($TypeTableValueObject.Text -and (Submit-TaskOutputActionTime $TypeTableValueObject.Text)) {
+                $TypeTableValueObject.BackColor = [System.Drawing.Color]::White
             }
             else {
-                $grOupcouNTfiLefiLTEr.BackColor = [System.Drawing.Color]::LightCoral
+                $TypeTableValueObject.BackColor = [System.Drawing.Color]::LightCoral
             }
             
-            Save-SeSsIoNFilTErdATe $ScrIptiNdeXCouNtgroup $grOupCOUnTfILEfIltEr.Text
+            Watch-VersionFlagTypeTrace $ClientFilterRowQuery $TypeTableValueObject.Text
         }
     }
 
-    $GrOuPCOUNtfileFIlTER.Add_TextChanged($HeAdEReRrordaTe)
+    $TypeTableValueObject.Add_TextChanged($ArrayKeyDriverOffset)
 
-    $reSultDRIVeRcONTeXThANdLE.Controls.Add($gRoupcOuntFILefIlTEr)    
+    $PathHeaderLog.Controls.Add($TypeTableValueObject)    
     
-    $leVelhEADerProcEss = New-Object System.Windows.Forms.Label
-    $LeVELHEAdErpROCESs.Name = "lbRegexpTest"
-    $leVelHEaderpROCESS.Text = "Pattern test field:"
-    $LEvELheADerpROCESs.Top = $fOLdErmodeCACHE
-    $LEVelheAdErProceSs.Left = $FILTERTaSKFIlesEtTIng
-    $lEvelHEadERPrOcESs.Height = $entRyseTTINGtARGEtcoUnt
-    $levelheaDErProCESs.Width = $arRaYgrOupFOrMAt
-    $LEVElHeADErPrOcEss.Anchor = "Top, Left, Right"
-    $lEvelhEadeRprOCESs.AutoEllipsis = $true
-    $SOurcEDeStINaTionDaTE.Controls.Add($lEvELhEadERPrOceSS)
+    $ClientQuerySource = New-Object System.Windows.Forms.Label
+    $ClientQuerySource.Name = "lbRegexpTest"
+    $ClientQuerySource.Text = "Pattern test field:"
+    $ClientQuerySource.Top = $ArrayLimitListSource
+    $ClientQuerySource.Left = $ModeProcessLimitDriver
+    $ClientQuerySource.Height = $MethodTargetStatus
+    $ClientQuerySource.Width = $LockDriverSizeLimit
+    $ClientQuerySource.Anchor = "Top, Left, Right"
+    $ClientQuerySource.AutoEllipsis = $true
+    $ReportOffsetModeProfile.Controls.Add($ClientQuerySource)
 
-    $scrIpTinDExCoUntGroUP.Name = "txtRegexpTest"
-    $ScrIpTInDExCOuNtGroUp.Top = $LEVELheADErProcesS.Bottom
-    $scriPTINdexcouNtgROUP.Left = $fILtErTaSKfiLeSetTiNG
-    $ScrIPtInDEXcOuntGRoup.Height = $souRCeDestInatioNDate.Height - $ScriptInDeXCOuntgRoUp.Top
-    $scRiPTInDEXcOUNTgrOup.Width = $ARraYGrOUPfOrMaT
-    $sCRIpTINDexCOUnTgROUp.Anchor = "Top, Bottom, Left, Right"
-    $SourCeDESTiNatioNDAte.Controls.Add($SCRIpTiNdEXcoUntgRouP)
+    $ClientFilterRowQuery.Name = "txtRegexpTest"
+    $ClientFilterRowQuery.Top = $ClientQuerySource.Bottom
+    $ClientFilterRowQuery.Left = $ModeProcessLimitDriver
+    $ClientFilterRowQuery.Height = $ReportOffsetModeProfile.Height - $ClientFilterRowQuery.Top
+    $ClientFilterRowQuery.Width = $LockDriverSizeLimit
+    $ClientFilterRowQuery.Anchor = "Top, Bottom, Left, Right"
+    $ReportOffsetModeProfile.Controls.Add($ClientFilterRowQuery)
 
-    $TImetRAcemeThOd = {
-        cOmPREsS-ENGinescripTINdEX -StateObj $scrIPtindexCOunTgROup -DelayMs 100 -Action {
-            sAve-SesSiOnFIlTErdatE $SCripTiNdexCOUNtGRoUP $GROUPCoUNTfiLEFILter.Text
+    $EntryFlagList = {
+        Compress-PathLimitChild -StateObj $ClientFilterRowQuery -DelayMs 100 -Action {
+            Watch-VersionFlagTypeTrace $ClientFilterRowQuery $TypeTableValueObject.Text
         }
     }
-    $ScriPTiNDEXCOUntGroUp.Add_TextChanged($tImETrAceMEThOD)    
+    $ClientFilterRowQuery.Add_TextChanged($EntryFlagList)    
         
-    $oBjEctDATEStAtusiNPUT = New-Object System.Windows.Forms.Label
-    $OBjeCtdatEsTatUSiNPuT.Name = "lbSearchDesc"
-    $OBJeCtDatEsTatUSINpUT.Text = "Pattern description:"
-    $obJectDATEsTaTuSinPUT.Top = $tARGEtFoRmathANDlereSulT.Bottom + $FolDERmoDecacHe
-    $OBjECtDateStATUSiNPUt.Left = $fILTERTaskFILeSEtTinG
-    $ObjEcTdatESTAtUSInput.Height = $enTRYSettiNGtArGeTCOUNt
-    $oBjECtDAteStAtUSINPuT.Width = $ArRaYgRoUPFORmAT
-    $ObJeCTdATeStAtUSInPUt.Anchor = "Bottom, Left, Right"
-    $ObjECTdaTEsTatUSinPUt.AutoEllipsis = $true
-    $FOrMaTDRiveRfIEld.Controls.Add($ObjecTDAtEstatUSINpUT)
+    $CountTypeScriptMethod = New-Object System.Windows.Forms.Label
+    $CountTypeScriptMethod.Name = "lbSearchDesc"
+    $CountTypeScriptMethod.Text = "Pattern description:"
+    $CountTypeScriptMethod.Top = $ListFormatTimeChild.Bottom + $ArrayLimitListSource
+    $CountTypeScriptMethod.Left = $ModeProcessLimitDriver
+    $CountTypeScriptMethod.Height = $MethodTargetStatus
+    $CountTypeScriptMethod.Width = $LockDriverSizeLimit
+    $CountTypeScriptMethod.Anchor = "Bottom, Left, Right"
+    $CountTypeScriptMethod.AutoEllipsis = $true
+    $ActionChildEngineProfile.Controls.Add($CountTypeScriptMethod)
     
-    $handlEQuERYCHIld = New-Object System.Windows.Forms.TextBox
-    $HaNdlequeryChILd.Name = "txtSearchDesc"
-    $hANdlequerYCHilD.Top = $oBJeCtdAtEsTatUSinPuT.Bottom
-    $HANDlEQuerYchILD.Left = $FIltERtAskfilEsetTing
-    $hAndLEQuERyChiLd.Height = $qUEuecOnfIGdriVERtIME * 4
-    $HaNdLEqUERyCHiLd.Width = $ARrAYGROupfORmaT
-    $haNDLEqUErYcHiLd.Anchor = "Bottom, Left, Right"
-    $FoRmATDRivERFIeld.Controls.Add($hAnDleqUerYcHIld)    
+    $ArrayFilterChildIndex = New-Object System.Windows.Forms.TextBox
+    $ArrayFilterChildIndex.Name = "txtSearchDesc"
+    $ArrayFilterChildIndex.Top = $CountTypeScriptMethod.Bottom
+    $ArrayFilterChildIndex.Left = $ModeProcessLimitDriver
+    $ArrayFilterChildIndex.Height = $TableDriverTraceData * 4
+    $ArrayFilterChildIndex.Width = $LockDriverSizeLimit
+    $ArrayFilterChildIndex.Anchor = "Bottom, Left, Right"
+    $ActionChildEngineProfile.Controls.Add($ArrayFilterChildIndex)    
     
-    $INPUtpaThtaSKrANgE = New-Object System.Windows.Forms.GroupBox
-    $inpUtpaTHtASkRanGe.Name = "gbPatternLimits"
-    $iNPuTpatHtASkRange.Text = "Additional search rules"
-    $INputpaThtAsKRAnGE.Top = $hanDleQuEryCHiLd.Bottom + $FoLdeRmOdecache
-    $InpuTPATHTaSKRANgE.Left = $fILTerTaskfiLESetTInG
-    $INpuTPaTHtaskRANge.Width = $ArRAYGRoupfORmat
-    $iNputPAthtaSKrange.Height = 123
-    $inPUtpATHtAskRange.Anchor = "Bottom, Left, Right"
-    $MetHoDpAtterNThrEADLiMiT = $InPuTpAtHTAskRANGe.Width - $FILTeRtaSkfiLEsETTiNg - $tASkChILDSTatUs
-    $FoRmATDRIvErfIeLD.Controls.Add($INpUtPATHTaSKRaNge)    
+    $EntryFieldStream = New-Object System.Windows.Forms.GroupBox
+    $EntryFieldStream.Name = "gbPatternLimits"
+    $EntryFieldStream.Text = "Additional search rules"
+    $EntryFieldStream.Top = $ArrayFilterChildIndex.Bottom + $ArrayLimitListSource
+    $EntryFieldStream.Left = $ModeProcessLimitDriver
+    $EntryFieldStream.Width = $LockDriverSizeLimit
+    $EntryFieldStream.Height = 123
+    $EntryFieldStream.Anchor = "Bottom, Left, Right"
+    $ConfigModeRecordCount = $EntryFieldStream.Width - $ModeProcessLimitDriver - $SourceStateStack
+    $ActionChildEngineProfile.Controls.Add($EntryFieldStream)    
     
-    $LockerRoRToKEn = New-Object System.Windows.Forms.Label
-    $lOcKeRRortOKEN.Name = "lbPatternIncludedFileMasks"
-    $lOCKeRRorTOKEn.Top = $fIlEvAlUELOCkSCRipT
-    $LOCKERRoRTOKEn.Text = "Included file masks:"
-    $LOckerroRToKen.Left = $fiLtERtaSKfIleSEttiNG
-    $LOcKErrOrtokeN.Height = $enTRySettiNGtarGeTcOuNt
-    $LoCKERRorTOKEN.Width = $meTHODPattERNtHReadlimit
-    $LocKERROrTOken.AutoEllipsis = $true
-    $loCkERRortoKEn.Anchor = "Bottom, Left, Right"
-    $INpUtpaThTasKRANgE.Controls.Add($lOCKeRROrtOKEN)
-    $paRAmlOCkTyPE = New-Object System.Windows.Forms.ToolTip
-    $PaRamlOCKtYPe.SetToolTip($lOCKeRroRTOKEn, "Search pattern will be applied to files with these masks. Empty or '*.*' means all files. For no extension use '*.'")
-    $paRAMlocKTYpE.IsBalloon = $true
+    $QueueIndexOption = New-Object System.Windows.Forms.Label
+    $QueueIndexOption.Name = "lbPatternIncludedFileMasks"
+    $QueueIndexOption.Top = $LogGroupValue
+    $QueueIndexOption.Text = "Included file masks:"
+    $QueueIndexOption.Left = $ModeProcessLimitDriver
+    $QueueIndexOption.Height = $MethodTargetStatus
+    $QueueIndexOption.Width = $ConfigModeRecordCount
+    $QueueIndexOption.AutoEllipsis = $true
+    $QueueIndexOption.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($QueueIndexOption)
+    $SourceTraceArrayFile = New-Object System.Windows.Forms.ToolTip
+    $SourceTraceArrayFile.SetToolTip($QueueIndexOption, "Search pattern will be applied to files with these masks. Empty or '*.*' means all files. For no extension use '*.'")
+    $SourceTraceArrayFile.IsBalloon = $true
 
-    $DESTINatIONdATeSEssION = New-Object System.Windows.Forms.TextBox
-    $DESTInaTIoNDaTeSessiOn.Name = "txtPatternIncludedFileMasks"
-    $dEstInATIOndATEseSsIoN.Left = $filTertaSkFILesETTiNG
-    $dEstINAtIondatEsesSIoN.Top = $loCKerrortokEn.Bottom
-    $DEsTINaTioNdaTeSEssIon.Height = $QUEUecoNFiGdrIvErtIMe
-    $DEsTINAtIoNdAtESesSIon.Width = $mEtHODPATtErntHreAdLIMIt
-    $destiNaTIoNdaTeSessioN.Font = New-Object System.Drawing.Font("Courier New", 9)
-    $DEsTINATIoNDatesEsSioN.Anchor = "Bottom, Left, Right"
-    $inPuTPAthTAsKRANGE.Controls.Add($DEStiNaTIONDatEsESSIoN)    
+    $HeaderBufferAction = New-Object System.Windows.Forms.TextBox
+    $HeaderBufferAction.Name = "txtPatternIncludedFileMasks"
+    $HeaderBufferAction.Left = $ModeProcessLimitDriver
+    $HeaderBufferAction.Top = $QueueIndexOption.Bottom
+    $HeaderBufferAction.Height = $TableDriverTraceData
+    $HeaderBufferAction.Width = $ConfigModeRecordCount
+    $HeaderBufferAction.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $HeaderBufferAction.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($HeaderBufferAction)    
     
-    $SCRiptChIldpAttErnKEY = New-Object System.Windows.Forms.Label
-    $ScriptChIlDpATTERNkEy.Name = "lbPatternExcludedFileMasks"
-    $scripTcHILdpatTErnkeY.Text = "Excluded files masks:"
-    $scRIPtcHILdpatTerNKEy.Top = $deSTinATioNdAteSessIOn.Bottom + $fOlDErMoDEcaChE
-    $scRiptCHildpatTeRNKEy.Left = $FILTeRTasKfileSetTInG
-    $ScRIpTChILDPAttERNkey.Height = $enTRYSeTtINGtARGetcoUnt
-    $sCRIpTCHILdpATtErnkEy.Width = $mEthOdPAttERnThREadLimiT - $TABlEcOunTformat - 100
-    $ScrIpTChiLdPatternKey.Anchor = "Bottom, Left, Right"
-    $sCRIpTCHILdPAtterNkey.AutoEllipsis = $true
-    $INpuTPatHTASkRaNge.Controls.Add($SCRIPtCHILdpAtteRNKEY)
-    $timeinputLevelResUlT = New-Object System.Windows.Forms.ToolTip
-    $TIMEINpUtlevElREsulT.SetToolTip($sCrIPTcHildPaTternkey, "Search pattern will not be applied to files with these masks. Empty means no excluded files.")
-    $tiMeinPUtlEvELreSuLt.IsBalloon = $true
+    $ValueTargetSourceRecordset = New-Object System.Windows.Forms.Label
+    $ValueTargetSourceRecordset.Name = "lbPatternExcludedFileMasks"
+    $ValueTargetSourceRecordset.Text = "Excluded files masks:"
+    $ValueTargetSourceRecordset.Top = $HeaderBufferAction.Bottom + $ArrayLimitListSource
+    $ValueTargetSourceRecordset.Left = $ModeProcessLimitDriver
+    $ValueTargetSourceRecordset.Height = $MethodTargetStatus
+    $ValueTargetSourceRecordset.Width = $ConfigModeRecordCount - $ChildPatternThreadArray - 100
+    $ValueTargetSourceRecordset.Anchor = "Bottom, Left, Right"
+    $ValueTargetSourceRecordset.AutoEllipsis = $true
+    $EntryFieldStream.Controls.Add($ValueTargetSourceRecordset)
+    $SizeTokenFileVersion = New-Object System.Windows.Forms.ToolTip
+    $SizeTokenFileVersion.SetToolTip($ValueTargetSourceRecordset, "Search pattern will not be applied to files with these masks. Empty means no excluded files.")
+    $SizeTokenFileVersion.IsBalloon = $true
 
-    $VAlueAcTIOnSIZEcONFIg = New-Object System.Windows.Forms.TextBox
-    $VaLUEACtiOnsIZeCoNFIG.Name = "txtPatternExcludedFileMasks"
-    $ValuEActiOnsiZEcoNFIG.Top = $sCriPTchIlDPaTTERnkEY.Bottom
-    $vALuEaCTIONsIzecoNfig.Left = $FilTErTasKfilesETTiNg
-    $VaLUEacTiONSIzEcoNfig.Height = $queuEcONfiGdriVeRTIME
-    $vALUEaCtIONsizecONfiG.Width = $metHOdPatTerntHReAdLIMit - $TaBlEcountformAT - 100
-    $valueacTiONsIZeconfIG.Font = New-Object System.Drawing.Font("Courier New", 9)
-    $vaLUeaCTiONsIZEcoNFIG.Anchor = "Bottom, Left, Right"
-    $InPuTPATHTasKrANgE.Controls.Add($vaLuEACtiONsizecONfig)    
+    $ClientKeyDateColumn = New-Object System.Windows.Forms.TextBox
+    $ClientKeyDateColumn.Name = "txtPatternExcludedFileMasks"
+    $ClientKeyDateColumn.Top = $ValueTargetSourceRecordset.Bottom
+    $ClientKeyDateColumn.Left = $ModeProcessLimitDriver
+    $ClientKeyDateColumn.Height = $TableDriverTraceData
+    $ClientKeyDateColumn.Width = $ConfigModeRecordCount - $ChildPatternThreadArray - 100
+    $ClientKeyDateColumn.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $ClientKeyDateColumn.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($ClientKeyDateColumn)    
     
-    $FIltErLiMItstaTe = New-Object System.Windows.Forms.Label
-    $fIlteRlIMItsTaTe.Name = "lbPatternMaxContentLength"
-    $FilTErlIMITstATE.Text = "Max content length:"
-    $FILtERLiMITStaTE.Top = $sCRIPtChiLDPATtErnKEY.Top
-    $FiltErLImITstaTe.Left = $scRIPTChILdpatteRnkEy.Right + $tAblECouNTFoRmaT
-    $FilterLimItStATe.Height = $eNTRysetTinGtargETcouNt
-    $FiLteRLIMITsTAte.Width = 100
-    $FilTeRLImITsTATe.Anchor = "Bottom, Right"
-    $fILteRLIMitSTATE.AutoEllipsis = $true
-    $INPUTpAtHTASkRAnge.Controls.Add($FiLTerliMitsTatE)
-    $DaTEentrYObJEcT = New-Object System.Windows.Forms.ToolTip
-    $dATEeNtRyObject.SetToolTip($FILteRLimitsTATE, "Max content length in chars (not file size). Empty means no limit.")
-    $DAteENTryoBjECt.IsBalloon = $true
+    $BufferStackTaskResult = New-Object System.Windows.Forms.Label
+    $BufferStackTaskResult.Name = "lbPatternMaxContentLength"
+    $BufferStackTaskResult.Text = "Max content length:"
+    $BufferStackTaskResult.Top = $ValueTargetSourceRecordset.Top
+    $BufferStackTaskResult.Left = $ValueTargetSourceRecordset.Right + $ChildPatternThreadArray
+    $BufferStackTaskResult.Height = $MethodTargetStatus
+    $BufferStackTaskResult.Width = 100
+    $BufferStackTaskResult.Anchor = "Bottom, Right"
+    $BufferStackTaskResult.AutoEllipsis = $true
+    $EntryFieldStream.Controls.Add($BufferStackTaskResult)
+    $CountCommandBuffer = New-Object System.Windows.Forms.ToolTip
+    $CountCommandBuffer.SetToolTip($BufferStackTaskResult, "Max content length in chars (not file size). Empty means no limit.")
+    $CountCommandBuffer.IsBalloon = $true
 
-    $TypeparamlIst = New-Object System.Windows.Forms.TextBox
-    $typeparaMList.Name = "txtPatternMaxContentLength"
-    $TyPEpArAMLIST.Top = $FiltERLIMItSTaTe.Bottom
-    $TYPePARaMLisT.Left = $FIlTERlIMiTstatE.Left
-    $TYpEpARamliSt.Height = $QueuecoNfiGdRIveRTIMe
-    $TYPEpArAmlist.Width = 100
-    $tYPEpARaMLiSt.Anchor = "Bottom, Right"
-    $InPutPatHTAskrANge.Controls.Add($TypEPAraMList)    
+    $ValueLevelDateFlag = New-Object System.Windows.Forms.TextBox
+    $ValueLevelDateFlag.Name = "txtPatternMaxContentLength"
+    $ValueLevelDateFlag.Top = $BufferStackTaskResult.Bottom
+    $ValueLevelDateFlag.Left = $BufferStackTaskResult.Left
+    $ValueLevelDateFlag.Height = $TableDriverTraceData
+    $ValueLevelDateFlag.Width = 100
+    $ValueLevelDateFlag.Anchor = "Bottom, Right"
+    $EntryFieldStream.Controls.Add($ValueLevelDateFlag)    
     
-    $ERrORResuLtInpUT = New-Object System.Windows.Forms.Label
-    $ERRORRESUlTiNpUt.Name = "lbPatternMinFileSize"
-    $eRRORrESultiNput.Top = $fIleVALUELoCkscrIPt
-    $ErroRreSuLtINPut.Text = "Min file size:"
-    $ErrOrrESUltiNPut.Left = $FILtERtaskFIleSeTTiNg
-    $ERroRRESultInpUT.Height = $enTrYSeTtIngtArGEtCouNt
-    $ERrORreSuLtInPut.Width = $MethOdPATTErntHReadlimit
-    $ErrOrRESULTInPuT.AutoEllipsis = $true
-    $errorReSULtINPuT.Anchor = "Bottom, Left, Right"
-    $INPuTpAtHtAskrange.Controls.Add($ErRorresulTinput)
-    $SEttingpathCOlUmNPROfILe = New-Object System.Windows.Forms.ToolTip
-    $setTINGpATHcOlumnPrOfiLe.SetToolTip($erRORrESultinput, "Min file size in bytes. Empty means no limit. Can use Kb, Mb, Gb or just bytes.")
-    $setTingpatHCOlumNProFile.IsBalloon = $true
+    $CountValueArraySession = New-Object System.Windows.Forms.Label
+    $CountValueArraySession.Name = "lbPatternMinFileSize"
+    $CountValueArraySession.Top = $LogGroupValue
+    $CountValueArraySession.Text = "Min file size:"
+    $CountValueArraySession.Left = $ModeProcessLimitDriver
+    $CountValueArraySession.Height = $MethodTargetStatus
+    $CountValueArraySession.Width = $ConfigModeRecordCount
+    $CountValueArraySession.AutoEllipsis = $true
+    $CountValueArraySession.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($CountValueArraySession)
+    $DateEngineStatePattern = New-Object System.Windows.Forms.ToolTip
+    $DateEngineStatePattern.SetToolTip($CountValueArraySession, "Min file size in bytes. Empty means no limit. Can use Kb, Mb, Gb or just bytes.")
+    $DateEngineStatePattern.IsBalloon = $true
 
-    $sizEsOurCeLoG = New-Object System.Windows.Forms.TextBox
-    $siZesoUrCElog.Name = "txtPatternMinFileSize"
-    $sizesOurCElOG.Left = $FIlteRtAsKfIlEsETTInG
-    $sIZeSOURCeloG.Top = $ErROrresulTInpUT.Bottom
-    $SIZesOurCelOg.Height = $qUEUECONFigdRivErtIMe
-    $sizEsouRcelOg.Width = $mETHodpAtTeRNThrEADlIMIt
-    $SIzesourCElOg.Anchor = "Bottom, Left, Right"
-    $INPuTPAtHTaskRanGE.Controls.Add($sIZESOURcEloG)    
+    $TableFileParentSource = New-Object System.Windows.Forms.TextBox
+    $TableFileParentSource.Name = "txtPatternMinFileSize"
+    $TableFileParentSource.Left = $ModeProcessLimitDriver
+    $TableFileParentSource.Top = $CountValueArraySession.Bottom
+    $TableFileParentSource.Height = $TableDriverTraceData
+    $TableFileParentSource.Width = $ConfigModeRecordCount
+    $TableFileParentSource.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($TableFileParentSource)    
     
-    $pAtTerNFieLDROWReCoRd = New-Object System.Windows.Forms.Label
-    $pATTErnFiELDrowrecoRD.Name = "lbPatternMaxFileSize"
-    $PATTernFIELDROWRECORd.Top = $sIzESoUrCelog.Bottom + $foldErMoDEcACHe
-    $pattERNfielDROwRECoRd.Text = "Max file size:"
-    $PatteRnfIelDRowRecoRd.Left = $FiLTERtAskFiLEseTTINg
-    $patTeRnfieldrOWreCord.Height = $EnTrYSeTTiNGtArGeTCOUnt
-    $PatTeRnfIeldROwreCORd.Width = $mEthoDpATTeRNthreadlIMIt
-    $pATTErNFieLdrOwRECoRD.AutoEllipsis = $true
-    $PATternFIElDRowrECORd.Anchor = "Bottom, Left, Right"
-    $InputpaTHtaSKrANGE.Controls.Add($PatTerNFiELDroWrecoRD)
-    $NAMesEssiONcLieNTVeRsiOn = New-Object System.Windows.Forms.ToolTip
-    $nameseSSIonCliEnTVErSIon.SetToolTip($PAttERnFiELDrOwRECOrD, "Max file size in bytes. Empty means no limit. Can use Kb, Mb, Gb or just bytes.")
-    $namEseSSiONcLIeNTVeRsiOn.IsBalloon = $true
+    $PatternOutputQueueId = New-Object System.Windows.Forms.Label
+    $PatternOutputQueueId.Name = "lbPatternMaxFileSize"
+    $PatternOutputQueueId.Top = $TableFileParentSource.Bottom + $ArrayLimitListSource
+    $PatternOutputQueueId.Text = "Max file size:"
+    $PatternOutputQueueId.Left = $ModeProcessLimitDriver
+    $PatternOutputQueueId.Height = $MethodTargetStatus
+    $PatternOutputQueueId.Width = $ConfigModeRecordCount
+    $PatternOutputQueueId.AutoEllipsis = $true
+    $PatternOutputQueueId.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($PatternOutputQueueId)
+    $IndexParamFolderColumn = New-Object System.Windows.Forms.ToolTip
+    $IndexParamFolderColumn.SetToolTip($PatternOutputQueueId, "Max file size in bytes. Empty means no limit. Can use Kb, Mb, Gb or just bytes.")
+    $IndexParamFolderColumn.IsBalloon = $true
 
-    $PAThDATEroW = New-Object System.Windows.Forms.TextBox
-    $pAThdateROW.Name = "txtPatternMaxFileSize"
-    $pAthdATERoW.Left = $FiLteRTaSkFiLEsETTinG
-    $patHDateRoW.Top = $pATTErNFIEldROWrecORd.Bottom
-    $pAthdatERow.Height = $quEueConFIGDRiVerTimE
-    $PatHdAtEROW.Width = $MethOdpATtErnThREADliMIt
-    $pAtHDatERoW.Anchor = "Bottom, Left, Right"
-    $InpUTpAthTaSKRAnge.Controls.Add($PatHdAteRow)    
+    $ClientSizeGroup = New-Object System.Windows.Forms.TextBox
+    $ClientSizeGroup.Name = "txtPatternMaxFileSize"
+    $ClientSizeGroup.Left = $ModeProcessLimitDriver
+    $ClientSizeGroup.Top = $PatternOutputQueueId.Bottom
+    $ClientSizeGroup.Height = $TableDriverTraceData
+    $ClientSizeGroup.Width = $ConfigModeRecordCount
+    $ClientSizeGroup.Anchor = "Bottom, Left, Right"
+    $EntryFieldStream.Controls.Add($ClientSizeGroup)    
     
-    $idobjeCtNOde = New-Object System.Windows.Forms.Button
-    $idOBjectnodE.Name = "btnOK"
-    $iDObjecTNODe.Text = "OK"
-    $IDoBJecTnOde.Top = $FOrMatdRIVerFIeld.ClientSize.Height - 30 - $rOwnodetypE
-    $IdOBJEctnoDE.Left = $arRAygROuPFoRmAt - 80 - 80 - 10
-    $IDobJEcTnOdE.Size = '80,30'
-    $iDoBjECtnodE.Anchor = "Right, Bottom"
-    $IdOBJECtNOdE.Add_Click({ 
+    $TaskBufferGroupStream = New-Object System.Windows.Forms.Button
+    $TaskBufferGroupStream.Name = "btnOK"
+    $TaskBufferGroupStream.Text = "OK"
+    $TaskBufferGroupStream.Top = $ActionChildEngineProfile.ClientSize.Height - 30 - $TargetFolderEngine
+    $TaskBufferGroupStream.Left = $LockDriverSizeLimit - 80 - 80 - 10
+    $TaskBufferGroupStream.Size = '80,30'
+    $TaskBufferGroupStream.Anchor = "Right, Bottom"
+    $TaskBufferGroupStream.Add_Click({ 
             param( $s, $e)
             
-            $chILDleVEltOKEN = $s.FindForm()
-            $sOuRcEarrAYceLL = $CHiLdlEVeltokEn.Tag.mode
-            $sOURCEReCordseTiNDex = $CHIlDLeVelTokeN.Tag.currentRow
+            $ColumnHeaderFormat = $s.FindForm()
+            $InputSizeLimitNode = $ColumnHeaderFormat.Tag.mode
+            $ScriptIndexQueueSession = $ColumnHeaderFormat.Tag.currentRow
 
-            $PROfileLEVEloUtpUT = wrIte-ROWStreAMHEaDerouTPuT -modalForm $ChiLDLeVeLTOken
-            if (-not $PRoFILELEVeLOutpUT) { return }
+            $VersionStreamAction = Lock-TimeClientFilter -modalForm $ColumnHeaderFormat
+            if (-not $VersionStreamAction) { return }
 
-            $IdTArgeTtRACErANGe = Set-rEsultLoCkLeNgTHtablE -modalForm $ChilDlEVeltOKen
-            if ($null -eq $idtArgETTRaCERAngE) { return }
+            $RowCountMethodTable = Test-ItemReportVersion -modalForm $ColumnHeaderFormat
+            if ($null -eq $RowCountMethodTable) { return }
 
-            if ($SOUrCeaRRaycelL -eq "add") { $SOurCEREcORDsEtiNDex = $null }
+            if ($InputSizeLimitNode -eq "add") { $ScriptIndexQueueSession = $null }
             
-            uNDO-ThReadVALuEkeyeRror -currentRow $sOURCerEcORdsETIndEX -data $idTargetTraCeraNGe | Out-Null
-            $ScrIpt:sOURceVErSiOnACTIoN.session.unsaved = $true
+            Resize-TimeLockSession -currentRow $ScriptIndexQueueSession -data $RowCountMethodTable | Out-Null
+            $script:ArrayValueDriver.session.unsaved = $true
 
-            $foRMATDRIVErfIeLD.Close()
+            $ActionChildEngineProfile.Close()
         })
-    $FORmatdRiverfield.Controls.Add($IDobjEcTNODe)    
+    $ActionChildEngineProfile.Controls.Add($TaskBufferGroupStream)    
     
-    $RanGELOgSTatuSErrOR = New-Object System.Windows.Forms.Button
-    $RaNGELoGsTAtUseRroR.Name = "btnCancel"
-    $RAngeloGstaTUSErrOR.Text = "Cancel"
-    $RANGeLoGSTATUSERROr.Top = $FoRMaTdriverFielD.ClientSize.Height - 30 - $ROWnOdEtypE
-    $RangelOgstAtUSerROr.Left = $idObjECtnoDe.Right + 20
-    $raNGELOgsTaTuSErrOR.Size = '80,30'
-    $RANGeLOGsTATuSERROr.Anchor = "Right, Bottom"
-    $ranGEloGstaTusErRor.Add_Click({ $FoRMaTdrivERFiEld.Close() })
-    $FoRmatDrIverFiEld.Controls.Add($rAnGeLogSTaTuSerRoR)    
+    $FileStatusConfigSource = New-Object System.Windows.Forms.Button
+    $FileStatusConfigSource.Name = "btnCancel"
+    $FileStatusConfigSource.Text = "Cancel"
+    $FileStatusConfigSource.Top = $ActionChildEngineProfile.ClientSize.Height - 30 - $TargetFolderEngine
+    $FileStatusConfigSource.Left = $TaskBufferGroupStream.Right + 20
+    $FileStatusConfigSource.Size = '80,30'
+    $FileStatusConfigSource.Anchor = "Right, Bottom"
+    $FileStatusConfigSource.Add_Click({ $ActionChildEngineProfile.Close() })
+    $ActionChildEngineProfile.Controls.Add($FileStatusConfigSource)    
 
     if ($mode -eq "add") {
-        redo-ConTExtFiLTERtHrEadFOldER -modalForm $foRMatdRiVErfIElD -type "Content" | Out-Null
+        Enter-DataProcessFormatCount -modalForm $ActionChildEngineProfile -type "Content" | Out-Null
     }
     else {
-        if (-not $SOurceCOunTSEttiNGObJECT) { return }
-        skIp-NodEcoNTEXtEvEnt -row $SOurCEcOUNTsEtTiNgOBJeCT -modalForm $FormAtdRIVErfielD | Out-Null
+        if (-not $OutputLimitProfileSource) { return }
+        Open-MethodThreadType -row $OutputLimitProfileSource -modalForm $ActionChildEngineProfile | Out-Null
     }
 
-    $FORmATdrIVERFIeLd.ShowDialog($form) 
+    $ActionChildEngineProfile.ShowDialog($form) 
 }
 
-$scrIPt:ThreAdTokEnTABLEMOde = ""
-$ScRiPT:DestiNATiOnSOuRceChild = ""
+$script:ObjectPatternOffset = ""
+$script:QueueStackClientReport = ""
 
-function SAvE-sessiONFiLteRdaTe {
+function Watch-VersionFlagTypeTrace {
     param($richTextBox, $pattern)
 
-    if ($sCrIpT:dEsTINaTioNsOURcechILD -eq $pattern -and $SCrIpt:THREadtOkentAblEmoDe -eq $richTextBox.Text) { return }
-    $scRIPt:DeSTiNaTIonsOUrcecHILd = $pattern
-    $SCRiPt:threAdTokEnTabLEmoDE = $richTextBox.Text
+    if ($script:QueueStackClientReport -eq $pattern -and $script:ObjectPatternOffset -eq $richTextBox.Text) { return }
+    $script:QueueStackClientReport = $pattern
+    $script:ObjectPatternOffset = $richTextBox.Text
     
-    $TYPEVALUeSETTIng = $richTextBox.SelectionStart
-    $FormATFoldErvaLuEPareNt = $richTextBox.SelectionLength
+    $ObjectTraceRecord = $richTextBox.SelectionStart
+    $NodeFlagTaskStatus = $richTextBox.SelectionLength
 
     $richTextBox.SuspendLayout()
     $richTextBox.HideSelection = $true
@@ -5265,20 +5265,20 @@ function SAvE-sessiONFiLteRdaTe {
     $richTextBox.SelectAll()
     $richTextBox.SelectionBackColor = [System.Drawing.Color]::White
 
-    $leVELITEmDestInaTion = set-ItemEVenTpaTteRn -text $richTextBox.Text -pattern $pattern
-    if ($levelITeMdeSTiNaTioN) { 
-        foreach ($QuEueIDLEnGth in $levelitemDestInatIon) {
-            $richTextBox.Select($QUeUEiDLengtH.Index, $quEuEIDlenGtH.Length)
+    $VersionPathEngineValue = Switch-OffsetRecordsetItem -text $richTextBox.Text -pattern $pattern
+    if ($VersionPathEngineValue) { 
+        foreach ($GroupReportEngine in $VersionPathEngineValue) {
+            $richTextBox.Select($GroupReportEngine.Index, $GroupReportEngine.Length)
             $richTextBox.SelectionBackColor = [System.Drawing.Color]::Yellow
         }
     }
     
-    $richTextBox.Select($tyPEVAluesETtiNg, $formatFolDERValuEpAreNt)
+    $richTextBox.Select($ObjectTraceRecord, $NodeFlagTaskStatus)
     $richTextBox.HideSelection = $false
     $richTextBox.ResumeLayout()
 }
 
-function rEdo-cOntEXTFIlTeRTHReAdFOlDER {
+function Enter-DataProcessFormatCount {
     param (
         [System.Windows.Forms.Form]$modalForm,
         [string]$type
@@ -5302,32 +5302,32 @@ function rEdo-cOntEXTFIlTeRTHReAdFOlDER {
     $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Visible = $type -ieq "Filename"
 }
 
-function WritE-RoWsTreamHeaderOutput {
+function Lock-TimeClientFilter {
     param (
         [System.Windows.Forms.Form]$modalForm
     )
 
-    $QueUEVeRsIoNSOUrcepAram = $modalForm.Controls["cmbSearchPatternType"].SelectedItem
+    $SourceProcessCacheStack = $modalForm.Controls["cmbSearchPatternType"].SelectedItem
 
-    if ($queuEVeRSionSOuRcEpAraM -ieq "Content" -Or $quEuevERSIonsouRCEparAM -ieq "Filename") {
-        $dRIvErstAckName = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
-        if ([string]::IsNullOrEmpty($dRiveRSTACKNAmE)) {
-            Pop-haNdlEvaLueclieNT "Regexp pattern is required"
+    if ($SourceProcessCacheStack -ieq "Content" -Or $SourceProcessCacheStack -ieq "Filename") {
+        $TraceFlagKey = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
+        if ([string]::IsNullOrEmpty($TraceFlagKey)) {
+            Hide-ObjectFormatBufferOption "Regexp pattern is required"
             return $false
         }
 
-        if (-not (MOunt-mEThodpROfILeTOKEN $DriveRsTAcknAME)) { 
-            pop-hanDlevAlueclIENT "Invalid regexp pattern: $dRIVERSTaCKnaME"
+        if (-not (Submit-TaskOutputActionTime $TraceFlagKey)) { 
+            Hide-ObjectFormatBufferOption "Invalid regexp pattern: $TraceFlagKey"
             return $false   
         }
     }
-    if ($QueuevErsiONsourcePaRAm -ieq "Content") {
-        $PrOFILereSULtfoLDercoMmAnD = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text.Trim()
+    if ($SourceProcessCacheStack -ieq "Content") {
+        $StackMessageMethodHandle = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text.Trim()
 
-        if ($pROFIlEReSUltFOLdERCOMmanD) {
-            $ARRaYroWtimEpAraM = sWItCH-fiLelEnGThAcTIOnqUeuE -str $PROFIlERESULTFoLdERCOMmAND
-            if ($null -eq $arrAYROwtIMeParAm -or $ARrAYROwtImepAram -lt 0) {
-                POP-HAndLeValUECliEnT "Invalid max content length: $PROfIleRESuLTFoldERCOmMAND" 
+        if ($StackMessageMethodHandle) {
+            $ParentItemKey = Rename-ArrayFilterCount -str $StackMessageMethodHandle
+            if ($null -eq $ParentItemKey -or $ParentItemKey -lt 0) {
+                Hide-ObjectFormatBufferOption "Invalid max content length: $StackMessageMethodHandle" 
                 return $false
             }
         }
@@ -5336,22 +5336,22 @@ function WritE-RoWsTreamHeaderOutput {
     }
 
 
-    if ($quEUeverSIoNsouRcEparaM -ieq "Filename") {
-        $lIMiTrEcoRDqUeRYLeNgTH = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text.Trim()
-        $tOkEnTYPEvERsIOncontExt = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text.Trim()
+    if ($SourceProcessCacheStack -ieq "Filename") {
+        $QueryTableDriverLength = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text.Trim()
+        $TraceBufferRecord = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text.Trim()
 
-        if (-not [string]::IsNullOrEmpty($LImitreCordqUErylENGTH)) {
-            $COMmANDiNdeXtAsk = INVoKE-coUnTiNdeXsouRcegROup -size $LIMiTreCoRDqUERYLENgTH
-            if ($null -eq $CoMmaNDINDeXtasK -or $comMANDindexTAsK -lt 0) {
-                pOP-haNDLEvALuECLieNT "Invalid Min file size: $lImiTrEcOrDQUErYleNgtH" 
+        if (-not [string]::IsNullOrEmpty($QueryTableDriverLength)) {
+            $SourceGroupNameObject = Skip-VersionValueType -size $QueryTableDriverLength
+            if ($null -eq $SourceGroupNameObject -or $SourceGroupNameObject -lt 0) {
+                Hide-ObjectFormatBufferOption "Invalid Min file size: $QueryTableDriverLength" 
                 return $false
             }
         }
 
-        if (-not [string]::IsNullOrEmpty($tOkentYpeVerSIoNCOntExT)) {
-            $engInESiZeverSiOnARray = invoKe-coUNtINdexSoUrCEgrOUP -size $tokEnTypEVeRSIOncoNtEXt
-            if ($null -eq $eNgIneSiZeveRsIoNArraY -or $enGInesizEVeRSionarrAY -lt 0) {
-                POP-HAnDlevAlUEcLIENT "Invalid Max file size: $TOkeNtYPEVersIONCONteXT" 
+        if (-not [string]::IsNullOrEmpty($TraceBufferRecord)) {
+            $KeyFieldCacheReport = Skip-VersionValueType -size $TraceBufferRecord
+            if ($null -eq $KeyFieldCacheReport -or $KeyFieldCacheReport -lt 0) {
+                Hide-ObjectFormatBufferOption "Invalid Max file size: $TraceBufferRecord" 
                 return $false
             }
         }
@@ -5359,63 +5359,63 @@ function WritE-RoWsTreamHeaderOutput {
         return $true
     }
 
-    Pop-HAndLEVAluECLIent "Invalid search pattern type: $queuevERSiOnSOurCEParAM"
+    Hide-ObjectFormatBufferOption "Invalid search pattern type: $SourceProcessCacheStack"
 
     return $false
 }
 
-function set-reSuLTLockleNgTHtabLE {
+function Test-ItemReportVersion {
     param(
         [System.Windows.Forms.Form]$modalForm
     )
 
-    $KeYInPUTreCoRD = $modalForm.Controls["cmbSearchPatternType"].SelectedItem
+    $LockErrorRecordStream = $modalForm.Controls["cmbSearchPatternType"].SelectedItem
 
-    $VeRsIONLiMItleVelopTion = @{
-        Type = $kEyInPUTRecOrd
+    $StatusKeyItemDriver = @{
+        Type = $LockErrorRecordStream
     }
 
-    $eveNtReCOrDPARaMFIElD = $modalForm.Tag.mode
-    $EVeNTCLIENTCOntExTquerY = $modalForm.Tag.currentRow
+    $LimitErrorDateData = $modalForm.Tag.mode
+    $OutputIdStatusEngine = $modalForm.Tag.currentRow
     
-    if ($EvenTReCORdPARAMFIELd -eq "add") { $VeRsIoNlimITLEVeloptION.Selected = $true }
-    else { $VeRsIONlImItleveloptIoN.Selected = [bool]$evENTCliENtcoNTExtQuERy.DataBoundItem["Selected"] }
+    if ($LimitErrorDateData -eq "add") { $StatusKeyItemDriver.Selected = $true }
+    else { $StatusKeyItemDriver.Selected = [bool]$OutputIdStatusEngine.DataBoundItem["Selected"] }
 
-    if ($KeYinputREcOrd -ieq "Content") {
-        $vErsIonLimITleveloPtION.Pattern = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
-        $verSiONlIMiTlEvElOption.Desc = $modalForm.Controls["txtSearchDesc"].Text.Trim()
-        $VErSIONLIMiTlEvELOptIon.IncludedMasks = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternIncludedFileMasks"].Text.Trim()
-        $VeRSIoNLiMiTlevElopTION.ExcludedMasks = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternExcludedFileMasks"].Text.Trim()
-        $VErSiOnliMitlEvELOpTioN.MaxContentLength = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text.Trim()
+    if ($LockErrorRecordStream -ieq "Content") {
+        $StatusKeyItemDriver.Pattern = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
+        $StatusKeyItemDriver.Desc = $modalForm.Controls["txtSearchDesc"].Text.Trim()
+        $StatusKeyItemDriver.IncludedMasks = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternIncludedFileMasks"].Text.Trim()
+        $StatusKeyItemDriver.ExcludedMasks = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternExcludedFileMasks"].Text.Trim()
+        $StatusKeyItemDriver.MaxContentLength = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text.Trim()
     }
-    elseif ($KeYinpuTreCord -ieq "Filename") {
-        $VERsiOnlImiTlEVElOPtION.Pattern = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
-        $vErsIONlImitLevelOPTIoN.Desc = $modalForm.Controls["txtSearchDesc"].Text.Trim()
-        $VeRSIONlImiTLEVeloPTIOn.MinFileSize = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text.Trim()
-        $vERsiOnliMItLeveLoPTIoN.MaxFileSize = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text.Trim()
+    elseif ($LockErrorRecordStream -ieq "Filename") {
+        $StatusKeyItemDriver.Pattern = $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text.Trim()
+        $StatusKeyItemDriver.Desc = $modalForm.Controls["txtSearchDesc"].Text.Trim()
+        $StatusKeyItemDriver.MinFileSize = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text.Trim()
+        $StatusKeyItemDriver.MaxFileSize = $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text.Trim()
     }
     else {
         return $null
     }
 
-    return $vERSIONlIMItlEVELoptIon
+    return $StatusKeyItemDriver
 }
 
-function undO-tHREADvalUEkEyerrOr {
+function Resize-TimeLockSession {
     param (
         [System.Windows.Forms.DataGridViewRow]$currentRow,
         [hashtable]$data
     )
 
-    $cOUnTtOkENiNdExENGINe = $ScRipt:iNPUtVerSioncOLUMNmetHod.gridSearchPatterns
+    $GroupSessionResult = $script:FolderCacheNodeRow.gridSearchPatterns
 
     if (-not $data.ContainsKey("Type") -or -not $data.ContainsKey("Pattern")) { return }
 
-    if (-not $currentRow) { UNDO-INdeXenTRYoBjECTEngine -grid $CoUnTtOkenInDeXenGInE -values $data -selectAddedRow $true }
-    else { UNLoCK-PaRAmHEaDerCOmMaND -grid $cOUNtTOKeniNdexeNgInE -row $currentRow -values $data }
+    if (-not $currentRow) { Close-ReportObjectEngine -grid $GroupSessionResult -values $data -selectAddedRow $true }
+    else { Receive-VersionFilterOption -grid $GroupSessionResult -row $currentRow -values $data }
 }
 
-function skip-noDecontExtEveNt {
+function Open-MethodThreadType {
     param (
         [System.Windows.Forms.DataGridViewRow]$row,
         [System.Windows.Forms.Form]$modalForm
@@ -5423,414 +5423,414 @@ function skip-noDecontExtEveNt {
 
     if ($null -eq $row) { return $null }
 
-    $MODeArRaYRanGEMEsSaGe = $row.Cells["Type"].Value
-    $IteMnaMEResUltactiOn = $row.Cells["Pattern"].Value
-    $PAthoPtiondRIvEr = $row.Cells["Desc"].Value
-    $STaTEerROrtOKeN = $row.Cells["IncludedMasks"].Value
-    $OpTionfiltERNOdEhaNDlE = $row.Cells["ExcludedMasks"].Value
-    $CEllPARAMCOmmandrAnge = $row.Cells["MaxContentLength"].Value
-    $OptiOnVALuereSult = $row.Cells["MinFileSize"].Value
-    $PattErnTRaCeNaMEItEM = $row.Cells["MaxFileSize"].Value
+    $ConfigDriverEvent = $row.Cells["Type"].Value
+    $ScriptValueRecordset = $row.Cells["Pattern"].Value
+    $CountOptionCache = $row.Cells["Desc"].Value
+    $DestinationSettingFlagTarget = $row.Cells["IncludedMasks"].Value
+    $CacheCountLogPath = $row.Cells["ExcludedMasks"].Value
+    $CellFilterGroupContext = $row.Cells["MaxContentLength"].Value
+    $RangeTypeRecordset = $row.Cells["MinFileSize"].Value
+    $RecordsetDestinationCell = $row.Cells["MaxFileSize"].Value
 
-    REdo-cOntextFiLtERThREadFolder -modalForm $modalForm -type $moDeARRAYRangEMEssAGe
+    Enter-DataProcessFormatCount -modalForm $modalForm -type $ConfigDriverEvent
 
-    if ($MODeArRaYrAngemESsaGe -ieq "Content") {
-        $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text = $itEmnAmEResuLtACTioN
-        $modalForm.Controls["txtSearchDesc"].Text = $PatHOpTiONdRIvER
-        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternIncludedFileMasks"].Text = $STaTeerrOrtOKEn
-        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternExcludedFileMasks"].Text = $OpTIonfiltErNODeHAndLE
-        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text = $CEllpARAmCommANdRANGE
+    if ($ConfigDriverEvent -ieq "Content") {
+        $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text = $ScriptValueRecordset
+        $modalForm.Controls["txtSearchDesc"].Text = $CountOptionCache
+        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternIncludedFileMasks"].Text = $DestinationSettingFlagTarget
+        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternExcludedFileMasks"].Text = $CacheCountLogPath
+        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxContentLength"].Text = $CellFilterGroupContext
     }
-    elseif ($mOdeArrAyRaNGEMesSAgE -ieq "Filename") {
-        $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text = $iteMnAmeREsUltACTioN
-        $modalForm.Controls["txtSearchDesc"].Text = $pAtHOPtioNdriver
-        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text = $optIoNvAluEReSult
-        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text = $pATTErNTRaceNaMeIteM
+    elseif ($ConfigDriverEvent -ieq "Filename") {
+        $modalForm.Controls["patternsSplitContainer"].Panel1.Controls[0].Controls["txtSearchPattern"].Text = $ScriptValueRecordset
+        $modalForm.Controls["txtSearchDesc"].Text = $CountOptionCache
+        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMinFileSize"].Text = $RangeTypeRecordset
+        $modalForm.Controls["gbPatternLimits"].Controls["txtPatternMaxFileSize"].Text = $RecordsetDestinationCell
     }
 
     return $true
 }
 
-function COMpResS-CHILDPROFILEeVeNTKeY {
-    $lImiTTYPEoPtIOnMetHod = $scRIpt:iNpUTveRsiOncOluMnMetHoD.gridSearchPatterns
-    COPY-CoUNtbUfFerComMANDengInE -grid $lIMiTTyPEOptIoNMetHod
+function Group-HeaderSizeDate {
+    $CountLockError = $script:FolderCacheNodeRow.gridSearchPatterns
+    Compress-OptionThreadParam -grid $CountLockError
 }
 
 
-function sHow-rANGeLeVeLNaMe {
-    $iNDExsourCEfiLTER = $SCRipt:inpUtvErsioNcolumNMEtHoD.gridSearchPatterns
-    syNC-KEYFoldermODE -Grid $InDEXsOurCEFIlTer 
+function Lock-RecordsetFormatLog {
+    $ModeDateTarget = $script:FolderCacheNodeRow.gridSearchPatterns
+    Copy-EntryRecordFolder -Grid $ModeDateTarget 
 }
 
-function ClEar-hANdLecoUntScrIpTFiLTEr {
+function New-FolderIndexSettingTime {
     param (
         [hashtable[]]$searchPatterns
     )
 
     if (-not $searchPatterns) { 
-        ShoW-RAnGelEVeLNamE
+        Lock-RecordsetFormatLog
         return 
     }
 
-    foreach ($quERYsTaTeLiST in $searchPatterns) {
-        uNdO-ThREADvAluEKEYERrOR -currentRow $null -data $qUERystAtElIsT
+    foreach ($CountQueryFolderPath in $searchPatterns) {
+        Resize-TimeLockSession -currentRow $null -data $CountQueryFolderPath
     }
 
 
-    SElECT-staCKsETTINgPArEnt -grid $SCrIpT:InpuTVersioNCOLUMnMeThOD.gridSearchPatterns -rowIndex 0
+    Send-DateContextMethod -grid $script:FolderCacheNodeRow.gridSearchPatterns -rowIndex 0
 }
-function moUnt-flagtRAcEcoNtExt {
+function Hide-HeaderParentLevelIndex {
     param (
         [System.Windows.Forms.Form]$form,
         [System.Windows.Forms.Control]$container
     )
 
-    $DatEsTaTeOpTioN = eNter-kEYreCOrDSETaRRaY
+    $HandleDateArray = Redo-StackChildCountAction
 
-    $cELllEVelsTReamiNdex = { 
-        opEN-TOKeNtypEfoldeR -form $form -mode "edit" | Out-Null 
+    $ScriptStatusThread = { 
+        Invoke-DataRecordsetArrayTask -form $form -mode "edit" | Out-Null 
     }
 
-    $traCeCoUnTKEy = {
-        if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Insert) { open-tOkENTypefOLdER -form $form -mode "add" | Out-Null }
+    $IndexNameValueParent = {
+        if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Insert) { Invoke-DataRecordsetArrayTask -form $form -mode "add" | Out-Null }
         elseif ($_.KeyCode -eq [System.Windows.Forms.Keys]::Enter) { 
-            opeN-TOKenTypeFOlDER -form $form -mode "edit" | Out-Null 
+            Invoke-DataRecordsetArrayTask -form $form -mode "edit" | Out-Null 
             $_.SuppressKeyPress = $true
         }
     }
 
-    $lEVELTiMEQUEuE = @(
+    $ParamInputTraceMode = @(
         @{ 
             "type"    = "button"
             "name"    = "Add"
             "width"   = 60
-            "height"  = $EnTrYSETTINgtARgetCOUNT + 2 
-            "onClick" = { OpeN-tOkEntyPEfolDEr -form $form -mode "add" | Out-Null }
+            "height"  = $MethodTargetStatus + 2 
+            "onClick" = { Invoke-DataRecordsetArrayTask -form $form -mode "add" | Out-Null }
         },
 
         @{ 
             "type"    = "button"
             "name"    = "Edit"
             "width"   = 60
-            "height"  = $EnTRYsETtINGtArGEtcOUNt + 2 
-            "onClick" = { oPen-toKENtyPEfOldEr -form $form -mode "edit" | Out-Null }
+            "height"  = $MethodTargetStatus + 2 
+            "onClick" = { Invoke-DataRecordsetArrayTask -form $form -mode "edit" | Out-Null }
         },
 
         @{ 
             "type"    = "button"
             "name"    = "Remove"
             "width"   = 60
-            "height"  = $entRySEtTiNGtarGEtcOUnt + 2 
+            "height"  = $MethodTargetStatus + 2 
             "onClick" = { 
-                OPEN-PArENTOptioNstaTUs | Out-Null 
-                $SCrIpT:SoUrcEVERSIONActiON.session.unsaved = $true
+                Add-FilterCellPattern | Out-Null 
+                $script:ArrayValueDriver.session.unsaved = $true
             }
         }
     )
 
-    $TraCEoUTputFiELDLEVel = COMpare-fILteRFielDcoNtext `
+    $VersionSettingType = Stop-BufferTypeSource `
         -Container $container `
-        -Columns $dAteSTateoPTiON `
-        -Buttons $LEVELtiMEQuEue `
-        -HeaderLabelHeight $eNtrYSEttInGtARgeTCoUNt `
+        -Columns $HandleDateArray `
+        -Buttons $ParamInputTraceMode `
+        -HeaderLabelHeight $MethodTargetStatus `
         -HeaderLabelWidth 100 `
-        -PaddingTop $FiLeVALUeloCkSCrIPT `
-        -PaddingBottom $ROWNodeTypE `
-        -PaddingLeft $filteRTASkFIlesettiNG `
-        -PaddingRight $tasKchiLDSTATUS `
+        -PaddingTop $LogGroupValue `
+        -PaddingBottom $TargetFolderEngine `
+        -PaddingLeft $ModeProcessLimitDriver `
+        -PaddingRight $SourceStateStack `
         -HeaderLabelText "Search Locations:" `
         -HeaderLabelTooltip "Locations to search. If specified host only, will try to resolve all shared folders" `
         -ReadOnly $true `
         -MultiSelect $true `
         -CheckboxColumn "Selected" `
         -DefaulExportFileName "locations.csv" `
-        -OnKeyDown $TRaCecOUNTkEy `
-        -OnCellDoubleClick $CELllEVELStReaminDeX
+        -OnKeyDown $IndexNameValueParent `
+        -OnCellDoubleClick $ScriptStatusThread
 
-    $ScRIpT:inPutVERSionColumNmethod.gridLocations = $TrAcEOUTPutFieldlEveL
+    $script:FolderCacheNodeRow.gridLocations = $VersionSettingType
 }
 
-function ENTER-kEYReCordSetarrAY {
+function Redo-StackChildCountAction {
 
-    $NOdEdriveRcelL = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $NODEDRIvercELl.Name = "Type"
-    $NODEdRiVerCELl.HeaderText = "Type"
-    $nOdEdRiveRceLL.FillWeight = 20
-    $NodedRIVErCELl.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $InputCountCellRange = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $InputCountCellRange.Name = "Type"
+    $InputCountCellRange.HeaderText = "Type"
+    $InputCountCellRange.FillWeight = 20
+    $InputCountCellRange.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $LIMiTDAtainDex = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $LIMiTdaTAIndEx.Name = "Value"
-    $liMitdAtaiNDEX.HeaderText = "Value"
-    $LiMiTdATAIndex.FillWeight = 140
-    $lImITDAtaiNDeX.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $FormatStreamIndexItem = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $FormatStreamIndexItem.Name = "Value"
+    $FormatStreamIndexItem.HeaderText = "Value"
+    $FormatStreamIndexItem.FillWeight = 140
+    $FormatStreamIndexItem.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $mOdERepoRttrAce = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $moDErePORTTraCe.Name = "Desc"
-    $MODEREPOrtTraCE.HeaderText = "Desc"
-    $MODEREpOrttraCe.FillWeight = 40
-    $MOderePOrttrAce.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $CacheOptionParent = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $CacheOptionParent.Name = "Desc"
+    $CacheOptionParent.HeaderText = "Desc"
+    $CacheOptionParent.FillWeight = 40
+    $CacheOptionParent.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    return $($noDEDRiveRCell, $lImItDATAINdEx, $MOdeREpORtTraCe)
+    return $($InputCountCellRange, $FormatStreamIndexItem, $CacheOptionParent)
 }
 
-function Open-tOKentyPEFolDEr {
+function Invoke-DataRecordsetArrayTask {
     param (
         [System.Windows.Forms.Form]$form,   
         [string]$mode)
 
-    $aCTiONFiLEtYPEStATUs = $scRipt:INpuTVersioncOluMnMetHoD.gridLocations
-    $outPuTCaCHEMesSage = $aCTIONFIlETYPESTatuS.CurrentRow
+    $TableRangeKeyAction = $script:FolderCacheNodeRow.gridLocations
+    $CacheNameMethodParent = $TableRangeKeyAction.CurrentRow
 
-    $nodeChilDField = New-Object System.Windows.Forms.Form
+    $ErrorArrayState = New-Object System.Windows.Forms.Form
 
-    $nODEchILdFIELD.Tag = @{
+    $ErrorArrayState.Tag = @{
         mode       = $mode
-        currentRow = $OUTPUTCACHEmeSsaGe
+        currentRow = $CacheNameMethodParent
     }
     
-    $NodEcHildFIeld.Text = if ($mode -eq "add") { "Add Location" } else { "Edit Location" }
-    $noDECHILDfIElD.StartPosition = "CenterParent"
-    $NODechILDFIEld.Width = 400
-    $nODeCHilDfield.Height = 250
-    $NoDeCHILDfIeLD.MinimumSize = "250,250"
-    $NodECHILdField.KeyPreview = $true
-    $NoDeCHiLDfieLd.Add_KeyDown({ if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { $this.Close() } })
+    $ErrorArrayState.Text = if ($mode -eq "add") { "Add Location" } else { "Edit Location" }
+    $ErrorArrayState.StartPosition = "CenterParent"
+    $ErrorArrayState.Width = 400
+    $ErrorArrayState.Height = 250
+    $ErrorArrayState.MinimumSize = "250,250"
+    $ErrorArrayState.KeyPreview = $true
+    $ErrorArrayState.Add_KeyDown({ if ($_.KeyCode -eq [System.Windows.Forms.Keys]::Escape) { $this.Close() } })
     
-    $BUFfeRinPUtrEpOrt = $NodEcHildFiELD.ClientSize.Width - $FIltERtAsKfILeSETtIng - $TaSKChiLDstaTus
+    $HeaderProcessNameRange = $ErrorArrayState.ClientSize.Width - $ModeProcessLimitDriver - $SourceStateStack
     
-    $THREAdoUtpUTHEadeR = New-Object System.Windows.Forms.Label
-    $tHREAdoutPutHEADEr.Name = "lbLocationType"
-    $THReadoUTPuThEader.Text = "Location Type*:"
-    $ThReAdoutpUtHeADeR.Top = $filEVaLUeLOCKScRIPT
-    $thREADOutpUThEAder.Left = $FILterTASkFIlESEttiNG
-    $THreADouTPuthEAdER.Height = $eNTrYSEtTiNGTARgeTcOUnt
-    $ThreadOUTPUTHEAder.Width = $bufFEriNpuTREporT
-    $THrEAdOutpUTheaDeR.AutoEllipsis = $true
-    $ThreADOutPUtHEADEr.Anchor = "Top, Left, Right"
-    $nOdecHiLdfIeld.Controls.Add($thrEADoUTPuTHeaDEr)
+    $OutputDestinationIndex = New-Object System.Windows.Forms.Label
+    $OutputDestinationIndex.Name = "lbLocationType"
+    $OutputDestinationIndex.Text = "Location Type*:"
+    $OutputDestinationIndex.Top = $LogGroupValue
+    $OutputDestinationIndex.Left = $ModeProcessLimitDriver
+    $OutputDestinationIndex.Height = $MethodTargetStatus
+    $OutputDestinationIndex.Width = $HeaderProcessNameRange
+    $OutputDestinationIndex.AutoEllipsis = $true
+    $OutputDestinationIndex.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($OutputDestinationIndex)
 
-    $pROFILEcOnFigSOuRCeStrEAM = New-Object System.Windows.Forms.ComboBox
-    $pROFileConFiGSoUrCESTReam.Name = "cmbLocationType"
-    $PrOFilecOnFiGSOURcEsTReam.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
-    $pROfiLECOnFIgSOurCESTrEAm.Top = $ThReAdOUtPutHEader.Bottom
-    $profIlEcOnFIGSOUrcEStREam.Left = $filTertaSkfiLeseTtiNg
-    $PRoFiLECOnFIgSouRcEStreAM.Height = $QuEueCOnFIgDriverTime
-    $profIlEconFigsouRcEsTREam.Width = $bUfFERiNPutRePorT
-    $pROfiLecoNFIGsourCeStREaM.Items.Add("Folder")
-    $PROfileConfIGsOURceSTReAM.Items.Add("IP range")
-    $profiLeconFigsOuRceSTREAm.Items.Add("Host")
-    $pROFilEConfIgSouRCeSTreAm.Text = "Folder"
-    $pROfiLecONFIgSOUrCEstrEAm.Anchor = "Top, Left, Right"
-    $nodECHiLdFIElD.Controls.Add($ProfileConfiGsoURcESTream)
+    $OptionChildParam = New-Object System.Windows.Forms.ComboBox
+    $OptionChildParam.Name = "cmbLocationType"
+    $OptionChildParam.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
+    $OptionChildParam.Top = $OutputDestinationIndex.Bottom
+    $OptionChildParam.Left = $ModeProcessLimitDriver
+    $OptionChildParam.Height = $TableDriverTraceData
+    $OptionChildParam.Width = $HeaderProcessNameRange
+    $OptionChildParam.Items.Add("Folder")
+    $OptionChildParam.Items.Add("IP range")
+    $OptionChildParam.Items.Add("Host")
+    $OptionChildParam.Text = "Folder"
+    $OptionChildParam.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($OptionChildParam)
     
-    $profIlEcoNfIgSouRceStreAM.Add_SelectedIndexChanged({
+    $OptionChildParam.Add_SelectedIndexChanged({
             param($s, $e)
-            $pRoCESSSizeObJecTrePOrT = $s.SelectedItem
-            SyNC-cOuNtFILEcOunt -modalForm $noDechildFiElD -type $PrOCeSssizeOBJeCTREPOrT
+            $ProfileArrayCommandError = $s.SelectedItem
+            Close-NodeParentIndexEvent -modalForm $ErrorArrayState -type $ProfileArrayCommandError
         })    
     
-    $inputbuffeRcOmMANdoUTpUT = New-Object System.Windows.Forms.Label
-    $INputBUFfeRcOMMaNdOutpUT.Name = "lbFolderPath"
-    $inpUtBuFfErcomMaNdoutput.Text = "Folder Path*:"
-    $inPutbUfFErCOmmandOUTpUT.Top = $pRofIlecOnFigSoURcEstrEAM.Bottom + $fOlDeRmodECAcHE
-    $iNPutBUffERCOMMandoUtput.Left = $FiLTERTaSKFilESettiNg
-    $inPUTBuFFErcomMaNdoUtPUT.Height = $ENTrysettIngtaRGeTcOUnT
-    $INpuTBuFFerCOMMaNDOutPuT.Width = $bufFerInPUtrEpORT
-    $iNpUTBuffercOmmANDOutPUt.Anchor = "Top, Left, Right"
-    $iNpuTbUffErComManDouTput.AutoEllipsis = $true
-    $nodEChiLdfiElD.Controls.Add($InputBuFfERCOmMaNDOUtpUt)
-    $fOLdERoPTiONsetTinGtaBlE = New-Object System.Windows.Forms.ToolTip
-    $fOLdErOPtIONSettINgtaBLE.SetToolTip($inPUtbUffeRcommandouTpUt, "Folder Path. Must be a valid local or UNC path (like \\server\share). Not just a host name")
-    $FOLdeRoPtiONSEtTinGtAblE.IsBalloon = $true
+    $SourceStreamList = New-Object System.Windows.Forms.Label
+    $SourceStreamList.Name = "lbFolderPath"
+    $SourceStreamList.Text = "Folder Path*:"
+    $SourceStreamList.Top = $OptionChildParam.Bottom + $ArrayLimitListSource
+    $SourceStreamList.Left = $ModeProcessLimitDriver
+    $SourceStreamList.Height = $MethodTargetStatus
+    $SourceStreamList.Width = $HeaderProcessNameRange
+    $SourceStreamList.Anchor = "Top, Left, Right"
+    $SourceStreamList.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($SourceStreamList)
+    $CellListValueThread = New-Object System.Windows.Forms.ToolTip
+    $CellListValueThread.SetToolTip($SourceStreamList, "Folder Path. Must be a valid local or UNC path (like \\server\share). Not just a host name")
+    $CellListValueThread.IsBalloon = $true
     
-    $PAtTerNKEyOPTiOntype = New-Object System.Windows.Forms.TextBox
-    $pATTeRNkEYOPtiOntYPE.Name = "txtFolderPath"
-    $PATtErNKeyoPtIontype.Top = $InPUtbuffErcoMMAndoUTpuT.Bottom
-    $PAtTernkEYOptIontYpe.Left = $FiLTertAskFiLESeTtING
-    $PAtTERnKeYOPTIONTyPE.Height = $qUeuECoNfIGDrIvERTime
-    $pATTeRnKEYopTIonTyPe.Width = $buffERInputrepoRT - 80
-    $patTernkeYOPtiOnTYpE.Anchor = "Top, Left, Right"
-    $NodECHildFiElD.Controls.Add($pATteRnkeYOPTiontype)
+    $FilterEventRecordsetCache = New-Object System.Windows.Forms.TextBox
+    $FilterEventRecordsetCache.Name = "txtFolderPath"
+    $FilterEventRecordsetCache.Top = $SourceStreamList.Bottom
+    $FilterEventRecordsetCache.Left = $ModeProcessLimitDriver
+    $FilterEventRecordsetCache.Height = $TableDriverTraceData
+    $FilterEventRecordsetCache.Width = $HeaderProcessNameRange - 80
+    $FilterEventRecordsetCache.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($FilterEventRecordsetCache)
 
-    $mODEDATaCoNteXtSizE = New-Object System.Windows.Forms.Button
-    $MODeDATACONtEXtSizE.Name = "btnFolderBrowse"
-    $ModEDaTacoNTeXTSizE.Text = "Browse..."
-    $ModEDaTAcontexTSizE.Top = $PAttERNKeyOpTiOntyPe.Top - 1
-    $MODeDatACoNteXTsIze.Left = $pATteRNkeYOPtioNtype.Right - 2
-    $modEdataCONtEXTSize.Width = 80
-    $modedATACOnTExTSIZE.Height = $pAtTERnkEYoPtionTYPe.Height + 2 
-    $modedataCoNteXTsIZe.Anchor = "Top, Right"
-    $noDEChildfIEld.Controls.Add($modEDATACoNTeXtsIze)
+    $ProcessContextCacheClient = New-Object System.Windows.Forms.Button
+    $ProcessContextCacheClient.Name = "btnFolderBrowse"
+    $ProcessContextCacheClient.Text = "Browse..."
+    $ProcessContextCacheClient.Top = $FilterEventRecordsetCache.Top - 1
+    $ProcessContextCacheClient.Left = $FilterEventRecordsetCache.Right - 2
+    $ProcessContextCacheClient.Width = 80
+    $ProcessContextCacheClient.Height = $FilterEventRecordsetCache.Height + 2 
+    $ProcessContextCacheClient.Anchor = "Top, Right"
+    $ErrorArrayState.Controls.Add($ProcessContextCacheClient)
 
-    $modeDaTAConTExTSiZe.Add_Click({
+    $ProcessContextCacheClient.Add_Click({
             param($s, $e)
 
-            $tIMEdesTinaTIontabLELEVel = $s.Parent.Controls["txtFolderPath"]
-            $stAtushEaderpaRAm = New-Object System.Windows.Forms.FolderBrowserDialog
+            $BufferFormatVersion = $s.Parent.Controls["txtFolderPath"]
+            $FileContextSource = New-Object System.Windows.Forms.FolderBrowserDialog
 
-            if ([System.IO.Directory]::Exists($tIMEdEstINaTioNTableLevEL.Text)) { $StatusHeADErpaRaM.SelectedPath = $TimeDestiNATioNTABlEleVEl.Text }
+            if ([System.IO.Directory]::Exists($BufferFormatVersion.Text)) { $FileContextSource.SelectedPath = $BufferFormatVersion.Text }
 
-            if ($stAtUSheADeRpAram.ShowDialog() -eq "OK") {
-                $timEdesTiNATiOntAblElEvEl.Text = $staTusHeAdErPaRam.SelectedPath
+            if ($FileContextSource.ShowDialog() -eq "OK") {
+                $BufferFormatVersion.Text = $FileContextSource.SelectedPath
             }
         }) 
     
     
-    $LoCkTRaCECOnFIgbUFfer = New-Object System.Windows.Forms.Label
-    $LocKTraCECoNFIgbuFfer.Name = "lbStartIp"
-    $lOCKTrACEcONfIGBuFFER.Text = "Start IP*:"
-    $LoCktraCECONfigBuffER.Top = $pROFIlEcoNFIgSOuRcEsTreAM.Bottom + $FolDerMOdECacHE
-    $lOCKTRaCeConFigBUfFER.Left = $FILTErTASkFiLeSeTTIng
-    $lOCkTrAcEConfIgbuffEr.Height = $eNtRYSETTINGTArgetCOUNt
-    $LOCKTRacECOnFigbUfFEr.Width = 100
-    $loCKTrACeCONfigbUfFer.AutoEllipsis = $true
-    $NodeCHilDFIELD.Controls.Add($LOcktRACecoNFIGbUfFEr)
+    $ValueThreadReportKey = New-Object System.Windows.Forms.Label
+    $ValueThreadReportKey.Name = "lbStartIp"
+    $ValueThreadReportKey.Text = "Start IP*:"
+    $ValueThreadReportKey.Top = $OptionChildParam.Bottom + $ArrayLimitListSource
+    $ValueThreadReportKey.Left = $ModeProcessLimitDriver
+    $ValueThreadReportKey.Height = $MethodTargetStatus
+    $ValueThreadReportKey.Width = 100
+    $ValueThreadReportKey.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($ValueThreadReportKey)
     
-    $QueUeStatuSFoLdERarraY = New-Object System.Windows.Forms.TextBox
-    $qUeuESTATuSfolDERaRray.Name = "txtStartIp"
-    $qUeUeStATuSFOlDerarRAy.Top = $LocKTRACEcOnfiGbuFFer.Bottom
-    $qUeUEsTAtuSFOldeRArRay.Left = $fILteRtasKFIlEseTting
-    $quEUEsTatUsfOlderARRAY.Height = $QUEUeConfIgDRivErTIMe
-    $qUEUEsTatUSFOLDErARray.Width = 100
-    $NOdECHILDFIeLd.Controls.Add($quEuEStAtuSfolDErArrAY)
+    $RecordsetNameTokenStatus = New-Object System.Windows.Forms.TextBox
+    $RecordsetNameTokenStatus.Name = "txtStartIp"
+    $RecordsetNameTokenStatus.Top = $ValueThreadReportKey.Bottom
+    $RecordsetNameTokenStatus.Left = $ModeProcessLimitDriver
+    $RecordsetNameTokenStatus.Height = $TableDriverTraceData
+    $RecordsetNameTokenStatus.Width = 100
+    $ErrorArrayState.Controls.Add($RecordsetNameTokenStatus)
 
 
-    $TyPeFIelDlenGThColUMN = New-Object System.Windows.Forms.Label
-    $TYPEFIElDLEngThcoLUMN.Name = "lbEndIp"
-    $TYpeFielDlEnGtHCOluMn.Text = "End IP*:"
-    $TyPefiELDLENgtHCoLuMN.Top = $pRofILeConfiGsourCeStREAM.Bottom + $foldERmodeCaCHe
-    $tYpeFIeldLenGTHCoLUmn.Left = $LoCkTrAceconfiGBuffEr.Right + $TAbLECOUNTFoRMAT
-    $TYpEfielDLeNgthcolumn.Height = $ENtrYseTTinGTargeTcOUNt
-    $tYPEfiElDLeNgThColumn.Width = 100
-    $tyPEFielDLenGtHCOlUMn.AutoEllipsis = $true
-    $nOdECHIlDfiELd.Controls.Add($TypefieldlEngThcoluMN)
+    $LockBufferKey = New-Object System.Windows.Forms.Label
+    $LockBufferKey.Name = "lbEndIp"
+    $LockBufferKey.Text = "End IP*:"
+    $LockBufferKey.Top = $OptionChildParam.Bottom + $ArrayLimitListSource
+    $LockBufferKey.Left = $ValueThreadReportKey.Right + $ChildPatternThreadArray
+    $LockBufferKey.Height = $MethodTargetStatus
+    $LockBufferKey.Width = 100
+    $LockBufferKey.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($LockBufferKey)
 
-    $qUEUEfIelDHanDleNOde = New-Object System.Windows.Forms.TextBox
-    $QUEuEfieLdhaNdLeNoDE.Name = "txtEndIp"
-    $qUEUEFIelDHANdLeNoDE.Top = $TyPeFieLdLeNgTHcoLUMN.Bottom
-    $quEUEfieldhAndLenODE.Left = $lOCktRAceCOnFIGBuFfeR.Right + $TabLecOuNtfoRMat
-    $qUeUEfIELDHANdlENOdE.Height = $qUeUECONFIGdRiVertiME
-    $QUEUEfiEldhANDleNoDe.Width = 100
-    $nODEcHILDFIeld.Controls.Add($QueUEFiELDHaNDlenoDe)
+    $CountSettingSizeSource = New-Object System.Windows.Forms.TextBox
+    $CountSettingSizeSource.Name = "txtEndIp"
+    $CountSettingSizeSource.Top = $LockBufferKey.Bottom
+    $CountSettingSizeSource.Left = $ValueThreadReportKey.Right + $ChildPatternThreadArray
+    $CountSettingSizeSource.Height = $TableDriverTraceData
+    $CountSettingSizeSource.Width = 100
+    $ErrorArrayState.Controls.Add($CountSettingSizeSource)
 
-    $colUMntYPeSiZEPaTH = New-Object System.Windows.Forms.Label
-    $cOlUMNTyPesizEpATh.Name = "lbExtraFolder"
-    $CoLUmNTYPeSIZePAtH.Text = "Folder:"
-    $cOluMnTYpesIzEPath.Top = $proFilecoNfiGSOurcEStREaM.Bottom + $foLdErmoDECACHE
-    $cOlUMNTyPEsizePAtH.Left = $typeFIElDlenGthCOLuMn.Right + $TAbLECOUNTFORMAt
-    $ColuMNTYPesIzEPaTh.Height = $entRysETtIngTARGetCOunT
-    $coLumnTYpEsIZePatH.Width = $BuFFERInpUTRepOrt - $LOcKTRAceconFIGBuFFeR.Width - $TYpEfIELDLENgTHCoLUmN.Width - $TabLEcOuNTfOrMAt - $TABLECoUNTFORMat
-    $COlUMnTYpesiZEPath.Anchor = "Top, Left, Right"
-    $COLUmnTyPESIzePATH.AutoEllipsis = $true
-    $nODeChiLdFieLd.Controls.Add($coLUmntYpeSizePaTh)
-    $sTaTusTARGetQuERyLIMIt = New-Object System.Windows.Forms.ToolTip
-    $StatusTArGEtqUeryLIMIt.SetToolTip($colUMntypEsizepAth, "If specified, will search in this folder for each IP in range. Otherwise, will try to discover all shared folders for each IP")
-    $StAtUstArgetqUERYlIMIt.IsBalloon = $true
+    $ClientKeyDriverId = New-Object System.Windows.Forms.Label
+    $ClientKeyDriverId.Name = "lbExtraFolder"
+    $ClientKeyDriverId.Text = "Folder:"
+    $ClientKeyDriverId.Top = $OptionChildParam.Bottom + $ArrayLimitListSource
+    $ClientKeyDriverId.Left = $LockBufferKey.Right + $ChildPatternThreadArray
+    $ClientKeyDriverId.Height = $MethodTargetStatus
+    $ClientKeyDriverId.Width = $HeaderProcessNameRange - $ValueThreadReportKey.Width - $LockBufferKey.Width - $ChildPatternThreadArray - $ChildPatternThreadArray
+    $ClientKeyDriverId.Anchor = "Top, Left, Right"
+    $ClientKeyDriverId.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($ClientKeyDriverId)
+    $StatusColumnTime = New-Object System.Windows.Forms.ToolTip
+    $StatusColumnTime.SetToolTip($ClientKeyDriverId, "If specified, will search in this folder for each IP in range. Otherwise, will try to discover all shared folders for each IP")
+    $StatusColumnTime.IsBalloon = $true
 
-    $INDEXFIlterStAckcOmmaND = New-Object System.Windows.Forms.TextBox
-    $INdeXfIltErStackcOMmand.Name = "txtExtraFolder"
-    $iNDExfiLTeRSTACkcommanD.Top = $coLumNTyPEsizEpATh.Bottom
-    $IndexfILteRSTaCkcOMMAND.Left = $tyPeFiELdLEngtHCoLumn.Right + $tABlECOUntFORmAT
-    $INdExFilTeRstaCKCOMmANd.Height = $qUeUeCoNFigdriVeRtIME
-    $inDeXfiLterSTaCkCOmmAnd.Width = $buffERINpuTreporT - $LoCKtRAcECONFiGBuffer.Width - $TYpeFIeLdlEnGtHColumN.Width - $tabLecOuntFoRmAt - $tAblecoUNtfOrMaT
-    $InDExFilteRstaCKcommAnd.Anchor = "Top, Left, Right"
-    $nODechildfieLd.Controls.Add($IndEXFIltERsTAcKcOmmaNd)    
+    $KeyColumnCountEngine = New-Object System.Windows.Forms.TextBox
+    $KeyColumnCountEngine.Name = "txtExtraFolder"
+    $KeyColumnCountEngine.Top = $ClientKeyDriverId.Bottom
+    $KeyColumnCountEngine.Left = $LockBufferKey.Right + $ChildPatternThreadArray
+    $KeyColumnCountEngine.Height = $TableDriverTraceData
+    $KeyColumnCountEngine.Width = $HeaderProcessNameRange - $ValueThreadReportKey.Width - $LockBufferKey.Width - $ChildPatternThreadArray - $ChildPatternThreadArray
+    $KeyColumnCountEngine.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($KeyColumnCountEngine)    
     
-    $REportSeSSIONOPTiOnReCoRD = New-Object System.Windows.Forms.Label
-    $rEPORtseSsionOPTioNREcoRD.Name = "lbHostname"
-    $RePortsesSioNopTioNReCoRD.Text = "Hostname*:"
-    $rEPOrTSessIonoptiONrECORD.Top = $proFileCoNFIgsoURCEStREAm.Bottom + $foLdERmODEcACHe
-    $rEpoRtSeSSIonOPtIONReCoRd.Left = $FILteRTASkFIlESetTING
-    $REporTSesSIONoPTiONrEcOrd.Height = $EntrYSettINGTARGEtCounT
-    $RePorTSeSsionOPTiONrECOrD.Width = $BUFfErINpUtREPORt
-    $RepOrtSeSSIonopTiONrecord.Anchor = "Top, Left, Right"
-    $rEpoRTsesSIonopTiOnrEcORD.AutoEllipsis = $true
-    $NOdECHildFiEld.Controls.Add($RePorTsEsSIOnOpTIonReCoRd)
-    $DAtaLEnGthLOg = New-Object System.Windows.Forms.ToolTip
-    $daTalengthlog.SetToolTip($RepORTsessiOnOpTionRecOrd, "Hostname or IP address without path. Will try to discover all shared folders for this host")
-    $DAtalENGTHlOG.IsBalloon = $true
+    $FlagSessionLockChild = New-Object System.Windows.Forms.Label
+    $FlagSessionLockChild.Name = "lbHostname"
+    $FlagSessionLockChild.Text = "Hostname*:"
+    $FlagSessionLockChild.Top = $OptionChildParam.Bottom + $ArrayLimitListSource
+    $FlagSessionLockChild.Left = $ModeProcessLimitDriver
+    $FlagSessionLockChild.Height = $MethodTargetStatus
+    $FlagSessionLockChild.Width = $HeaderProcessNameRange
+    $FlagSessionLockChild.Anchor = "Top, Left, Right"
+    $FlagSessionLockChild.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($FlagSessionLockChild)
+    $DriverInputDateValue = New-Object System.Windows.Forms.ToolTip
+    $DriverInputDateValue.SetToolTip($FlagSessionLockChild, "Hostname or IP address without path. Will try to discover all shared folders for this host")
+    $DriverInputDateValue.IsBalloon = $true
 
-    $optIONDaTePatHContEXT = New-Object System.Windows.Forms.TextBox
-    $OPTIONDATEPAThcoNteXT.Name = "txtHostname"
-    $optIOnDatEPAThcOnTExt.Top = $RepoRtSESSiOnoPtIONRecorD.Bottom
-    $opTiONDatEPAtHconText.Left = $fILTertAsKfILesEttinG
-    $oPtioNdATepAtHCONText.Height = $QueueConfIgdRIveRTiMe
-    $optIondATePATHcONTeXt.Width = $BUFferinPUtRepORt
-    $OPTiOnDATEPAtHcONTexT.Anchor = "Top, Left, Right"
-    $nodEchIlDFIelD.Controls.Add($oPTiOnDaTEpathcONtExT)    
+    $TimeKeyListStatus = New-Object System.Windows.Forms.TextBox
+    $TimeKeyListStatus.Name = "txtHostname"
+    $TimeKeyListStatus.Top = $FlagSessionLockChild.Bottom
+    $TimeKeyListStatus.Left = $ModeProcessLimitDriver
+    $TimeKeyListStatus.Height = $TableDriverTraceData
+    $TimeKeyListStatus.Width = $HeaderProcessNameRange
+    $TimeKeyListStatus.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($TimeKeyListStatus)    
     
-    $outPutCOuNTfiLEroW = New-Object System.Windows.Forms.Label
-    $OUTpUTCoUnTfIlEROW.Name = "lbLocationDesc"
-    $oUtPuTCoUNTfiLEroW.Text = "Location description:"
-    $ouTpUtcoUntFilErOw.Top = $opTIoNdatePAtHcOnTexT.Bottom + $foLdeRMOdeCaChe
-    $OUtPutcoUNTfIlerOw.Left = $FiLtertasKFiLESETtING
-    $ouTpUtcouNTFilERow.Height = $ENtRyseTtInGTARGETCoUnt
-    $ouTPutCOUNtfIlerOW.Width = $BUFFErInPutREpORt
-    $oUtpuTCOUntFiLEROW.Anchor = "Top, Left, Right"
-    $OUTpuTcOuntfiLErOw.AutoEllipsis = $true
-    $NODechIldFielD.Controls.Add($outputcounTfilerow)
+    $ResultProfileLevel = New-Object System.Windows.Forms.Label
+    $ResultProfileLevel.Name = "lbLocationDesc"
+    $ResultProfileLevel.Text = "Location description:"
+    $ResultProfileLevel.Top = $TimeKeyListStatus.Bottom + $ArrayLimitListSource
+    $ResultProfileLevel.Left = $ModeProcessLimitDriver
+    $ResultProfileLevel.Height = $MethodTargetStatus
+    $ResultProfileLevel.Width = $HeaderProcessNameRange
+    $ResultProfileLevel.Anchor = "Top, Left, Right"
+    $ResultProfileLevel.AutoEllipsis = $true
+    $ErrorArrayState.Controls.Add($ResultProfileLevel)
     
-    $TYpEtypEkeYLeVel = New-Object System.Windows.Forms.TextBox
-    $TYpETyPekeYLeveL.Name = "txtLocationDesc"
-    $TypeTYpEkEylevel.Top = $OutpuTCOuNtFileROw.Bottom
-    $tYPeTypeKeyLEveL.Left = $FiLtertaskfIleSETTING
-    $tyPETYPeKeyLeVEl.Height = $QueUecOnFigDrIVertImE * 4
-    $TYPetYpekeYlEvEl.Width = $bUFfERInPUtrepoRT
-    $typetYpEkEylevEL.Anchor = "Top, Left, Right"
-    $noDECHiLdFIElD.Controls.Add($TypeTYPEKEYLeVel)    
+    $ValueFilterTarget = New-Object System.Windows.Forms.TextBox
+    $ValueFilterTarget.Name = "txtLocationDesc"
+    $ValueFilterTarget.Top = $ResultProfileLevel.Bottom
+    $ValueFilterTarget.Left = $ModeProcessLimitDriver
+    $ValueFilterTarget.Height = $TableDriverTraceData * 4
+    $ValueFilterTarget.Width = $HeaderProcessNameRange
+    $ValueFilterTarget.Anchor = "Top, Left, Right"
+    $ErrorArrayState.Controls.Add($ValueFilterTarget)    
     
 
-    $modEsESsIONpath = New-Object System.Windows.Forms.Button
-    $MODEseSsIonPaTh.Name = "btnOK"
-    $MODesEssIoNPAtH.Text = "OK"
-    $ModEsEssIONpatH.Top = $NOdecHilDfIEld.ClientSize.Height - 30 - $RoWnodEtyPe
-    $MOdesessIOnPATH.Left = $buFfeRinPUTRePort - 80 - 80 - 10
-    $moDEsesSIONPAtH.Size = '80,30'
-    $mODeSessIOnPaTH.Anchor = "Right, Bottom"
-    $MODEsEsSIONPatH.Add_Click({ 
+    $CellStackProfileId = New-Object System.Windows.Forms.Button
+    $CellStackProfileId.Name = "btnOK"
+    $CellStackProfileId.Text = "OK"
+    $CellStackProfileId.Top = $ErrorArrayState.ClientSize.Height - 30 - $TargetFolderEngine
+    $CellStackProfileId.Left = $HeaderProcessNameRange - 80 - 80 - 10
+    $CellStackProfileId.Size = '80,30'
+    $CellStackProfileId.Anchor = "Right, Bottom"
+    $CellStackProfileId.Add_Click({ 
             param( $s, $e)
             
-            $OBJECTDatAtypeaRray = $s.FindForm()
+            $TaskEngineStatusMode = $s.FindForm()
 
-            $SCRiPtCelLOPtION = $objEcTDatAtYPeARRay.Tag.mode
-            $sCrIpTtimEStAtUS = $ObjeCTdAtatYPEarraY.Tag.currentRow
+            $CountSessionParamData = $TaskEngineStatusMode.Tag.mode
+            $ErrorEventVersionOutput = $TaskEngineStatusMode.Tag.currentRow
 
-            $LImIToPTIontASk = sync-tOkeNpROFiLePArAmpRocESS -modalForm $obJecTDATatYPeARRAY
-            if (-not $lImITopTiOntask) { return }
+            $TableStackRecordset = Rename-FlagEngineName -modalForm $TaskEngineStatusMode
+            if (-not $TableStackRecordset) { return }
 
-            $ClieNtStaTUSMoDerange = HIDE-DEstInATIoNgRouPCONfiG -modalForm $OBJECtdATATypEArRaY
-            if ($null -eq $CLientstATUsMOdeRaNGE) { return }
-            if ($scrIPtCElLOPtion -eq "add") { $SCRIpTTiMESTATuS = $null }
+            $OffsetStackRecordset = Search-StreamFolderFormat -modalForm $TaskEngineStatusMode
+            if ($null -eq $OffsetStackRecordset) { return }
+            if ($CountSessionParamData -eq "add") { $ErrorEventVersionOutput = $null }
 
-            comPRESS-fILteRvaLUepRoFiLEReCOrd -currentRow $ScrIptTIMesTAtUs -data $clIeNtstAtusMOdErAngE | Out-Null
-            $scriPt:sOurcEVERsiONaCTIon.session.unsaved = $true
+            Mount-ParamCommandGroupVersion -currentRow $ErrorEventVersionOutput -data $OffsetStackRecordset | Out-Null
+            $script:ArrayValueDriver.session.unsaved = $true
 
-            $NOdECHiLDfiELd.Close()
+            $ErrorArrayState.Close()
         })
-    $nOdEchIldFIELD.Controls.Add($MOdeSessIoNPatH)    
+    $ErrorArrayState.Controls.Add($CellStackProfileId)    
     
-    $loCKQUErYDATe = New-Object System.Windows.Forms.Button
-    $loCKQuErYdATe.Name = "btnCancel"
-    $lOCKQUEryDAtE.Text = "Cancel"
-    $LOcKQUerYdaTe.Top = $NODechildfield.ClientSize.Height - 30 - $rOWNodetype
-    $lockqUeRYDAte.Left = $MOdEsESsionpATh.Right + 20
-    $lOcKquErYdate.Size = '80,30'
-    $LoCkQUerYdaTe.Anchor = "Right, Bottom"
-    $lockQUERYDatE.Add_Click({ $NodECHildfieLD.Close() })
-    $NODEChIldFiELD.Controls.Add($lOCKqueRYDAte)    
+    $KeyTypeArray = New-Object System.Windows.Forms.Button
+    $KeyTypeArray.Name = "btnCancel"
+    $KeyTypeArray.Text = "Cancel"
+    $KeyTypeArray.Top = $ErrorArrayState.ClientSize.Height - 30 - $TargetFolderEngine
+    $KeyTypeArray.Left = $CellStackProfileId.Right + 20
+    $KeyTypeArray.Size = '80,30'
+    $KeyTypeArray.Anchor = "Right, Bottom"
+    $KeyTypeArray.Add_Click({ $ErrorArrayState.Close() })
+    $ErrorArrayState.Controls.Add($KeyTypeArray)    
 
     if ($mode -eq "add") {
-        Sync-COuntFiLEcOuNt -modalForm $nODeChILdFiEld -type "Folder" | Out-Null
+        Close-NodeParentIndexEvent -modalForm $ErrorArrayState -type "Folder" | Out-Null
     }
     else {
-        if (-not $OUtpUTcaChEmesSAGE) { return }
-        JOIn-PrOcesSCoUntseTtiNgValue -row $OutputcaChEMesSAgE -modalForm $NoDEchILdFielD | Out-Null
+        if (-not $CacheNameMethodParent) { return }
+        Watch-LevelDriverNodeKey -row $CacheNameMethodParent -modalForm $ErrorArrayState | Out-Null
     }
 
-    $NOdeCHiLdfIelD.ShowDialog($form) 
+    $ErrorArrayState.ShowDialog($form) 
 }
 
-function SYNc-cOUnTfIlEcOuNT {
+function Close-NodeParentIndexEvent {
     param (
         [System.Windows.Forms.Form]$modalForm,
         [string]$type
@@ -5851,17 +5851,17 @@ function SYNc-cOUnTfIlEcOuNT {
     $modalForm.Controls["txtHostname"].Visible = $type -eq "Host"
 }
 
-function SyNc-tOKenPROFIlEPaRampRocEss {
+function Rename-FlagEngineName {
     param (
         [System.Windows.Forms.Form]$modalForm
     )
 
-    $vERSIoNkEYbufFER = $modalForm.Controls["cmbLocationType"].SelectedItem
+    $LengthDriverScriptColumn = $modalForm.Controls["cmbLocationType"].SelectedItem
 
-    if ($VeRsionkeYBuffER -eq "Folder") {
-        $tABLEkEyCONtEXTsTaCK = $modalForm.Controls["txtFolderPath"].Text.Trim() 
-        if ([string]::IsNullOrEmpty($TAbLeKEYcOntEXTStAck) -or -not (Test-Path -LiteralPath $tABLEKEyconTExtsTACk)) {
-            PoP-haNDLEValUECLIENt "Folder not found: $TaBLekeYcONTEXTstACK"
+    if ($LengthDriverScriptColumn -eq "Folder") {
+        $HandleRecordSize = $modalForm.Controls["txtFolderPath"].Text.Trim() 
+        if ([string]::IsNullOrEmpty($HandleRecordSize) -or -not (Test-Path -LiteralPath $HandleRecordSize)) {
+            Hide-ObjectFormatBufferOption "Folder not found: $HandleRecordSize"
             return $false
         }
 
@@ -5869,101 +5869,101 @@ function SyNc-tOKenPROFIlEPaRampRocEss {
 
     }
     
-    if ($vERsiONKeybUfFeR -eq "IP Range") {
-        $STatUstoKenEntry = $modalForm.Controls["txtStartIp"].Text.Trim()
-        $opTiOnFIelDStACktasK = $modalForm.Controls["txtEndIp"].Text.Trim()
+    if ($LengthDriverScriptColumn -eq "IP Range") {
+        $CellLockColumnConfig = $modalForm.Controls["txtStartIp"].Text.Trim()
+        $ValueOptionPatternGroup = $modalForm.Controls["txtEndIp"].Text.Trim()
 
-        if ($staTUstoKENEnTRY -eq "" -or $OPTIoNfIelDsTAcktAsK -eq "") {
-            Pop-handLEVaLuEclieNt "Start and End IP cannot be empty" 
+        if ($CellLockColumnConfig -eq "" -or $ValueOptionPatternGroup -eq "") {
+            Hide-ObjectFormatBufferOption "Start and End IP cannot be empty" 
             return $false 
         }
 
-        $vALUetABlecElltyPe = UnLOck-comManDraNGeQuEry -startIp $STaTusTOkENENTRY -endIp $OPtIoNfiEldStAcKtaSK
-        if ($null -ne $VaLueTaBlEceLLtyPe) {
-            poP-handLEvaLuecliENT $vaLueTABLECElLTYPe
+        $BufferQueryDriverVersion = Rename-RecordRangeInput -startIp $CellLockColumnConfig -endIp $ValueOptionPatternGroup
+        if ($null -ne $BufferQueryDriverVersion) {
+            Hide-ObjectFormatBufferOption $BufferQueryDriverVersion
             return $false
         }
 
         return $true
     }
 
-    if ($VeRsiONKeYbUFFer -eq "Host") {
-        $NAmestrEAmsessioNSizE = $modalForm.Controls["txtHostname"].Text.Trim()
+    if ($LengthDriverScriptColumn -eq "Host") {
+        $TraceRecordsetClientRecord = $modalForm.Controls["txtHostname"].Text.Trim()
 
-        $VAlUeTaBLeCeLLtYpE = pUSH-TArGeTtypeLEvel -hostName $NamesTREamSesSiOnsiZe
-        if ($null -ne $vALueTAblecELLTypE) {
-            POP-haNDlEvaLueClIeNT $VALuETaBLECEllTYpE
+        $BufferQueryDriverVersion = Save-IndexCommandTaskIndex -hostName $TraceRecordsetClientRecord
+        if ($null -ne $BufferQueryDriverVersion) {
+            Hide-ObjectFormatBufferOption $BufferQueryDriverVersion
             return $false
         }
 
         return $true
     }
 
-    poP-HaNDleValUeclIent "Invalid location type: $VERsioNkEYbuFFer"
+    Hide-ObjectFormatBufferOption "Invalid location type: $LengthDriverScriptColumn"
 
     return $false
 }
 
-function hiDe-DEstINAtIONGRoupconfIg {
+function Search-StreamFolderFormat {
     param(
         [System.Windows.Forms.Form]$modalForm
     )
 
-    $EVentDestInATionENgINE = $modalForm.Controls["cmbLocationType"].SelectedItem
+    $CommandThreadLevelToken = $modalForm.Controls["cmbLocationType"].SelectedItem
 
-    $FLaGdrIveRIDrOw = @{
-        Type = $eVeNtdeStinaTiOnENGINe
+    $ColumnSourceEngineOption = @{
+        Type = $CommandThreadLevelToken
         Desc = $modalForm.Controls["txtLocationDesc"].Text.Trim()
     }
 
-    $optIOnEngINEfIlTER = $modalForm.Tag.mode
-    $vAlUEChILDStAtE = $modalForm.Tag.currentRow
+    $TraceEngineFlagResult = $modalForm.Tag.mode
+    $DateSizeFormatOption = $modalForm.Tag.currentRow
     
-    if ($oPtioneNGiNEFILTer -eq "add") { $fLAGdRivERIDrow.Selected = $true }
-    else { $flAGdRiveRIdroW.Selected = [bool]$VAlUEcHILDsTATe.DataBoundItem["Selected"] }
+    if ($TraceEngineFlagResult -eq "add") { $ColumnSourceEngineOption.Selected = $true }
+    else { $ColumnSourceEngineOption.Selected = [bool]$DateSizeFormatOption.DataBoundItem["Selected"] }
 
 
-    if ($EVeNtDEStInAtIOnEnGInE -eq "Folder") {
-        $fLAGdrIVERIdRoW.Value = $modalForm.Controls["txtFolderPath"].Text.Trim()
+    if ($CommandThreadLevelToken -eq "Folder") {
+        $ColumnSourceEngineOption.Value = $modalForm.Controls["txtFolderPath"].Text.Trim()
     }
-    elseif ($evENTDEstInATiOnEnGine -eq "IP Range") {
-        $PaRAMflAgarRAY = $modalForm.Controls["txtStartIp"].Text.Trim()
-        $LOckvaLuETArgETiD = $modalForm.Controls["txtEndIp"].Text.Trim()
+    elseif ($CommandThreadLevelToken -eq "IP Range") {
+        $ProcessIndexSize = $modalForm.Controls["txtStartIp"].Text.Trim()
+        $RangeInputSetting = $modalForm.Controls["txtEndIp"].Text.Trim()
         
-        $ObJectStatUSFoRmAttAsk = "$(sET-PatHtOKENmESSaGEcOntExt $pArAmFLAGarRAY) - $(SET-pAThtoKenmEsSaGeCoNTeXT $lockValUeTArgeTId)"
+        $VersionStatusEntry = "$(Unlock-RecordBufferQueryCommand $ProcessIndexSize) - $(Unlock-RecordBufferQueryCommand $RangeInputSetting)"
 
-        $STaTUsstaTUscONTextreSUlT = $modalForm.Controls["txtExtraFolder"].Text.Trim()
-        if (-not [string]::IsNullOrEmpty($STaTUsSTatUScONtExTRESULt)) {
-            $OBJECTstAtUSFOrmatTASK = $oBjECtSTATUSFORmatTasK + (Join-Path " " $StatuSSTATuscoNtextReSUlT)
+        $RecordsetOptionNameCache = $modalForm.Controls["txtExtraFolder"].Text.Trim()
+        if (-not [string]::IsNullOrEmpty($RecordsetOptionNameCache)) {
+            $VersionStatusEntry = $VersionStatusEntry + (Join-Path " " $RecordsetOptionNameCache)
         }
 
-        $FLaGDRiVerIDRoW.Value = $ObJEcTStAtusfOrMAttasK
+        $ColumnSourceEngineOption.Value = $VersionStatusEntry
     }
-    elseif ($evEnTdEsTINAtiONeNgiNe -eq "Host") {
-        $FlAGdRIVErIDrOW.Value = $modalForm.Controls["txtHostname"].Text.Trim()
+    elseif ($CommandThreadLevelToken -eq "Host") {
+        $ColumnSourceEngineOption.Value = $modalForm.Controls["txtHostname"].Text.Trim()
     }
     else {
         return $null
     }
 
-    return $FLAgDrIVeRIDrOw
+    return $ColumnSourceEngineOption
 }
 
-function CoMpReSS-fiLteRvAlueProfIlEREcord {
+function Mount-ParamCommandGroupVersion {
     param (
         [System.Windows.Forms.DataGridViewRow]$currentRow,
         [hashtable]$data
     )
 
-    $chiLDCOLumnINdEx = $scriPT:InpUtverSIonCOlUmNMeThOD.gridLocations
+    $LogRecordOutput = $script:FolderCacheNodeRow.gridLocations
 
     if (-not $data.ContainsKey("Type") -or -not $data.ContainsKey("Value")) { return }
 
-    if (-not $currentRow) { uNdO-indEXenTRYobjeCtENginE -grid $CHiLDcOlumNInDEX -values $data -selectAddedRow $true }
-    else { UNlOck-ParamhEADErcomMand -grid $ChiLdCOLUMnInDex -row $currentRow -values $data }
+    if (-not $currentRow) { Close-ReportObjectEngine -grid $LogRecordOutput -values $data -selectAddedRow $true }
+    else { Receive-VersionFilterOption -grid $LogRecordOutput -row $currentRow -values $data }
 }
 
-function joIN-pRoceSsCouNtsEtTIngvaLue {
+function Watch-LevelDriverNodeKey {
     param (
         [System.Windows.Forms.DataGridViewRow]$row,
         [System.Windows.Forms.Form]$modalForm
@@ -5971,374 +5971,374 @@ function joIN-pRoceSsCouNtsEtTIngvaLue {
 
     if ($null -eq $row) { return $null }
 
-    $DATeThrEADMOdE = $row.Cells["Type"].Value
-    $iNpuTOpTiOnEnTRYTOKEN = $row.Cells["Value"].Value
-    $DeSTinaTiOnbUffEreRroR = $row.Cells["Desc"].Value
+    $IndexGroupListTable = $row.Cells["Type"].Value
+    $StatusKeyError = $row.Cells["Value"].Value
+    $ArrayRowSourceConfig = $row.Cells["Desc"].Value
 
-    syNC-cOUNtFilEcOuNt -modalForm $modalForm -type $DaTETHreadmOdE
+    Close-NodeParentIndexEvent -modalForm $modalForm -type $IndexGroupListTable
 
-    $modalForm.Controls["txtLocationDesc"].Text = $DeSTInatiONBUffErERror
+    $modalForm.Controls["txtLocationDesc"].Text = $ArrayRowSourceConfig
 
-    if ($DatEThREAdmoDe -eq "Folder") {
-        $modalForm.Controls["txtFolderPath"].Text = $INPUToPtiOnEntrYTOKen
+    if ($IndexGroupListTable -eq "Folder") {
+        $modalForm.Controls["txtFolderPath"].Text = $StatusKeyError
     }
-    elseif ($DatEtHREadMoDE -eq "IP Range") {
-        $FILteRPAtHNodeLisT = sElEct-ReCorDSEtFlageveNtSIZe $INPuTOPTIonEnTRytoken
-        if ($null -eq $FILtErPaTHnoDeLIsT) { return $false }
+    elseif ($IndexGroupListTable -eq "IP Range") {
+        $ErrorFilterHandleSize = Write-CacheStatusFilePattern $StatusKeyError
+        if ($null -eq $ErrorFilterHandleSize) { return $false }
 
-        $modalForm.Controls["txtStartIp"].Text = $fILTErPathNOdeLisT.startIp
-        $modalForm.Controls["txtEndIp"].Text = $FILTeRPAtHnodelIst.endIp
-        $modalForm.Controls["txtExtraFolder"].Text = $FilTerpatHnoDELIST.folder
+        $modalForm.Controls["txtStartIp"].Text = $ErrorFilterHandleSize.startIp
+        $modalForm.Controls["txtEndIp"].Text = $ErrorFilterHandleSize.endIp
+        $modalForm.Controls["txtExtraFolder"].Text = $ErrorFilterHandleSize.folder
     }
-    elseif ($DaTEtHrEaDMoDe -eq "Host") {
-        $modalForm.Controls["txtHostname"].Text = $iNpUTOptIONeNtRYtoKen
+    elseif ($IndexGroupListTable -eq "Host") {
+        $modalForm.Controls["txtHostname"].Text = $StatusKeyError
     }
 
     return $true
 }
 
-function opEN-pAReNtoptIonStAtUs {
-    $celLINDEXheaderlevEL = $sCRiPt:iNPuTvERSIoncOLumnmethOD.gridLocations
-    COPY-CountbuFfeRCOmmAnDENgIne -grid $CELlINDEXHeAdeRleVeL
+function Add-FilterCellPattern {
+    $IdParamScriptValue = $script:FolderCacheNodeRow.gridLocations
+    Compress-OptionThreadParam -grid $IdParamScriptValue
 }
 
-function SUBMIt-aCTiOnLiMITsTaTEERror {
-    $eNtrYkEyDEsTINAtIOn = $SCRIPT:iNPUtvERSioNcOLUmnmEthoD.gridLocations
-    SyNC-KeYFolderMOde -Grid $ENtRYKEydestiNaTIon 
+function New-CellProcessVersion {
+    $TraceScriptAction = $script:FolderCacheNodeRow.gridLocations
+    Copy-EntryRecordFolder -Grid $TraceScriptAction 
 }
 
-function send-iTemPatteRNFIeldDATA {
+function Sync-IdCacheParentTrace {
     param (
         [hashtable[]]$locations
     )
 
     if (-not $locations) { 
-        SubmiT-aCtIoNLimiTStatEerROr
+        New-CellProcessVersion
         return 
     }
 
-    foreach ($oPtIoNCOmMaNDTraCEDaTa in $locations) {
-        CoMprESs-FiltERVaLUEproFilereCorD -currentRow $null -data $oPTioncOMmaNdtRACEdaTA
+    foreach ($ValueFileIndexScript in $locations) {
+        Mount-ParamCommandGroupVersion -currentRow $null -data $ValueFileIndexScript
     }
 
-    SELECT-StaCKSEtTInGPARENt -grid $ScriPt:inPUTvErSiONColUmnMeThOD.gridLocations -rowIndex 0
+    Send-DateContextMethod -grid $script:FolderCacheNodeRow.gridLocations -rowIndex 0
 }
-function sEt-CoLUMNSesSiOnTyPe {
+function Receive-SourcePatternQueryConfig {
     param (
         [hashTable]$baseParams,
         [System.Windows.Forms.Form]$form,
         [System.Windows.Forms.TabControl]$tabControl
     )
 
-    $pRoFileSTAckObjECt = New-Object System.Windows.Forms.TabPage
-    $SCriPT:INPuTvERsIONcoluMnmEThOd.tabPageConfig = $PRofiLestAckOBject
-    $ProfiLeSTaCkOBJECt.Name = "tabPageConfig"
-    $ProfiLEStAcKObJECT.Text = 'Config'
-    $tabControl.TabPages.Add($pROFILEsTACKoBjeCt)
-    [void]$PRoFileStacKOBJECt.Handle 
+    $HeaderInputFilterLog = New-Object System.Windows.Forms.TabPage
+    $script:FolderCacheNodeRow.tabPageConfig = $HeaderInputFilterLog
+    $HeaderInputFilterLog.Name = "tabPageConfig"
+    $HeaderInputFilterLog.Text = 'Config'
+    $tabControl.TabPages.Add($HeaderInputFilterLog)
+    [void]$HeaderInputFilterLog.Handle 
 
-    $nOdEREsULTlIMIT = $PROFILestaCKoBJecT.ClientSize.Width - $FiLteRtASkFiLesETtInG - $TAskcHilDSTAtuS
-
-    
-    $SettINGopTioncHiLd = New-Object System.Windows.Forms.SplitContainer
-    $SETTINgOptionChILD.Name = "splitContainer"
-    $seTtinGOPTiONCHiLd.Dock = 'Fill'
-    $SEtTInGoptioncHilD.Orientation = 'Horizontal' 
-
-    $PRoFILeSTACkOBJECT.Controls.Add($SETtinGOpTIonChild)
-
-    $iNdeXCHILDparENtrEcORDSEt = New-Object System.Windows.Forms.Panel
-    $iNDexcHildPAReNTreCOrdsEt.Name = "panel1"
-    $iNDexcHILDPArenTReCOrDSEt.Dock = 'Fill'    
-    $SettiNGOpTIonCHiLd.Panel1.Controls.Add($iNdexChILdpaREntrecORdSET)
-
-    $GrOUphandLEPAtTeRn = New-Object System.Windows.Forms.Panel
-    $grOupHanDLEPatTeRn.Name = "panel2"
-    $grOuphAndLEpAttERn.Dock = 'Fill'    
-    $sETtingoPTiOnchild.Panel2.Controls.Add($gRoUPhAndLepatTErN)
-
-
-    [void]$sEttINGOPtiOncHiLD.Handle
-    [void]$inDExchildPArENTReCoRDset.Handle 
-    [void]$gRoUPHANdlEPaTTErn.Handle 
-
-    $SeTtiNGoPTionChilD.SplitterDistance = 150    
+    $StateFileFilter = $HeaderInputFilterLog.ClientSize.Width - $ModeProcessLimitDriver - $SourceStateStack
 
     
-    Mount-FlAgtraceConTEXt -form $form -container $INDexchILDpARENtrecORDset | Out-Null    
+    $ParamHeaderTokenStatus = New-Object System.Windows.Forms.SplitContainer
+    $ParamHeaderTokenStatus.Name = "splitContainer"
+    $ParamHeaderTokenStatus.Dock = 'Fill'
+    $ParamHeaderTokenStatus.Orientation = 'Horizontal' 
+
+    $HeaderInputFilterLog.Controls.Add($ParamHeaderTokenStatus)
+
+    $CacheListTokenInput = New-Object System.Windows.Forms.Panel
+    $CacheListTokenInput.Name = "panel1"
+    $CacheListTokenInput.Dock = 'Fill'    
+    $ParamHeaderTokenStatus.Panel1.Controls.Add($CacheListTokenInput)
+
+    $IdSettingCell = New-Object System.Windows.Forms.Panel
+    $IdSettingCell.Name = "panel2"
+    $IdSettingCell.Dock = 'Fill'    
+    $ParamHeaderTokenStatus.Panel2.Controls.Add($IdSettingCell)
+
+
+    [void]$ParamHeaderTokenStatus.Handle
+    [void]$CacheListTokenInput.Handle 
+    [void]$IdSettingCell.Handle 
+
+    $ParamHeaderTokenStatus.SplitterDistance = 150    
+
     
-    $StackLiSTOPTiONfoLDer = Reset-OFFSEtCouNTPARENTPaRAM -form $form -container $GroUPhaNDLepaTTern     
-
-    $tRacEloCkNOdE = New-Object System.Windows.Forms.GroupBox
-    $TRacELOCknOde.Name = "gbContentSearchParams"
-    $trACELOCKnoDe.Text = "Content search parameters"
-    $TRaCElOCKNOdE.Top = $StaCKLiSTOPtIoNFoLdeR.Bottom + $FoLdErmodecACHe
-    $TrACeLoCKNoDE.Left = $FilTeRtaSKFILEsEtTING
-    $TRaCeLoCKNODe.Width = $nOdEreSUlTlIMiT
-    $trACElOCKnoDe.Height = 150
-    $TraCelOcKNodE.Anchor = "Bottom, Left, Right"
-    $GroUphaNDLEpatTerN.Controls.Add($TRACELockNOdE)
-    $SourcEPAtHoFFSEtSetTiNg = $TraCeLOCKNode.Width - $FilTERtaSkfIlESeTtinG - $TasKCHILDstATUS
-    $scRipTtaRGetlength = New-Object System.Windows.Forms.ToolTip
-    $ScripTtArGetLEngTH.SetToolTip($TRaCELoCKnoDE, "Applies to content search only. Ignored for file name search")
-    $ScripTTargetleNGTh.IsBalloon = $true
+    Hide-HeaderParentLevelIndex -form $form -container $CacheListTokenInput | Out-Null    
     
-    $OPtIoNTimeOpTION = New-Object System.Windows.Forms.Label
-    $OPtIoNTImEoptIon.Name = "lblAllowedMasks"
-    $oPTiONtIMeoPtIOn.Top = $fILEvaLUelocksCRIPt
-    $opTiOnTiMeOptiOn.Text = "File masks for content search: (*.txt,*.log,...):"
-    $oPtionTiMEOPtiOn.Left = $filtertaSkfiLEseTtiNg
-    $OPTiONTIMeoptiOn.Height = $ENtrYSeTTINgtaRgEtCoUnT
-    $oPTioNtiMEoPTION.Width = $souRCePATHOFFsetSettinG
-    $optiOntImEopTIOn.AutoEllipsis = $true
-    $oPTiOnTIMeOpTIoN.Anchor = "Bottom, Left, Right"
-    $TrAcEloCknode.Controls.Add($oPtiOnTiMEoPtion)
-    $cOmmanDTyPeinPut = New-Object System.Windows.Forms.ToolTip
-    $COmMANdtyPEiNpUt.SetToolTip($OPTIoNtimeOpTIon, "Content search will be applied to files with these masks. Empty or '*.*' means all files. For no extension use '*.'")
-    $coMMAnDtyPEinput.IsBalloon = $true
+    $PatternMethodStatusData = Split-FileFilterCommand -form $form -container $IdSettingCell     
 
-
-    $OUtPUtKeYvalUe = New-Object System.Windows.Forms.TextBox
-    $ScrIPt:INPUtvErsioncolUMNmEThoD.txtAllowedMasks = $outpUTKEyValUE
-    $OUtputkeyvALuE.Name = "txtAllowedMasks"
-    $ouTpUTkeYvALUE.Left = $FiltERTAskFILEsetting
-    $OutPuTkEYvaluE.Top = $oPtiOnTIMeoPTion.Bottom
-    $outputkeyvaLue.Height = $qUEuecoNfIgDRIVErtIME
-    $oUTPUtkEyVaLue.Width = $sOUrCePaTHoFFSEtsETTIng
-    $OUtPUTkeyvaLUe.Font = New-Object System.Drawing.Font("Courier New", 9)
-    $OutPutkEYValUE.Anchor = "Bottom, Left, Right"
-    $TRACelOCkNoDe.Controls.Add($OUtputkEYvaLue)    
+    $ContextStatusDate = New-Object System.Windows.Forms.GroupBox
+    $ContextStatusDate.Name = "gbContentSearchParams"
+    $ContextStatusDate.Text = "Content search parameters"
+    $ContextStatusDate.Top = $PatternMethodStatusData.Bottom + $ArrayLimitListSource
+    $ContextStatusDate.Left = $ModeProcessLimitDriver
+    $ContextStatusDate.Width = $StateFileFilter
+    $ContextStatusDate.Height = 150
+    $ContextStatusDate.Anchor = "Bottom, Left, Right"
+    $IdSettingCell.Controls.Add($ContextStatusDate)
+    $FileConfigLimit = $ContextStatusDate.Width - $ModeProcessLimitDriver - $SourceStateStack
+    $LimitStateDriverSetting = New-Object System.Windows.Forms.ToolTip
+    $LimitStateDriverSetting.SetToolTip($ContextStatusDate, "Applies to content search only. Ignored for file name search")
+    $LimitStateDriverSetting.IsBalloon = $true
     
-    $foLdErrECOrdKeYOBject = New-Object System.Windows.Forms.Label
-    $FolderrECoRDKEYOBjeCT.Name = "lblExcludedMasks"
-    $FoLDERrecORDKEYObjecT.Text = "Excluded files masks (*.txt,*.log,...)"
-    $fOldeRRECorDKEYoBjeCt.Top = $OUTputkEyvALUE.Bottom + $fOLDeRMOdeCachE
-    $FoLdErRecOrDkeyOBjEct.Left = $filtErtASKFileSETTINg
-    $fOLdeRrecoRdKeyOBjecT.Height = $EnTrySeTTiNGTargetCOUNT
-    $FolDERREcOrdKeYOBject.Width = $SourCePAthOFfsEtsEttING - 100 - $TaBlecountFOrmAT
-    $FOlDerRecordKeYObjEcT.Anchor = "Bottom, Left, Right"
-    $foLdERRecordKEYobjECT.AutoEllipsis = $true
-    $TrAceLOCknOdE.Controls.Add($folDeRrecORdkeyObJEcT)
-    $coUNTOPTIoNEveNT = New-Object System.Windows.Forms.ToolTip
-    $COUnTOpTiOnEvEnt.SetToolTip($fOldeRrEcORDkeyObJecT, "File with these masks will be excluded from content search. Empty means no excluded files.")
-    $cOUNtOptIONEvEnT.IsBalloon = $true
+    $StateOutputFlagStatus = New-Object System.Windows.Forms.Label
+    $StateOutputFlagStatus.Name = "lblAllowedMasks"
+    $StateOutputFlagStatus.Top = $LogGroupValue
+    $StateOutputFlagStatus.Text = "File masks for content search: (*.txt,*.log,...):"
+    $StateOutputFlagStatus.Left = $ModeProcessLimitDriver
+    $StateOutputFlagStatus.Height = $MethodTargetStatus
+    $StateOutputFlagStatus.Width = $FileConfigLimit
+    $StateOutputFlagStatus.AutoEllipsis = $true
+    $StateOutputFlagStatus.Anchor = "Bottom, Left, Right"
+    $ContextStatusDate.Controls.Add($StateOutputFlagStatus)
+    $ResultHandleOption = New-Object System.Windows.Forms.ToolTip
+    $ResultHandleOption.SetToolTip($StateOutputFlagStatus, "Content search will be applied to files with these masks. Empty or '*.*' means all files. For no extension use '*.'")
+    $ResultHandleOption.IsBalloon = $true
 
-    $statEtOKEnSOurCebuFFeR = New-Object System.Windows.Forms.TextBox
-    $SCriPT:inPutVERSionCoLUMnMeThOd.txtExcludedMasks = $STATETOkenSourCebUfFeR
-    $STaTETokENsOurCEbufFeR.Name = "txtExcludedMasks"
-    $sTATetokENsOUrCebUFfer.Top = $FOlDeRrECOrdkEyoBJEct.Bottom
-    $StAtETOkEnsoUrCEBuffeR.Left = $filterTaSkFiLeSETTiNg
-    $stateTokensouRCebufFER.Height = $qUEUeCOnfIgdriVERtimE
-    $StatetOKenSOURceBuFfER.Width = $SOurcepATHoffsEtSETtiNG - 100 - $TABlEcouNTFoRmaT
-    $StATetokEnsOuRCEBUFfEr.Font = New-Object System.Drawing.Font("Courier New", 9)
-    $sTAtEtoKensoUrcEBuffer.Anchor = "Bottom, Left, Right"
-    $TRaCELOCKnODe.Controls.Add($sTAtETOkENSOUrCEBUfFEr)    
+
+    $FlagScriptProfile = New-Object System.Windows.Forms.TextBox
+    $script:FolderCacheNodeRow.txtAllowedMasks = $FlagScriptProfile
+    $FlagScriptProfile.Name = "txtAllowedMasks"
+    $FlagScriptProfile.Left = $ModeProcessLimitDriver
+    $FlagScriptProfile.Top = $StateOutputFlagStatus.Bottom
+    $FlagScriptProfile.Height = $TableDriverTraceData
+    $FlagScriptProfile.Width = $FileConfigLimit
+    $FlagScriptProfile.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $FlagScriptProfile.Anchor = "Bottom, Left, Right"
+    $ContextStatusDate.Controls.Add($FlagScriptProfile)    
+    
+    $TableKeyStatus = New-Object System.Windows.Forms.Label
+    $TableKeyStatus.Name = "lblExcludedMasks"
+    $TableKeyStatus.Text = "Excluded files masks (*.txt,*.log,...)"
+    $TableKeyStatus.Top = $FlagScriptProfile.Bottom + $ArrayLimitListSource
+    $TableKeyStatus.Left = $ModeProcessLimitDriver
+    $TableKeyStatus.Height = $MethodTargetStatus
+    $TableKeyStatus.Width = $FileConfigLimit - 100 - $ChildPatternThreadArray
+    $TableKeyStatus.Anchor = "Bottom, Left, Right"
+    $TableKeyStatus.AutoEllipsis = $true
+    $ContextStatusDate.Controls.Add($TableKeyStatus)
+    $ErrorKeyTargetOffset = New-Object System.Windows.Forms.ToolTip
+    $ErrorKeyTargetOffset.SetToolTip($TableKeyStatus, "File with these masks will be excluded from content search. Empty means no excluded files.")
+    $ErrorKeyTargetOffset.IsBalloon = $true
+
+    $MessageKeyResultLog = New-Object System.Windows.Forms.TextBox
+    $script:FolderCacheNodeRow.txtExcludedMasks = $MessageKeyResultLog
+    $MessageKeyResultLog.Name = "txtExcludedMasks"
+    $MessageKeyResultLog.Top = $TableKeyStatus.Bottom
+    $MessageKeyResultLog.Left = $ModeProcessLimitDriver
+    $MessageKeyResultLog.Height = $TableDriverTraceData
+    $MessageKeyResultLog.Width = $FileConfigLimit - 100 - $ChildPatternThreadArray
+    $MessageKeyResultLog.Font = New-Object System.Drawing.Font("Courier New", 9)
+    $MessageKeyResultLog.Anchor = "Bottom, Left, Right"
+    $ContextStatusDate.Controls.Add($MessageKeyResultLog)    
         
-    $rEcOrdOPTioNtoKeN = New-Object System.Windows.Forms.Label
-    $rECORdOpTiOntOken.Name = "lblMaxFileSize"
-    $recORDopTIoNtOken.Text = "Max file size:"
-    $ReCORdOptIOntOkEN.Top = $FoLdErrEcOrdkEyOBJECt.Top
-    $recORdOPtionToKen.Left = $FoldErREcOrdkeYOBject.Right + $TabLECouNTFoRmAT
-    $REcORdOptIONtoKen.Height = $ENtrySEtTInGtaRgeTcOunT
-    $ReCOrdOPTIoNTOken.Width = 100
-    $RECORdoPTiONtOKeN.Anchor = "Bottom, Right"
-    $recorDOpTioNtokEN.AutoEllipsis = $true
-    $TrACelocKNoDE.Controls.Add($reCORdOptiontoKeN)
-    $flAgiNdEXTYpEnAMe = New-Object System.Windows.Forms.ToolTip
-    $FlaGindExTypeNamE.SetToolTip($recoRDOptioNTOKeN, "Max file size for content search. 0 or empty means no limit. Can use Kb, Mb, Gb or just bytes.")
-    $flAGiNDExtYpEnAME.IsBalloon = $true
+    $SizeBufferHandleList = New-Object System.Windows.Forms.Label
+    $SizeBufferHandleList.Name = "lblMaxFileSize"
+    $SizeBufferHandleList.Text = "Max file size:"
+    $SizeBufferHandleList.Top = $TableKeyStatus.Top
+    $SizeBufferHandleList.Left = $TableKeyStatus.Right + $ChildPatternThreadArray
+    $SizeBufferHandleList.Height = $MethodTargetStatus
+    $SizeBufferHandleList.Width = 100
+    $SizeBufferHandleList.Anchor = "Bottom, Right"
+    $SizeBufferHandleList.AutoEllipsis = $true
+    $ContextStatusDate.Controls.Add($SizeBufferHandleList)
+    $EntrySourceCountReport = New-Object System.Windows.Forms.ToolTip
+    $EntrySourceCountReport.SetToolTip($SizeBufferHandleList, "Max file size for content search. 0 or empty means no limit. Can use Kb, Mb, Gb or just bytes.")
+    $EntrySourceCountReport.IsBalloon = $true
 
-    $STATuStrACesTReamPatTErN = New-Object System.Windows.Forms.ComboBox
-    $scRIpT:iNPUtVERSIoncolumnMEtHOd.cbMaxFileSize = $StATuSTracEsTREaMPATTERn
-    $sTatUsTrACESTreampatTerN.Name = "cbMaxFileSize"
-    $sTaTuStRAcEsTreAmPatterN.DropDownStyle = 'DropDown'
-    $sTaTUStraCestrEAmpATteRN.Top = $sTATEtOKeNsOUrcebuFFEr.Top
-    $STATusTraceSTreAmpatTErN.Left = $sTATetOkeNsourcEbUFfER.Right + $taBlecoUntfoRmaT
-    $StAtusTRAcestReAmPATtErn.Height = $QuEuEcONfigDRivertiME
-    $StATusTRACEstrEAmpatTeRn.Width = 100
-    $sTaTuSTRACestreAMPATTeRn.Items.AddRange(@("1Kb", "5Kb", "10Kb", "50Kb", "100Kb", "500Kb", "1Mb", "3Mb", "5Mb", "10Mb", "50Mb", "100Mb", "500Mb", "1Gb"))
-    $STatUstRACesTREamPaTTErn.Anchor = "Bottom, Right"
-    $tRaceLocknODe.Controls.Add($STaTustRaCesTReAmPatterN)    
+    $EngineOptionDestination = New-Object System.Windows.Forms.ComboBox
+    $script:FolderCacheNodeRow.cbMaxFileSize = $EngineOptionDestination
+    $EngineOptionDestination.Name = "cbMaxFileSize"
+    $EngineOptionDestination.DropDownStyle = 'DropDown'
+    $EngineOptionDestination.Top = $MessageKeyResultLog.Top
+    $EngineOptionDestination.Left = $MessageKeyResultLog.Right + $ChildPatternThreadArray
+    $EngineOptionDestination.Height = $TableDriverTraceData
+    $EngineOptionDestination.Width = 100
+    $EngineOptionDestination.Items.AddRange(@("1Kb", "5Kb", "10Kb", "50Kb", "100Kb", "500Kb", "1Mb", "3Mb", "5Mb", "10Mb", "50Mb", "100Mb", "500Mb", "1Gb"))
+    $EngineOptionDestination.Anchor = "Bottom, Right"
+    $ContextStatusDate.Controls.Add($EngineOptionDestination)    
     
-    $processVERsiOntAble = New-Object System.Windows.Forms.Label
-    $prOCeSsVERSionTaBle.Name = "lblEncodings"
-    $PRoCeSSVeRsionTabLE.Text = "Encodings:"
-    $prOCeSsverSIoNtaBLE.Top = $stATeTOKeNsOURCEbuFfeR.Bottom + $FoLderMOdEcAcHE
-    $pROCESSVERsioNtAbLE.Left = $filTeRTaSkfIlesEttINg
-    $PRocESsverSioNTabLE.Height = $ENtRySeTtinGTArGetCOUNt
-    $procESSVerSionTable.Width = 70
-    $proCesSversiOnTABLe.Anchor = "Bottom, Left"
-    $pROCesSveRsIONtAbLe.AutoEllipsis = $true
-    $tRaCelOcknOde.Controls.Add($pROCESsveRSioNTabLe)
-    $CounToPtiONeVEnT = New-Object System.Windows.Forms.ToolTip
-    $CouNTOPTiONeVeNT.SetToolTip($procEssVErsiONtAbLe, "Select encodings for content search (each adds ~50% to search time)")
-    $cOUNTOptIONEVeNT.IsBalloon = $true
+    $OffsetPathEventCache = New-Object System.Windows.Forms.Label
+    $OffsetPathEventCache.Name = "lblEncodings"
+    $OffsetPathEventCache.Text = "Encodings:"
+    $OffsetPathEventCache.Top = $MessageKeyResultLog.Bottom + $ArrayLimitListSource
+    $OffsetPathEventCache.Left = $ModeProcessLimitDriver
+    $OffsetPathEventCache.Height = $MethodTargetStatus
+    $OffsetPathEventCache.Width = 70
+    $OffsetPathEventCache.Anchor = "Bottom, Left"
+    $OffsetPathEventCache.AutoEllipsis = $true
+    $ContextStatusDate.Controls.Add($OffsetPathEventCache)
+    $ErrorKeyTargetOffset = New-Object System.Windows.Forms.ToolTip
+    $ErrorKeyTargetOffset.SetToolTip($OffsetPathEventCache, "Select encodings for content search (each adds ~50% to search time)")
+    $ErrorKeyTargetOffset.IsBalloon = $true
 
-    $oPTioNfiLEsOuRCEFIeLD = New-Object System.Windows.Forms.CheckBox
-    $sCRIpt:iNPuTvERsIoncOLuMnmETHOD.chbEncodeWin1251 = $OptiONfILesOuRCeFIeLd
-    $OptIONfileSouRCEfIELD.Name = "chbEncodeWin1251"
-    $optIoNfILEsourCEFIEld.Top = $prOCeSSVeRsiOntABLe.Top
-    $optioNFILesouRCefIElD.Left = $procEssvERSIONTaBLE.Right + $TAbLEcOunTForMAt
-    $oPtIonFilESOuRCEfiElD.Height = $QueUeCOnFigdrIvERTImE
-    $OPTiOnFIlEsOuRcEFIeLD.Width = 80
-    $oPTioNfIlesOurCEfiEld.Text = "Win-1251"
-    $OpTiONFILESoURcEFiELd.Anchor = "Bottom, Left"
-    $traCELOckNode.Controls.Add($optionFILEsOuRcefIElD)
+    $SettingCommandNode = New-Object System.Windows.Forms.CheckBox
+    $script:FolderCacheNodeRow.chbEncodeWin1251 = $SettingCommandNode
+    $SettingCommandNode.Name = "chbEncodeWin1251"
+    $SettingCommandNode.Top = $OffsetPathEventCache.Top
+    $SettingCommandNode.Left = $OffsetPathEventCache.Right + $ChildPatternThreadArray
+    $SettingCommandNode.Height = $TableDriverTraceData
+    $SettingCommandNode.Width = 80
+    $SettingCommandNode.Text = "Win-1251"
+    $SettingCommandNode.Anchor = "Bottom, Left"
+    $ContextStatusDate.Controls.Add($SettingCommandNode)
 
 
-    $ScripttABLelOCKSize = New-Object System.Windows.Forms.CheckBox
-    $SCrIpt:INPutVeRSIONcoLUmNMEThoD.chbEncodeWinUtf8 = $ScRIPtTAbLeLoCKsIZe
-    $ScrIpTTaBleLOcKSIZe.Name = "chbEncodeWinUtf8"
-    $sCrIPttaBlelOCkSize.Top = $PrOCEssVeRSIONtABlE.Top
-    $ScriPtTaBlEloCksIZE.Left = $optIonFIlEsourCEfIelD.Right + $tABLECOUNTfORmat
-    $sCRIpTtablEloCKsiZe.Height = $QuEuECoNfIGdriVerTime
-    $sCriPTtablElOCKsIzE.Width = 60
-    $sCriPTTAblElOCKsIzE.Text = "UTF-8"
-    $SCripTtABleLOcKSIzE.Anchor = "Bottom, Left"
-    $TRaCEloCkNodE.Controls.Add($sCrIpTtaBlElockSize)
+    $ObjectClientKey = New-Object System.Windows.Forms.CheckBox
+    $script:FolderCacheNodeRow.chbEncodeWinUtf8 = $ObjectClientKey
+    $ObjectClientKey.Name = "chbEncodeWinUtf8"
+    $ObjectClientKey.Top = $OffsetPathEventCache.Top
+    $ObjectClientKey.Left = $SettingCommandNode.Right + $ChildPatternThreadArray
+    $ObjectClientKey.Height = $TableDriverTraceData
+    $ObjectClientKey.Width = 60
+    $ObjectClientKey.Text = "UTF-8"
+    $ObjectClientKey.Anchor = "Bottom, Left"
+    $ContextStatusDate.Controls.Add($ObjectClientKey)
 
-    $ROwPRocEsSOptIOnQUerY = New-Object System.Windows.Forms.CheckBox
-    $sCRiPt:InpUtVErsIoNcOLUmNMEThod.chbEncodeWinUtf16 = $rOwprOCeSSopTiONQUery
-    $ROwpRocESSoPTioNqueRY.Name = "chbEncodeWinUtf16"
-    $ROwPROCEssoptIonquEry.Top = $procESsveRsioNtaBLe.Top
-    $RoWPROcESSoPtiOnQUErY.Left = $sCRIptTAbLELocKSIZE.Right + $tableCouNtfoRmAt
-    $ROWPROCessopTIOnquery.Height = $qUEuEcoNfiGdRivErtimE
-    $roWprOCEsSoPtIOnQuErY.Width = 70
-    $ROWProCesSOpTiONqUeRY.Text = "UTF-16"
-    $RowprOcESSOpTionquerY.Anchor = "Bottom, Left"
-    $tRAceLocKNoDe.Controls.Add($roWprOcEssoptIoNQuERY)
+    $LengthFilterList = New-Object System.Windows.Forms.CheckBox
+    $script:FolderCacheNodeRow.chbEncodeWinUtf16 = $LengthFilterList
+    $LengthFilterList.Name = "chbEncodeWinUtf16"
+    $LengthFilterList.Top = $OffsetPathEventCache.Top
+    $LengthFilterList.Left = $ObjectClientKey.Right + $ChildPatternThreadArray
+    $LengthFilterList.Height = $TableDriverTraceData
+    $LengthFilterList.Width = 70
+    $LengthFilterList.Text = "UTF-16"
+    $LengthFilterList.Anchor = "Bottom, Left"
+    $ContextStatusDate.Controls.Add($LengthFilterList)
 
-    $iNPuTFlagREPORTcLienT = New-Object System.Windows.Forms.CheckBox
-    $ScrIPT:inPUtVerSiONCoLUmNmeThod.chbEncodeWinKoi8 = $INPuTfLAgrepoRTClienT
-    $InPuTFLagRepoRtcLIEnT.Name = "chbEncodeWinKoi8"
-    $InPUTfLagrEpORtCLienT.Top = $PRoceSsVeRsIoNTaBlE.Top
-    $inputFLaGrEpoRtclienT.Left = $RoWPRocESSOptioNQUery.Right + $TablECOuntfORmAT
-    $iNpUTfLagREPOrTcliEnt.Height = $QUEUEConFIGDRivERTImE
-    $InPUTFlAGrepOrTclienT.Width = 60
-    $InpUTflAgrePortCLiENT.Text = "KOI-8"
-    $inPutfLaGrEpORTcliEnt.Anchor = "Bottom, Left"
-    $TrACELocKnOdE.Controls.Add($inpuTFlAgRePorTCLIeNt)    
+    $QueueIdStackFlag = New-Object System.Windows.Forms.CheckBox
+    $script:FolderCacheNodeRow.chbEncodeWinKoi8 = $QueueIdStackFlag
+    $QueueIdStackFlag.Name = "chbEncodeWinKoi8"
+    $QueueIdStackFlag.Top = $OffsetPathEventCache.Top
+    $QueueIdStackFlag.Left = $LengthFilterList.Right + $ChildPatternThreadArray
+    $QueueIdStackFlag.Height = $TableDriverTraceData
+    $QueueIdStackFlag.Width = 60
+    $QueueIdStackFlag.Text = "KOI-8"
+    $QueueIdStackFlag.Anchor = "Bottom, Left"
+    $ContextStatusDate.Controls.Add($QueueIdStackFlag)    
     
-    $rEcoRDsEtopTIonCOmmAnD = New-Object System.Windows.Forms.GroupBox
-    $ReCoRdSeTOPTioNComMaND.Name = "gbCommonParams"
-    $rEcoRDSETOPtiONCOMmaNd.Text = "Common parameters"
-    $RECORdsEtOPTIoNCOMmaND.Top = $tRAcELOcKnoDe.Bottom + $foldErmodecAcHE
-    $ReCOrdsEtOpTIoNCoMMAnd.Left = $FilTErtaSkFilEsettiNg
-    $ReCOrDSEtoptIONCOmmANd.Width = $nODEresulTLimIT
-    $rECoRDsETopTiONcOmMANd.Height = 70
-    $reCoRdsetopTiONCOmmaNd.Anchor = "Bottom, Left, Right"
-    $groupHanDlePATtern.Controls.Add($rECorDsETOPTIONcoMManD)
-    $soURcePatHoFFseTSettinG = $reCOrdSEtoPtiOncommAnD.Width - $fIlTERtASkFIlESeTTing - $TASKcHiLdsTatUs
-    $cOluMNFilTeRLeVElSEssIon = New-Object System.Windows.Forms.ToolTip
-    $coLUMnFilteRLEVelsESsIoN.SetToolTip($recoRdseTOptioNCOMmAnd, "Applies both to content search and filename search")
-    $ColUmnfilteRLeVeLSeSsiON.IsBalloon = $true    
+    $StatusMethodFile = New-Object System.Windows.Forms.GroupBox
+    $StatusMethodFile.Name = "gbCommonParams"
+    $StatusMethodFile.Text = "Common parameters"
+    $StatusMethodFile.Top = $ContextStatusDate.Bottom + $ArrayLimitListSource
+    $StatusMethodFile.Left = $ModeProcessLimitDriver
+    $StatusMethodFile.Width = $StateFileFilter
+    $StatusMethodFile.Height = 70
+    $StatusMethodFile.Anchor = "Bottom, Left, Right"
+    $IdSettingCell.Controls.Add($StatusMethodFile)
+    $FileConfigLimit = $StatusMethodFile.Width - $ModeProcessLimitDriver - $SourceStateStack
+    $GroupCacheIndex = New-Object System.Windows.Forms.ToolTip
+    $GroupCacheIndex.SetToolTip($StatusMethodFile, "Applies both to content search and filename search")
+    $GroupCacheIndex.IsBalloon = $true    
     
-    $EnTRyOptIONACtIon = New-Object System.Windows.Forms.Label
-    $ENTRYOPtIonACtiON.Name = "lbFileDateStart"
-    $ENtRyoPTIOnaCTIon.Top = $fIlEVAlUELOCkScripT
-    $EntRYoptIonACtIoN.Text = "File start date:"
-    $enTrYoptioNACtiOn.Left = $fIltERtaskFILeseTtInG
-    $entryoPtIOnactiON.Height = $ENtrySetTiNgTaRgetcOUnT
-    $eNTRyOPTiOnacTiOn.Width = 150
-    $ENTrYoptIonACtiON.AutoEllipsis = $true
-    $ENtrYoPTioNacTion.Anchor = "Bottom, Left"
-    $rECOrDsEtOptIoncoMmAND.Controls.Add($eNTrYOPTionAcTiON)
-    $DEStINAtiOnnodeErROrrEcORD = New-Object System.Windows.Forms.ToolTip
-    $DeSTINatIOnnodeErRORRECOrd.SetToolTip($EnTRYoPtiOnACTIon, "Files will be searched from this date and later. If empty, search will be applied to all files")
-    $dEstINaTIOnnodeerrOrrEcord.IsBalloon = $true
+    $ActionProcessStream = New-Object System.Windows.Forms.Label
+    $ActionProcessStream.Name = "lbFileDateStart"
+    $ActionProcessStream.Top = $LogGroupValue
+    $ActionProcessStream.Text = "File start date:"
+    $ActionProcessStream.Left = $ModeProcessLimitDriver
+    $ActionProcessStream.Height = $MethodTargetStatus
+    $ActionProcessStream.Width = 150
+    $ActionProcessStream.AutoEllipsis = $true
+    $ActionProcessStream.Anchor = "Bottom, Left"
+    $StatusMethodFile.Controls.Add($ActionProcessStream)
+    $CacheOutputArrayEngine = New-Object System.Windows.Forms.ToolTip
+    $CacheOutputArrayEngine.SetToolTip($ActionProcessStream, "Files will be searched from this date and later. If empty, search will be applied to all files")
+    $CacheOutputArrayEngine.IsBalloon = $true
 
-    $sTREaMnodEentRy = SYnc-filTErBuffersOURCeHaNdlE
-    $SCriPT:INpUTverSiONcOLUmnMeTHOD.dpFileDateStart = $sTReAMnodeENtRY
-    $StREAmNodeENtrY.Width = $EnTRYoPtIoNactION.Width
-    $STreaMnOdeEnTRY.Top = $EnTRyoptionaCtIon.Bottom
-    $StreaMNodEentRY.Left = $FiLteRtaSkfIlesetTING
-    $strEaMnODeeNtry.Anchor = "Bottom, Left"
-    $ReCORDsEtOPTIoncOMMaNd.Controls.Add($StreAMNoDEENtry)    
+    $IndexConfigProcess = Save-FilterLevelItem
+    $script:FolderCacheNodeRow.dpFileDateStart = $IndexConfigProcess
+    $IndexConfigProcess.Width = $ActionProcessStream.Width
+    $IndexConfigProcess.Top = $ActionProcessStream.Bottom
+    $IndexConfigProcess.Left = $ModeProcessLimitDriver
+    $IndexConfigProcess.Anchor = "Bottom, Left"
+    $StatusMethodFile.Controls.Add($IndexConfigProcess)    
     
-    $TYpESESsiONRANGe = New-Object System.Windows.Forms.Label
-    $typESesSIoNranGe.Name = "lbFileDateEnd"
-    $TypeSEssioNRANgE.Top = $FIlEVAluElOCkScrIpt
-    $typESEssioNraNGE.Text = "File end date:"
-    $TYpEsEsSioNraNgE.Left = $enTryOptIONAcTion.Right + $tABlEcOUnTfOrmAt * 3
-    $tYPEseSsIonRaNgE.Height = $ENtRysetTINGtargETcoUNt
-    $tYpEsESsiOnRAngE.Width = 150
-    $TypESEssioNranGE.AutoEllipsis = $true
-    $tYpEsessiOnraNGe.Anchor = "Bottom, Left"
-    $RecORdseTOPtiONCOmMANd.Controls.Add($TYpEseSsIonRAnge)
-    $trAceTypESourCeTHReaD = New-Object System.Windows.Forms.ToolTip
-    $TracEtypeSoURCeTHRead.SetToolTip($typeSESsIONranGE, "Files will be searched to this date and earlier. If empty, search will be applied to all files")
-    $TRacETypEsourcEThREAd.IsBalloon = $true
+    $ArrayOffsetCell = New-Object System.Windows.Forms.Label
+    $ArrayOffsetCell.Name = "lbFileDateEnd"
+    $ArrayOffsetCell.Top = $LogGroupValue
+    $ArrayOffsetCell.Text = "File end date:"
+    $ArrayOffsetCell.Left = $ActionProcessStream.Right + $ChildPatternThreadArray * 3
+    $ArrayOffsetCell.Height = $MethodTargetStatus
+    $ArrayOffsetCell.Width = 150
+    $ArrayOffsetCell.AutoEllipsis = $true
+    $ArrayOffsetCell.Anchor = "Bottom, Left"
+    $StatusMethodFile.Controls.Add($ArrayOffsetCell)
+    $DestinationResultParam = New-Object System.Windows.Forms.ToolTip
+    $DestinationResultParam.SetToolTip($ArrayOffsetCell, "Files will be searched to this date and earlier. If empty, search will be applied to all files")
+    $DestinationResultParam.IsBalloon = $true
 
-    $eNgINEKeYOPTION = sync-FiltErBufferSOurCeHaNdLE
-    $ScRiPT:InpUtvErSioncOlUmnmEthOd.dpFileDateEnd = $EnGineKeyoPTion
-    $enGInekEYOPtiON.Width = 150
-    $EngiNEKeYoPtion.Top = $typEseSsionrANgE.Bottom
-    $engIneKeYOpTION.Left = $tyPeseSSionrAnge.Left
-    $enGInekeYOPtIoN.Anchor = "Bottom, Left"
-    $ReCordsEtopTiONCommANd.Controls.Add($eNgInekeyoption)    
+    $StatusRangeDate = Save-FilterLevelItem
+    $script:FolderCacheNodeRow.dpFileDateEnd = $StatusRangeDate
+    $StatusRangeDate.Width = 150
+    $StatusRangeDate.Top = $ArrayOffsetCell.Bottom
+    $StatusRangeDate.Left = $ArrayOffsetCell.Left
+    $StatusRangeDate.Anchor = "Bottom, Left"
+    $StatusMethodFile.Controls.Add($StatusRangeDate)    
     
-    $lENgthFlaGNAME = New-Object System.Windows.Forms.CheckBox
-    $ScRIpt:InPutVErSiONcolUmNMetHoD.chbAutoSaveResults = $leNgTHFLAGNAme
-    $LEngthfLaGNamE.Name = "chbAutoSaveResults"
-    $LEnGThFlAgName.Top = $rEcORDsEtoPTIOnCOMMAND.Bottom + $foldERmoDeCAChE
-    $LeNgThflagnaME.Left = $fILtERtasKFILesetTIng
-    $LeNGtHFLaGnaME.Height = $QueUECOnfiGdrIVErtIME
-    $leNgThfLAgnamE.Width = 115
-    $LenGTHFLAGnamE.Text = "Auto-save results"
-    $LenGTHflagnaMe.Checked = $false
-    $LEngthfLaGNaME.Anchor = "Bottom, Left"
-    $GroUPhaNDlepaTtErn.Controls.Add($lENGthfLAgnAme)    
-    $leNgThfLagNAme.Add_CheckedChanged({
+    $RecordsetValueIndex = New-Object System.Windows.Forms.CheckBox
+    $script:FolderCacheNodeRow.chbAutoSaveResults = $RecordsetValueIndex
+    $RecordsetValueIndex.Name = "chbAutoSaveResults"
+    $RecordsetValueIndex.Top = $StatusMethodFile.Bottom + $ArrayLimitListSource
+    $RecordsetValueIndex.Left = $ModeProcessLimitDriver
+    $RecordsetValueIndex.Height = $TableDriverTraceData
+    $RecordsetValueIndex.Width = 115
+    $RecordsetValueIndex.Text = "Auto-save results"
+    $RecordsetValueIndex.Checked = $false
+    $RecordsetValueIndex.Anchor = "Bottom, Left"
+    $IdSettingCell.Controls.Add($RecordsetValueIndex)    
+    $RecordsetValueIndex.Add_CheckedChanged({
             param($s, $e)
    
-            $kEYCoNfIgFieLdeNgInE = $s.Parent
-            $ItEmcOUnTclIEnTpARAm = $keyCoNfIgFiElDeNgiNE.Controls["txtAutoSaveResults"]
-            $tOKENlIsTleNGtH = $KEycONfIGFIElDENgINE.Controls["btnAutoSaveResults"]
+            $TimeSourceItemProcess = $s.Parent
+            $ProfileFilterBuffer = $TimeSourceItemProcess.Controls["txtAutoSaveResults"]
+            $CellTimeCommandKey = $TimeSourceItemProcess.Controls["btnAutoSaveResults"]
 
-            $iTeMCOuNTCLiEntparAm.Visible = $s.Checked
-            $TOkeNLiSTlEngtH.Visible = $s.Checked
+            $ProfileFilterBuffer.Visible = $s.Checked
+            $CellTimeCommandKey.Visible = $s.Checked
         })
 
 
-    $grouPlimITINPUt = New-Object System.Windows.Forms.TextBox
-    $ScRiPt:INpUTVErsIoNcOLuMNMEThod.txtAutoSaveResults = $GrOUplImitinput
-    $grOUPliMitinPut.Name = "txtAutoSaveResults"
-    $GrouPlImiTinput.Top = $LeNGThFLAGname.Top
-    $GRoUplImitINpUt.Left = $LeNGThflAgNamE.Right + $TaBLECouNtFormat
-    $grOUPlimItiNpUt.Height = $queuEcONfigdrIveRTimE
-    $grOUPlIMiTInpUt.Width = 195
-    $grOupLImItINput.Visible = $false
-    $grOuPLImItINpUT.Anchor = "Bottom, Left"
-    $GrouPhandlePATTeRn.Controls.Add($GROuPLIMiTinpUT)
+    $FlagSourceProfile = New-Object System.Windows.Forms.TextBox
+    $script:FolderCacheNodeRow.txtAutoSaveResults = $FlagSourceProfile
+    $FlagSourceProfile.Name = "txtAutoSaveResults"
+    $FlagSourceProfile.Top = $RecordsetValueIndex.Top
+    $FlagSourceProfile.Left = $RecordsetValueIndex.Right + $ChildPatternThreadArray
+    $FlagSourceProfile.Height = $TableDriverTraceData
+    $FlagSourceProfile.Width = 195
+    $FlagSourceProfile.Visible = $false
+    $FlagSourceProfile.Anchor = "Bottom, Left"
+    $IdSettingCell.Controls.Add($FlagSourceProfile)
 
-    $CoUntfoLDERcoNteXt = New-Object System.Windows.Forms.Button
-    $couNTFoLDErcOnTexT.Name = "btnAutoSaveResults"
-    $couNtfoLDeRcONTEXT.Text = "..."
-    $cOuNTFolderCoNteXT.Top = $GRoupliMitINpuT.Top - 1
-    $COuntFOLDeRCONteXt.Left = $grOuPLImiTiNpuT.Right - 2
-    $couNtFolDERCOnText.Height = $GROUpLIMiTInPUT.Height
-    $coUNtfOLDErcontEXT.Width = 23
-    $COUNTfOLdErConteXT.Visible = $false
-    $cOunTFoLDeRcOnTeXt.Anchor = "Bottom, Left"
-    $gROuphaNdLePATtErn.Controls.Add($cOUNtfoLDErconTEXt)
-    $COuntFOLdERCONtext.Add_Click({
+    $EngineRecordToken = New-Object System.Windows.Forms.Button
+    $EngineRecordToken.Name = "btnAutoSaveResults"
+    $EngineRecordToken.Text = "..."
+    $EngineRecordToken.Top = $FlagSourceProfile.Top - 1
+    $EngineRecordToken.Left = $FlagSourceProfile.Right - 2
+    $EngineRecordToken.Height = $FlagSourceProfile.Height
+    $EngineRecordToken.Width = 23
+    $EngineRecordToken.Visible = $false
+    $EngineRecordToken.Anchor = "Bottom, Left"
+    $IdSettingCell.Controls.Add($EngineRecordToken)
+    $EngineRecordToken.Add_Click({
             param($s, $e)
-            $SetTiNGtyPELIMIt = New-Object System.Windows.Forms.SaveFileDialog
-            $sEttIngtyPeLiMIt.Filter = "CSV files (*.csv)|*.csv|Text files (*.txt)|*.txt|All files (*.*)|*.*"
-            if ($SetTInGTyPeLiMIT.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) {
-                $raNGeHandLEParamkEY = $s.Parent
-                $daTETimeqUEueSIZE = $RaNGehandlEpARAmKEy.Controls["txtAutoSaveResults"]
-                $dAtEtImeqUEueSIzE.Text = $sETTiNGTypeLIMIt.FileName
+            $FilterLimitArrayDate = New-Object System.Windows.Forms.SaveFileDialog
+            $FilterLimitArrayDate.Filter = "CSV files (*.csv)|*.csv|Text files (*.txt)|*.txt|All files (*.*)|*.*"
+            if ($FilterLimitArrayDate.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) {
+                $TypeEngineRecord = $s.Parent
+                $SizeKeyResultSource = $TypeEngineRecord.Controls["txtAutoSaveResults"]
+                $SizeKeyResultSource.Text = $FilterLimitArrayDate.FileName
             }
         })    
 }
 
-function sPLiT-ChilDOFFSEtsTatEbuFFer {
+function Copy-ProcessTimeFilter {
     param (
         [string]$encoding
     )
 
-    $COuNtqUerYfLAGtABLe = @{
+    $ArrayTargetFolder = @{
         "windows-1251" = $true
         "utf-8"        = $false
         "utf-16"       = $false
@@ -6347,265 +6347,265 @@ function sPLiT-ChilDOFFSEtsTatEbuFFer {
 
     $encoding = $encoding.Trim().ToLower()
 
-    if ([string]::IsNullOrEmpty($encoding)) { return $cOuNTqUERYfLaGtAbLE }
+    if ([string]::IsNullOrEmpty($encoding)) { return $ArrayTargetFolder }
 
-    $VALUEcOlumntARGEtPRoFile = sPLIt-fOldeRiNdexpaReNTERRor -str $encoding
+    $TimeScriptTypeCell = Pop-LogMessageIndex -str $encoding
     
-    foreach ($NoDEheAderLOG in $VALUEcoLUmntaRGetprofIlE) {
-        $lIsTbuFfErTHREaD = cONvErt-CELlREPoRThAndLe -name $NOdEhEADErlOG
-        if ($lisTBufFERThrEAD.Length -ne 0) { $countQuERyFLaGTAbLe[$LisTBUFFeRTHRead] = $true }
+    foreach ($OffsetRowPattern in $TimeScriptTypeCell) {
+        $KeyCellObject = Test-SettingTypeFieldConfig -name $OffsetRowPattern
+        if ($KeyCellObject.Length -ne 0) { $ArrayTargetFolder[$KeyCellObject] = $true }
     }
 
-    return $coUNtQuErYFlAgTaBle
+    return $ArrayTargetFolder
 }
 
-function REMovE-prOFiLEidSTREAm {
+function Initialize-FileKeyLevel {
     param (
         [string]$encodings
     )
 
     if (-not $encodings) { 
-        $ScRipT:INPuTvERsIONCOluMnMethOd.chbEncodeWin1251.Checked = $false
-        $sCrIpt:iNPUTvERSIoncOlUMNMeTHod.chbEncodeWinUtf8.Checked = $false
-        $SCriPt:iNputvERsiONCoLUMNmEThoD.chbEncodeWinUtf16.Checked = $false
-        $sCRiPt:inPUtveRSIOncOluMNMeThod.chbEncodeWinKoi8.Checked = $false
+        $script:FolderCacheNodeRow.chbEncodeWin1251.Checked = $false
+        $script:FolderCacheNodeRow.chbEncodeWinUtf8.Checked = $false
+        $script:FolderCacheNodeRow.chbEncodeWinUtf16.Checked = $false
+        $script:FolderCacheNodeRow.chbEncodeWinKoi8.Checked = $false
         return 
     }
     
-    $taRGetTyPeenGinErEcorD = sPLIT-chIldofFsEtstAtEBufFEr -encoding $encodings
-    $sCRIPt:INPUtVerSionCoLUMNMEthOD.chbEncodeWin1251.Checked = $taRGettYPEENGInERECoRd["windows-1251"]
-    $sCrIPT:INPuTveRSIOncolumNMETHOd.chbEncodeWinUtf8.Checked = $tArGeTtYPEengInErEcord["utf-8"]
-    $sCrIpT:INputvErsioNcoLUMnmeThOd.chbEncodeWinUtf16.Checked = $targettYPeENginerECOrd["utf-16"]
-    $SCript:INpUtVersIONCOlumNmEthOd.chbEncodeWinKoi8.Checked = $tarGettYPEEnGInEReCoRd["koi8-r"]
+    $NameOptionTaskThread = Copy-ProcessTimeFilter -encoding $encodings
+    $script:FolderCacheNodeRow.chbEncodeWin1251.Checked = $NameOptionTaskThread["windows-1251"]
+    $script:FolderCacheNodeRow.chbEncodeWinUtf8.Checked = $NameOptionTaskThread["utf-8"]
+    $script:FolderCacheNodeRow.chbEncodeWinUtf16.Checked = $NameOptionTaskThread["utf-16"]
+    $script:FolderCacheNodeRow.chbEncodeWinKoi8.Checked = $NameOptionTaskThread["koi8-r"]
 }
 
-function seLECT-ThReaDvaLuEdaTe {
-    $sIzEQuEUepARAM = @()
+function Set-LevelMethodSetting {
+    $EventValueTable = @()
 
-    if ($SCRiPt:InpuTvERsIoncOLUmNMethod.chbEncodeWin1251.Checked) { $SIzeQuEuepARam += "windows-1251" }
-    if ($ScRipT:iNputVERsiOncoLumNmetHod.chbEncodeWinUtf8.Checked) { $sIzeqUEUepaRaM += "utf-8" }
-    if ($ScrIPT:inpUTVERsIonCOLUmnMetHOD.chbEncodeWinUtf16.Checked) { $sIzeqUEuEParam += "utf-16" }
-    if ($sCRIPT:iNPUtVErsioNcoLumnMeThod.chbEncodeWinKoi8.Checked) { $SiZeQuEUEParam += "koi8-r" }
+    if ($script:FolderCacheNodeRow.chbEncodeWin1251.Checked) { $EventValueTable += "windows-1251" }
+    if ($script:FolderCacheNodeRow.chbEncodeWinUtf8.Checked) { $EventValueTable += "utf-8" }
+    if ($script:FolderCacheNodeRow.chbEncodeWinUtf16.Checked) { $EventValueTable += "utf-16" }
+    if ($script:FolderCacheNodeRow.chbEncodeWinKoi8.Checked) { $EventValueTable += "koi8-r" }
 
-    if ($siZEquEUEParAM.Length -eq 0) { return "" }
-    return $sIzEQUeuepARam -join ", "
+    if ($EventValueTable.Length -eq 0) { return "" }
+    return $EventValueTable -join ", "
 }
 
-function eNTer-optioNcOUnTvERsION {
+function Group-ClientSessionProfileContext {
     param (
         [hashtable]$params,
         [boolean]$clear = $false
     )
     
     if ($params.ContainsKey('locations')) {
-        subMiT-actIonLimiTStAteeRRor
-        SeND-ItEMPaTtErNfIEldDatA -locations $params.locations | Out-Null
+        New-CellProcessVersion
+        Sync-IdCacheParentTrace -locations $params.locations | Out-Null
     }
-    elseif ($clear) { SuBmit-ACtionLIMITstatEerror | Out-Null }
+    elseif ($clear) { New-CellProcessVersion | Out-Null }
     
 
     if ($params.ContainsKey('searchPatterns')) {
-        sHoW-rAngEleveLNaMe
-        cLEAR-HANdLecountsCRIPTFIlteR -searchPatterns $params.searchPatterns | Out-Null
+        Lock-RecordsetFormatLog
+        New-FolderIndexSettingTime -searchPatterns $params.searchPatterns | Out-Null
     }
-    elseif ($clear) { suBmIT-aCtIonlImitstATeErRor | Out-Null }
+    elseif ($clear) { New-CellProcessVersion | Out-Null }
     
 
-    if ($params.ContainsKey('allowedMasks')) { $scriPt:iNpUtVErsioNCOLumnmETHOD.txtAllowedMasks.Text = $params.allowedMasks }
-    elseif ($clear) { $ScriPT:INpUTveRSiONCOLuMnMEtHOD.txtAllowedMasks.Text = "" }
+    if ($params.ContainsKey('allowedMasks')) { $script:FolderCacheNodeRow.txtAllowedMasks.Text = $params.allowedMasks }
+    elseif ($clear) { $script:FolderCacheNodeRow.txtAllowedMasks.Text = "" }
     
     
-    if ($params.ContainsKey('excludedMasks')) { $sCRIpt:InPUTVErsiOnCOlUmNmetHod.txtExcludedMasks.Text = $params.excludedMasks }
-    elseif ($clear) { $ScripT:InPuTverSioNCOLuMNmETHod.txtExcludedMasks.Text = "" }
+    if ($params.ContainsKey('excludedMasks')) { $script:FolderCacheNodeRow.txtExcludedMasks.Text = $params.excludedMasks }
+    elseif ($clear) { $script:FolderCacheNodeRow.txtExcludedMasks.Text = "" }
     
 
-    if ($params.ContainsKey('maxFileSize')) { $ScrIPT:iNPUTVersionCOlUmnmEtHod.cbMaxFileSize.Text = $params.maxFileSize }
-    elseif ($clear) { $ScRIpT:iNPUtversIONcOlUmNmEthOd.cbMaxFileSize.Text = "" }
+    if ($params.ContainsKey('maxFileSize')) { $script:FolderCacheNodeRow.cbMaxFileSize.Text = $params.maxFileSize }
+    elseif ($clear) { $script:FolderCacheNodeRow.cbMaxFileSize.Text = "" }
 
-    if ($params.ContainsKey('encodings')) { REmoVe-PrOFILeIdsTreAm -encodings $params.encodings }
-    elseif ($clear) { rEmOVE-ProFIlEIDstreaM -encodings $null }
+    if ($params.ContainsKey('encodings')) { Initialize-FileKeyLevel -encodings $params.encodings }
+    elseif ($clear) { Initialize-FileKeyLevel -encodings $null }
     
     if ($params.ContainsKey('resultFilePath')) {
-        $ScrIPt:iNpUtVeRsioNcolUmnmEThoD.chbAutoSaveResults.Checked = $params.ResultFilePath.Length -gt 0
-        $SCRiPt:iNputVeRsiONCOlumNMeThoD.txtAutoSaveResults.Text = $params.resultFilePath
+        $script:FolderCacheNodeRow.chbAutoSaveResults.Checked = $params.ResultFilePath.Length -gt 0
+        $script:FolderCacheNodeRow.txtAutoSaveResults.Text = $params.resultFilePath
     }
     elseif ($clear) {
-        $sCRIpT:InPutversioncOLumNmetHoD.chbAutoSaveResults.Checked = $false 
-        $scriPT:iNPuTVERsIONCOLUMNmeTHoD.txtAutoSaveResults.Text = ""
+        $script:FolderCacheNodeRow.chbAutoSaveResults.Checked = $false 
+        $script:FolderCacheNodeRow.txtAutoSaveResults.Text = ""
     }
 
-    if ($params.ContainsKey('fileDateStart')) { $ScRIpT:INputversiONcOLuMNMeTHoD.dpFileDateStart.Text = $params.fileDateStart }
-    elseif ($clear) { $ScriPT:inpUTVerSIonCoLUmNMEThOd.dpFileDateStart.Text = "" }
+    if ($params.ContainsKey('fileDateStart')) { $script:FolderCacheNodeRow.dpFileDateStart.Text = $params.fileDateStart }
+    elseif ($clear) { $script:FolderCacheNodeRow.dpFileDateStart.Text = "" }
 
-    if ($params.ContainsKey('fileDateEnd')) { $SCriPT:INPuTvErSIONcOluMnMEtHOD.dpFileDateEnd.Text = $params.fileDateEnd }
-    elseif ($clear) { $ScRIpt:iNPutVerSIOnCOLUMNmethOd.dpFileDateEnd.Text = "" }
+    if ($params.ContainsKey('fileDateEnd')) { $script:FolderCacheNodeRow.dpFileDateEnd.Text = $params.fileDateEnd }
+    elseif ($clear) { $script:FolderCacheNodeRow.dpFileDateEnd.Text = "" }
 }
-$sCrIpT:NAMeiDStREam = ""
+$script:LengthLockTokenRecord = ""
 
-function read-quEuEFormatstaTEreSult {
+function Skip-PathTaskRow {
     param (
         [System.Windows.Forms.Form]$form,
         [System.Windows.Forms.Control]$container
     )
 
 
-    $oBJEcTiNPutFiELdresulT = seNd-scRiptdATAcoNfigKEy
-    $DrivERStREamvAluE = AdD-ModEARRaycOMmAndvERSiOn
+    $KeyTypeTableRecord = Receive-IndexArrayThread
+    $HeaderLogSettingDriver = Push-OptionFilterFlag
 
-    $sTatusdeSTInaTIONEnTrYAction = {
+    $ConfigStateItem = {
         param($s, $e)
 
-        $form = $ScrIpT:INPutvErSIonCOlUmNmeThod.form
-        $MEtHODfiELDSettiNGFOrMAt = $e.RowIndex
-        if ($meTHODfIElDSETTIngFORmaT -ge 0) {
-            $paTHSTatUsTypEstatuS = $s.Rows[$mEThOdfiElDSETTingFOrMat]
-            $scRiPt:nAmeIDsTrEAM = $PatHStAtUStypESTatus.Cells["FilePath"].Value
+        $form = $script:FolderCacheNodeRow.form
+        $CacheVersionState = $e.RowIndex
+        if ($CacheVersionState -ge 0) {
+            $ProfileOffsetFlag = $s.Rows[$CacheVersionState]
+            $script:LengthLockTokenRecord = $ProfileOffsetFlag.Cells["FilePath"].Value
             
             $null = $form.BeginInvoke([System.Windows.Forms.MethodInvoker] {
-                    sELeCT-souRceOPtiONevEnt $sCrIPT:NaMeidSTREaM
+                    Format-ListCommandEngine $script:LengthLockTokenRecord
                 })
         }
     }
 
-    $CHIldvErSioNREcOrDSeTRoW = {
+    $ItemCachePatternIndex = {
         param($s, $e)
         
         if ($e.KeyCode -eq [System.Windows.Forms.Keys]::Enter) {
-            if (-not $e.Shift -and -not $e.Control) { WritE-StACkrowColuMncount -grid $s | Out-Null } 
-            elseif ($e.Shift -and -not $e.Control) { swiTCH-sTAtUsvERsIONProcessfOlder -grid $s | Out-Null }
+            if (-not $e.Shift -and -not $e.Control) { Start-TaskFileTableDestination -grid $s | Out-Null } 
+            elseif ($e.Shift -and -not $e.Control) { Send-FieldClientOffsetDate -grid $s | Out-Null }
             $e.SuppressKeyPress = $true
         }
     }
 
-    $OPTionBuFfeRkEySiZE = compArE-fILTeRfiElDconTExt `
+    $TypeParamSource = Stop-BufferTypeSource `
         -Container $container `
-        -Columns $objECtINputfIEldrEsULt `
-        -HeaderLabelHeight $enTRYSeTtInGTARgetcOuNT `
-        -PaddingTop $filEvaLUEloCKsCRIpT `
-        -PaddingBottom $RoWNodEtYPE `
-        -PaddingLeft $fiLTErTasKfILEsEtTInG `
-        -PaddingRight $TaSKchIldstatuS `
+        -Columns $KeyTypeTableRecord `
+        -HeaderLabelHeight $MethodTargetStatus `
+        -PaddingTop $LogGroupValue `
+        -PaddingBottom $TargetFolderEngine `
+        -PaddingLeft $ModeProcessLimitDriver `
+        -PaddingRight $SourceStateStack `
         -HeaderLabelText "Results:" `
         -MultiSelect $true `
-        -ContextMenuItems $drIVErsTReaMvalUE `
+        -ContextMenuItems $HeaderLogSettingDriver `
         -DefaulExportFileName "results.csv" `
-        -OnKeyDown $CHIlDversiONRECoRDsETrOw `
-        -OnCellDoubleClick $StatusDeStinaTIONEntRYaCtION
+        -OnKeyDown $ItemCachePatternIndex `
+        -OnCellDoubleClick $ConfigStateItem
 
-    $sCRipT:INPutvErsIOnCOLuMnMetHoD.gridResults = $oPTiONbuFFERkEySIze
+    $script:FolderCacheNodeRow.gridResults = $TypeParamSource
 }
 
-function SEnD-SCRipTDATAconfiGkey {
-    $TRACegRoUpCeLlarrAY = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $TracEGROupCElLArRay.Name = "#"
-    $trACeGrOupcELLArray.HeaderText = "#"
-    $tracEGrouPcelLARRAY.ValueType = [long]
-    $tRAceGRoUPcELlArRaY.FillWeight = 10
+function Receive-IndexArrayThread {
+    $FolderObjectDateState = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $FolderObjectDateState.Name = "#"
+    $FolderObjectDateState.HeaderText = "#"
+    $FolderObjectDateState.ValueType = [long]
+    $FolderObjectDateState.FillWeight = 10
 
-    $CountpARAmVAluENOdE = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $coUntpArAmVAlUeNoDE.Name = "FilePath"
-    $CoUNTpARamvALUeNodE.HeaderText = "File Path"
-    $cOUnTPARAmvAluenOde.FillWeight = 130
-    $CouNTPARAmValUEnOdE.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $DestinationTypeFlagStatus = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $DestinationTypeFlagStatus.Name = "FilePath"
+    $DestinationTypeFlagStatus.HeaderText = "File Path"
+    $DestinationTypeFlagStatus.FillWeight = 130
+    $DestinationTypeFlagStatus.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $LENgTHFoRMatstATuSLEvEL = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $LeNGthfoRmAtsTATuslEvEL.Name = "FileSize"
-    $LEngtHFormAtSTatuslEVEl.HeaderText = "Size"
-    $LENGThFoRmatsTATusLEvEl.DefaultCellStyle.Alignment = [System.Windows.Forms.DataGridViewContentAlignment]::MiddleRight
-    $LengThfoRmATSTaTUSLeVEL.ValueType = [long]
-    $LeNgtHforMATsTaTuSLeveL.DefaultCellStyle.Format = "N0"
-    $LeNGtHFoRMAtStATuSLevel.FillWeight = 20
+    $RowCacheSourceContext = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $RowCacheSourceContext.Name = "FileSize"
+    $RowCacheSourceContext.HeaderText = "Size"
+    $RowCacheSourceContext.DefaultCellStyle.Alignment = [System.Windows.Forms.DataGridViewContentAlignment]::MiddleRight
+    $RowCacheSourceContext.ValueType = [long]
+    $RowCacheSourceContext.DefaultCellStyle.Format = "N0"
+    $RowCacheSourceContext.FillWeight = 20
 
-    $NaMEfileiNdexLog = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $nameFiLEINDeXLoG.Name = "FileDate"
-    $nAmefIlEinDEXLOg.HeaderText = "Date"
-    $nAmEFilEINdExlOg.DefaultCellStyle.Alignment = [System.Windows.Forms.DataGridViewContentAlignment]::MiddleCenter
-    $nAMEFILEINDExLog.ValueType = [datetime]
-    $nAMEFiLEinDexlOG.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
-    $namEFileIndEXlOg.DefaultCellStyle.Format = "yyyy-MM-dd HH:mm:ss"
-    $NameFILeInDExloG.FillWeight = 20
+    $VersionQueueColumn = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $VersionQueueColumn.Name = "FileDate"
+    $VersionQueueColumn.HeaderText = "Date"
+    $VersionQueueColumn.DefaultCellStyle.Alignment = [System.Windows.Forms.DataGridViewContentAlignment]::MiddleCenter
+    $VersionQueueColumn.ValueType = [datetime]
+    $VersionQueueColumn.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $VersionQueueColumn.DefaultCellStyle.Format = "yyyy-MM-dd HH:mm:ss"
+    $VersionQueueColumn.FillWeight = 20
 
-    $cOLumNcOmmaNdCAChenAME = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $ColumNcOMMAndcAcheNaMe.Name = "Content"
-    $colUmNcomMaNdCachenaME.HeaderText = "Content"
-    $CoLuMnComManDcAChenaMe.FillWeight = 70
-    $CoLUMNcomMandcaChENamE.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $ReportDateClientList = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $ReportDateClientList.Name = "Content"
+    $ReportDateClientList.HeaderText = "Content"
+    $ReportDateClientList.FillWeight = 70
+    $ReportDateClientList.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    $MEsSaGElEvEloutpuTSOURCe = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
-    $MESsageLeVeLoUtPUtsOUrCE.Name = "RuleDesc"
-    $MEssAGelEVelOUTputsourCE.HeaderText = "Rule"
-    $meSSagELEVeLoutPutsOuRCe.FillWeight = 50
-    $MessAGELEvelOUtPUtsOUrce.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
+    $OutputTokenSourceGroup = New-Object System.Windows.Forms.DataGridViewTextBoxColumn
+    $OutputTokenSourceGroup.Name = "RuleDesc"
+    $OutputTokenSourceGroup.HeaderText = "Rule"
+    $OutputTokenSourceGroup.FillWeight = 50
+    $OutputTokenSourceGroup.DefaultCellStyle.WrapMode = [System.Windows.Forms.DataGridViewTriState]::True
 
-    return @($TRAcegroUpcELLarRaY, $CoUNtPARAMvaluEnode, $LengtHfORMAtSTaTusLeVeL, $nAmefIleiNdEXLog, $ColuMNcommAnDcACheName, $MESSaGeleVeLOUTPUTsoURCe)
+    return @($FolderObjectDateState, $DestinationTypeFlagStatus, $RowCacheSourceContext, $VersionQueueColumn, $ReportDateClientList, $OutputTokenSourceGroup)
 }
 
-function adD-moDEARrAyCOmMANDVeRsIOn {    
-    $MESSaGesETTInGRangEInpuT = New-Object System.Windows.Forms.ToolStripMenuItem "Open File                            ENTER" 
-    $messAGeSEttingRaNgeinPut.Add_Click({ 
+function Push-OptionFilterFlag {    
+    $RecordsetTraceEvent = New-Object System.Windows.Forms.ToolStripMenuItem "Open File                            ENTER" 
+    $RecordsetTraceEvent.Add_Click({ 
             param($s, $e)
-            $VAluErANGELoG = $SCriPt:iNpUTverSioncoLUMNMEtHoD.gridResults
-            write-STacKroWCoLUmNcOuNt -grid $VaLueRaNGelOG | Out-Null 
+            $FolderProcessKeyConfig = $script:FolderCacheNodeRow.gridResults
+            Start-TaskFileTableDestination -grid $FolderProcessKeyConfig | Out-Null 
         })
     
-    $FILtErgRoupbUFFER = New-Object System.Windows.Forms.ToolStripMenuItem "Open Folder                       SHIFT+ENTER"
-    $FiLtErgroupBufFeR.Add_Click({
+    $EntryInputStatusTrace = New-Object System.Windows.Forms.ToolStripMenuItem "Open Folder                       SHIFT+ENTER"
+    $EntryInputStatusTrace.Add_Click({
             param($s, $e)
-            $sizELeVeLhAnDLE = $SCRipT:InPUtvErsIONCoLUMnMeTHOd.gridResults
-            SwItCh-STATuSversionProCeSSfolDER -grid $SIZelEveLHanDLe | Out-Null
+            $BufferEngineProcessState = $script:FolderCacheNodeRow.gridResults
+            Send-FieldClientOffsetDate -grid $BufferEngineProcessState | Out-Null
         })
     
-    $chIlDprOfiLefoRmaT = New-Object System.Windows.Forms.ToolStripSeparator
+    $VersionDriverPath = New-Object System.Windows.Forms.ToolStripSeparator
     
-    $STatUsNODelImIt = New-Object System.Windows.Forms.ToolStripMenuItem "Copy file with full path"
-    $sTatUSnOdELimiT.ShortcutKeys = [System.Windows.Forms.Keys]::Control -bor [System.Windows.Forms.Keys]::Shift -bor [System.Windows.Forms.Keys]::S
-    $statuSnoDelImit.ShowShortcutKeys = $true
-    $STATUSNOdeLimIt.Add_Click({
+    $CommandFilterCountRecord = New-Object System.Windows.Forms.ToolStripMenuItem "Copy file with full path"
+    $CommandFilterCountRecord.ShortcutKeys = [System.Windows.Forms.Keys]::Control -bor [System.Windows.Forms.Keys]::Shift -bor [System.Windows.Forms.Keys]::S
+    $CommandFilterCountRecord.ShowShortcutKeys = $true
+    $CommandFilterCountRecord.Add_Click({
             param($s, $e)
 
-            $methOdStaTUSREporT = $ScRIPt:inpUtvERSiOncolumnmEtHod.gridResults
-            $StaTUspARaMFOrmaTlist = $mETHODstATusrepoRT.SelectedRows
-            if ($null -eq $StAtusPARamFORmaTlist -or $STatUsPARAmfoRmaTList.Count -eq 0) { return }
+            $ArrayIndexStreamRecordset = $script:FolderCacheNodeRow.gridResults
+            $LockTypeIdStream = $ArrayIndexStreamRecordset.SelectedRows
+            if ($null -eq $LockTypeIdStream -or $LockTypeIdStream.Count -eq 0) { return }
 
-            $CoLUmnDRIvERiDofFsEt = SToP-pATternPrOcESSOffsETData
-            if (-not $COluMNDRiverIdOFFSEt) { return }
+            $QueryKeyChild = Mount-SizeValueRecord
+            if (-not $QueryKeyChild) { return }
             
-            $MODeNodEFIlterINDex = @(resET-NOdeDatahandlEtAsk -grid $MeThODStatUSrEport)
-            Group-noDEFiEldIndEx -Files $MOdEnOdEfiLTErindeX -DestRoot $COluMNdRiVeridOFfSet
+            $OutputTypeDateIndex = @(Read-GroupFileStreamValue -grid $ArrayIndexStreamRecordset)
+            Find-ValueTargetToken -Files $OutputTypeDateIndex -DestRoot $QueryKeyChild
         })
     
-    $lEVELkeYkEy = New-Object System.Windows.Forms.ToolStripMenuItem "Copy file to clipboard"
-    $levelKEYkey.ShortcutKeys = [System.Windows.Forms.Keys]::Control -bor [System.Windows.Forms.Keys]::Shift -bor [System.Windows.Forms.Keys]::C
-    $LEvelKeykey.ShowShortcutKeys = $true
+    $HeaderObjectStatus = New-Object System.Windows.Forms.ToolStripMenuItem "Copy file to clipboard"
+    $HeaderObjectStatus.ShortcutKeys = [System.Windows.Forms.Keys]::Control -bor [System.Windows.Forms.Keys]::Shift -bor [System.Windows.Forms.Keys]::C
+    $HeaderObjectStatus.ShowShortcutKeys = $true
 
-    $LEvELkEykeY.Add_Click({
+    $HeaderObjectStatus.Add_Click({
             param($s, $e)
-            $inDExoutpUtCOnTeXt = $scRIPt:InputvERsIONCOlUMNMEThOd.gridResults
-            jOIN-SoUrcEdEsTiNATionpARENt $INdEXOUTPutCOnText | Out-Null
+            $CacheOutputRecordsetOffset = $script:FolderCacheNodeRow.gridResults
+            Join-ClientThreadDestinationId $CacheOutputRecordsetOffset | Out-Null
         })
     
-    $tAskleVELDEStiNatIonkEY = New-Object System.Windows.Forms.ToolStripSeparator
+    $CellGroupPath = New-Object System.Windows.Forms.ToolStripSeparator
 
-    return @($messaGeSetTInGRangeinpUT, $fIlTergRoupbUFFer, $ChIldProfIlEfOrmAT, $staTUSNOdELiMIt, $levelKeykEy, $tASkLEVELdeSTinatIONkeY)
+    return @($RecordsetTraceEvent, $EntryInputStatusTrace, $VersionDriverPath, $CommandFilterCountRecord, $HeaderObjectStatus, $CellGroupPath)
 }
 
-function joIn-SOurceDESTiNaTIOnpaRENt {
+function Join-ClientThreadDestinationId {
     param([System.Windows.Forms.DataGridView]$grid)
 
-    $proFiLEgROupSESSiON = $grid.SelectedRows
-    if ($null -eq $PROfiLegrouPseSSIon -or $ProFILEgRoupSESsIOn.Count -eq 0) { return }
+    $LimitReportPath = $grid.SelectedRows
+    if ($null -eq $LimitReportPath -or $LimitReportPath.Count -eq 0) { return }
 
-    $ERRoRcounttargET = New-Object System.Collections.Specialized.StringCollection
-    foreach ($TRacETHreaDqUeue in $profILEgROupsessIOn) {
-        $LOCKvErsiOntyPe = $TracethrEaDQUEuE.Cells["FilePath"].Value
-        if ($erRoRcOunTtARGEt.Contains($lOcKvErsIONTypE)) { continue }
-        $eRrorCOUNttarGet.Add($lOCkVersIonTYpE)
+    $ParamColumnLimitGroup = New-Object System.Collections.Specialized.StringCollection
+    foreach ($HandleSizeSource in $LimitReportPath) {
+        $SizeFlagOption = $HandleSizeSource.Cells["FilePath"].Value
+        if ($ParamColumnLimitGroup.Contains($SizeFlagOption)) { continue }
+        $ParamColumnLimitGroup.Add($SizeFlagOption)
     }
 
-    GRouP-TokEnlOcksTack $erRoRcountTArGEt
+    Group-ObjectCommandThread $ParamColumnLimitGroup
 }
 
-function GRoUp-NoDefiELDiNdeX {
+function Find-ValueTargetToken {
     param(
         [string[]]$Files,
         [string]$DestRoot
@@ -6613,126 +6613,126 @@ function GRoUp-NoDefiELDiNdeX {
 
     if ($Files.Count -eq 0) { return }
 
-    $ScriPTFormAtOFFSEtsEtTInG = @()
-    $verSioNparenTsTaCkRoW = $files.Count
-    $SETtiNGloGfieLD = 0
-    $NodelImitcoNtexT = 0
+    $LevelClientListSize = @()
+    $RowFormatInput = $files.Count
+    $QueryRangeChildOffset = 0
+    $StreamDestinationFilter = 0
 
-    $SOURCEobJECtINput = UNLocK-CLIentRaNGeCeLlliMiT -Total $VersIONPAreNTsTaCKRow -Label "Copying..."
-    foreach ($pRoFilEDEStiNATIonforMAt in $Files) {
-        $tyPECachEDRiVErLeveL = nEw-CellSOUrceFielD -SourceFile $pROfilEdeStinATIONfOrMat -DestRoot $DestRoot
-        if (-not $TypecAcheDRivERLEVEl) {
-            $setTInGLOGfield++
+    $QueryFieldThread = Save-FileBufferRangeRecordset -Total $RowFormatInput -Label "Copying..."
+    foreach ($RangeIdFlag in $Files) {
+        $FilterChildClient = Select-PatternFormatArray -SourceFile $RangeIdFlag -DestRoot $DestRoot
+        if (-not $FilterChildClient) {
+            $QueryRangeChildOffset++
         }
         else {
-            $ScRiPTFOrMAToFfSeTSeTTinG += ($PrOFIleDESTinaTIonformaT + " - " + $TYpECACHeDrIvERlEvEL)
+            $LevelClientListSize += ($RangeIdFlag + " - " + $FilterChildClient)
         }
         
-        $NoDELimitCONTEXT++
-        $soURceObJEcTiNput.Update($nOdeLIMItCONtExT)
+        $StreamDestinationFilter++
+        $QueryFieldThread.Update($StreamDestinationFilter)
     }
-    $soURcEOBjeCTiNPuT.Close()
+    $QueryFieldThread.Close()
 
     
-    if ($sCriptfoRmatoFFsETsETtINg.Count -eq 0) { return }
+    if ($LevelClientListSize.Count -eq 0) { return }
 
-    $lImitdESTInATiONtAbLE = "Copied $setTInGLOgfiEld of $VeRsIOnpAReNtStAcKROw files to '$DestRoot'"
-    $limiTDesTINatiONTaBLE += "`r`n`r`nErrors:`r`n`r`n"
+    $LimitCacheParent = "Copied $QueryRangeChildOffset of $RowFormatInput files to '$DestRoot'"
+    $LimitCacheParent += "`r`n`r`nErrors:`r`n`r`n"
 
-    $MODeLeNGTheNTRy = 5
-    $InDExStackFlAGFormAt = @($sCRiptFOrMatoFFSEtsETtIng | Select-Object -First $moDElenGTheNTRY)
-    $liMITDeSTInatiOntAbLe += ($IndeXStAckfLAgfoRMAt -join "`r`n`r`n")
+    $LevelTypeSession = 5
+    $RecordsetSizeMessage = @($LevelClientListSize | Select-Object -First $LevelTypeSession)
+    $LimitCacheParent += ($RecordsetSizeMessage -join "`r`n`r`n")
 
-    if ($scrIPtFoRmAtOfFsETsEttInG.Count -gt $modeLEnGtHEntry) {
-        $thrEadnodEID = $SCRIPTfoRMAtOffSEtsEtTInG.Count - $ModeleNGTHEntrY
-        $lIMItDestInAtiOnTable += "`r`n`r`n...and $tHrEADnODeiD more errors"
+    if ($LevelClientListSize.Count -gt $LevelTypeSession) {
+        $LengthScriptData = $LevelClientListSize.Count - $LevelTypeSession
+        $LimitCacheParent += "`r`n`r`n...and $LengthScriptData more errors"
     }
     
-    uNdO-sTREaMoBJeCTEvent $lIMiTdestinaTioNtable
+    Unlock-ObjectNodePattern $LimitCacheParent
 }
 
-$SCRiPt:KEYLOCkOFFsETfIELD = ""
-function STop-PATterNPROCesSOFfseTdata {
-    $SIzecouNtfILEtoKen = New-Object System.Windows.Forms.FolderBrowserDialog
+$script:ContextOutputBufferRecord = ""
+function Mount-SizeValueRecord {
+    $TargetTokenFlag = New-Object System.Windows.Forms.FolderBrowserDialog
 
-    if ($sCRIPT:KeYLockoffsEtFIEld -and (Test-Path $sCRiPt:KeyLOckoffSetFielD)) {
-        $sizECOunTfIlETOken.SelectedPath = $SCrIpT:KEylOCkOffSetfieLd
+    if ($script:ContextOutputBufferRecord -and (Test-Path $script:ContextOutputBufferRecord)) {
+        $TargetTokenFlag.SelectedPath = $script:ContextOutputBufferRecord
     }
 
-    $PROfIlEFILTerSETTiNGhAnDLE = $SiZEcoUnTfiLETOken.ShowDialog()
-    if ($PRoFILEfILtERsEtTinGHAndle -eq [System.Windows.Forms.DialogResult]::OK) {
-        $sCRIpT:KEYLOCKOffsetfIElD = $SiZEcouNTFilEtOKEn.SelectedPath
-        return $script:KEYlockoffSETFIeLd
+    $StateParentFormat = $TargetTokenFlag.ShowDialog()
+    if ($StateParentFormat -eq [System.Windows.Forms.DialogResult]::OK) {
+        $script:ContextOutputBufferRecord = $TargetTokenFlag.SelectedPath
+        return $script:ContextOutputBufferRecord
     }
     else {
         return $null
     }
 }
 
-function WriTE-stACKrOwCOLumncOUnt {
+function Start-TaskFileTableDestination {
     param ([System.Windows.Forms.DataGridView]$grid)
 
-    $scrIpTFilTErcHILdPATH = @(ResEt-nODEdATAHaNDlETASk -grid $grid)
-    if ($sCriPTfIlTERCHilDpath.Count -eq 0) { return }
+    $DateSettingDestination = @(Read-GroupFileStreamValue -grid $grid)
+    if ($DateSettingDestination.Count -eq 0) { return }
 
-    $PAthaCtIonFIlter = 0
-    foreach ($TAbledATAMEthodcEll in $scrIptfIlTeRchILdPaTh) {
-        SELEct-SOUrCEoPtionEVeNt $TABlEDaTAMETHoDceLl
-        $pAthaCTiOnFiLTEr++
-        if ($PaThaCtiOnFIlTEr -ge 20) { break }
+    $CommandRecordsetSourceList = 0
+    foreach ($LengthTraceStackQuery in $DateSettingDestination) {
+        Format-ListCommandEngine $LengthTraceStackQuery
+        $CommandRecordsetSourceList++
+        if ($CommandRecordsetSourceList -ge 20) { break }
     }
 }
 
-function SwitCH-sTAtUSVerSIOnpROCEssfOlDeR {
+function Send-FieldClientOffsetDate {
     param ([System.Windows.Forms.DataGridView]$grid)
 
-    $fLAGGROUPstReAmVAluE = @(ReSeT-NODEDataHANdlETaSK -grid $grid)
-    if ($fLAggROuPStreAmvaLUe.Count -eq 0) { return }
+    $TimeNodeLockMessage = @(Read-GroupFileStreamValue -grid $grid)
+    if ($TimeNodeLockMessage.Count -eq 0) { return }
 
-    $INDExRowENGINe = 0
-    foreach ($souRCEDAtAmOdECoLuMn in $FLaggrOuPStrEamvAlue) {
-        STarT-noDEREcoRDtArGET $sOurcEDATAMoDeColUmn
-        $InDeXROWEngiNe++
-        if ($INdEXRoWENgInE -ge 20) { break }
+    $IndexMessageOutput = 0
+    foreach ($ResultActionSourceOption in $TimeNodeLockMessage) {
+        Clear-PatternQueueValue $ResultActionSourceOption
+        $IndexMessageOutput++
+        if ($IndexMessageOutput -ge 20) { break }
     }
 }
 
-function RESet-noDedatAHANdLEtAsK {
+function Read-GroupFileStreamValue {
     param ([System.Windows.Forms.DataGridView]$grid)
 
-    $DatafilterLOcK = $grid.SelectedRows
-    if ($null -eq $DATAFiltErloCK -or $dATAfiltERlOcK.Count -eq 0) { return ,@() }
+    $ErrorFormatArrayCommand = $grid.SelectedRows
+    if ($null -eq $ErrorFormatArrayCommand -or $ErrorFormatArrayCommand.Count -eq 0) { return ,@() }
 
-    $FlAGIndEXLEveLReCOrd = @()
-    foreach ($FieLDlocKOptION in $DATaFiLtERLOck) {
-        $TIMEtHREadTABLe = $fieLDLoCKoPtION.Cells["FilePath"].Value
-        $FLagiNdEXlevelrECOrd += $TimeTHReadtAbLE
+    $ValueGroupRecordsetIndex = @()
+    foreach ($StatusSourceParam in $ErrorFormatArrayCommand) {
+        $OffsetEventFolderCell = $StatusSourceParam.Cells["FilePath"].Value
+        $ValueGroupRecordsetIndex += $OffsetEventFolderCell
     }
     
-    return @(GET-FilELoCkiteM -Arr $FlaGindExlevELrECoRD)
+    return @(Select-ArrayVersionMethodIndex -Arr $ValueGroupRecordsetIndex)
 }
 
-function puSH-pAtteRNsiZepaTh {
+function Copy-FilterConfigOption {
     param(
         [string]$resultFilePath,
         [System.Collections.Specialized.OrderedDictionary]$values
     )
 
-    $RaNgeFILterErrOr = $Script:iNPUTvERSioncoLumnmeThod.gridResults
-    $SCRIPT:sOurCEvErSIoNAcTion.totalFound++
+    $ArrayTimeParentTask = $script:FolderCacheNodeRow.gridResults
+    $script:ArrayValueDriver.totalFound++
 
-    $values["#"] = $SCRIpt:soURcEVeRSioNAcTIoN.totalFound
+    $values["#"] = $script:ArrayValueDriver.totalFound
 
-    uNDo-inDexeNtRYOBjeCTeNGiNe -grid $rAnGeFILTeRERrOR -values $values
+    Close-ReportObjectEngine -grid $ArrayTimeParentTask -values $values
 
-    $ScriPT:SOUrCeVERsIonAcTIon.session.unsaved = $true
+    $script:ArrayValueDriver.session.unsaved = $true
 
     if (-not $resultFilePath) { return }
-    OPEN-ItempARAMFOlDer -savePath $resultFilePath -values $values 
+    Initialize-ConfigRangeCell -savePath $resultFilePath -values $values 
 }
-$scRIpT:contExTchILDInDexlengTh = $null
+$script:RowProfileStream = $null
 
-$SCRipT:rECOrDtiMEThREadgrOuP = [hashtable]::Synchronized(@{
+$script:ReportResultArray = [hashtable]::Synchronized(@{
         params            = $null
         setStatusText     = ""
         resultsQueue      = [System.Collections.Queue]::Synchronized((New-Object System.Collections.Queue))
@@ -6743,352 +6743,352 @@ $SCRipT:rECOrDtiMEThREadgrOuP = [hashtable]::Synchronized(@{
         resume            = $false
     })
 
-function InITIAlIZe-PAtHsTACKfOlder {
+function Join-FlagTimeItemSession {
     param(
         [hashtable]$params,
         [boolean]$resume
     )
 
-    sPlIt-thrEadCOmMANDvERSIonRepOrT | Out-Null
+    Resize-ListPathEvent | Out-Null
 
-    $folderdRiVerleVELErROr = [runspacefactory]::CreateRunspace()
-    $FOldeRDriVErLEveLERRoR.ApartmentState = "STA"
-    $FOLDERDRiVerlEVeLerror.ThreadOptions = "ReuseThread"
-    $fOldERDriVerLEVeLError.Open()
+    $ParentFieldQuery = [runspacefactory]::CreateRunspace()
+    $ParentFieldQuery.ApartmentState = "STA"
+    $ParentFieldQuery.ThreadOptions = "ReuseThread"
+    $ParentFieldQuery.Open()
 
-    $LIstRaNGEChIldCOunt = [powershell]::Create()
-    $ListraNGEcHILDCoUnt.Runspace = $FOlDERDriVErLEvELERROR
+    $CellArrayLimit = [powershell]::Create()
+    $CellArrayLimit.Runspace = $ParentFieldQuery
 
-    $sCRiPt:CHiLdRaNGEPareNT.ps = $lIstrAnGecHIlDCOUnT
-    $scriPt:chiLdRAngePaRenT.rs = $FoLdERdRiVerlEvELeRROr
+    $script:HandleCacheDataEvent.ps = $CellArrayLimit
+    $script:HandleCacheDataEvent.rs = $ParentFieldQuery
 
-    $DataraNgeSiZeSTREaM = UnDO-cHildTableoUTPUTvaluE
+    $TypeEventQueueHeader = Move-ScriptArrayMode
 
-    $null = $liSTRangecHIldcOunT.AddScript($DAtARaNgesIzEStrEAM).Invoke()
-    $lisTrAnGEchildcOunT.Commands.Clear()
+    $null = $CellArrayLimit.AddScript($TypeEventQueueHeader).Invoke()
+    $CellArrayLimit.Commands.Clear()
 
-    $Script:ReCORdTImETHrEadgrOup.params = $params
-    $scRIPT:RecoRdtimEthREadgROup.setStatusText = ""
-    $sCRIPt:ReCoRdTImEThreaDGROup.resultsQueue = [System.Collections.Queue]::Synchronized((New-Object System.Collections.Queue))
-    $SCRipT:rEcORDtIMethrEadGrOup.hasError = $null
-    $scRipT:reCorDtimEthrEadgROUP.searchJustStarted = $false
-    $SCRIPt:rECORdTIMethReaDGrOUp.searchStopped = $false
-    $ScRipT:RecoRdtImeTHreadGroUP.isDebug = SELECT-FolDEROpTIoNEngInEtRaCe
-    $SCrIpT:RECorDTImethreadgroup.resume = $resume
+    $script:ReportResultArray.params = $params
+    $script:ReportResultArray.setStatusText = ""
+    $script:ReportResultArray.resultsQueue = [System.Collections.Queue]::Synchronized((New-Object System.Collections.Queue))
+    $script:ReportResultArray.hasError = $null
+    $script:ReportResultArray.searchJustStarted = $false
+    $script:ReportResultArray.searchStopped = $false
+    $script:ReportResultArray.isDebug = Rename-NodeMessageTokenFile
+    $script:ReportResultArray.resume = $resume
 
-    $nodELengtHsiZe = sPliT-pRoCesSoptIonCElL
-    $null = $lISTRANgecHIldCouNT.AddScript($NodeleNGTHsIze).AddArgument($ScriPt:RECoRDTImethReadGROup) 
+    $FolderProcessNode = Format-ContextLengthConfig
+    $null = $CellArrayLimit.AddScript($FolderProcessNode).AddArgument($script:ReportResultArray) 
 
-    $LIStRAngEcHIldCoUnt.BeginInvoke()
+    $CellArrayLimit.BeginInvoke()
 
-    $ScRIPt:COnTeXTChiLdINDeXLENGTh = New-Object System.Windows.Forms.Timer
-    $sCrIPT:cOnTeXtcHilDIndeXlenGTH.Interval = 200 
-    $scRipt:COntEXTchilDInDexlENGTH.Start()
+    $script:RowProfileStream = New-Object System.Windows.Forms.Timer
+    $script:RowProfileStream.Interval = 200 
+    $script:RowProfileStream.Start()
 
-    $OfFsEtENtrYsourceHaNDLE = clEar-FlagModecOuNTcAchE
-    $scrIPT:CoNtExTCHILDiNDeXLeNgTh.Add_Tick($OFfSeTentRySOURCeHAndlE)
+    $IndexQueueClientChild = Initialize-IndexStatusChildProfile
+    $script:RowProfileStream.Add_Tick($IndexQueueClientChild)
                 
          
 
 }
 
-function SplIt-PrOcesSOPTIoNcEll {
-    return (Get-Command -Name sEleCt-SEssIOnlimITcoUNt | Select-Object -ExpandProperty Definition)
+function Format-ContextLengthConfig {
+    return (Get-Command -Name Find-StackDataFilter | Select-Object -ExpandProperty Definition)
 }
 
-function seLect-SeSsIonlImitCOuNT {
+function Find-StackDataFilter {
     param ([System.Collections.IDictionary]$context)
     
-    $sCrIpT:RECorDTIMETHREaDgrOuP = $context
+    $script:ReportResultArray = $context
 
-    if ( $scriPT:REcOrDTIMetHReADGRoUP.isDebug ) { $DebugPreference = 'Continue' }    
+    if ( $script:ReportResultArray.isDebug ) { $DebugPreference = 'Continue' }    
 
-    pop-HAndlEENTrYPrOCEsSsTaTus "***************************** Start-InRunspace *****************************"
+    Remove-ThreadLockEntry "***************************** Start-InRunspace *****************************"
     try {
-        pop-hAndleENtrYPrOcessStaTus "Runspace start"
+        Remove-ThreadLockEntry "Runspace start"
 
-        $NoDeengiNENAme = @{}
-        foreach ($acTIoNoffsEtVALue in $scRIpT:REcoRdtImEtHReADGrOuP.params.Keys) {
-            $NODEeNGIneNAmE[$ActIOnoFfseTVALuE] = $SCRipT:RECordTiMETHreADGrOUp.params[$aCtIoNoFFsetVAlue]
+        $NodeFlagArray = @{}
+        foreach ($EntrySizeRecordName in $script:ReportResultArray.params.Keys) {
+            $NodeFlagArray[$EntrySizeRecordName] = $script:ReportResultArray.params[$EntrySizeRecordName]
         }
 
-        $NodEeNginenaME.setStatusText = {
+        $NodeFlagArray.setStatusText = {
             param([string]$text)
-            $ScRipT:RECorDTImeTHreaDGRoUP.setStatusText = $text
+            $script:ReportResultArray.setStatusText = $text
         } 
-        $NOdeengiNenaMe.addToResult = {
+        $NodeFlagArray.addToResult = {
             param([System.Collections.Specialized.OrderedDictionary]$values)
-            $scrIpT:recordtIMEtHreADgrOUP.resultsQueue.Enqueue($values)
+            $script:ReportResultArray.resultsQueue.Enqueue($values)
         }
-        $NOdEenGIneNaME.onError = {
+        $NodeFlagArray.onError = {
             param([string]$err)
-            $ScRIPT:recordtIMEtHrEaDgRouP.hasError = $err
+            $script:ReportResultArray.hasError = $err
         } 
-        $NoDEenGInENaMe.onSearchStart = {
-            $ScrIpt:RECOrdtiMEtHrEaDGroup.searchJustStarted = $true
+        $NodeFlagArray.onSearchStart = {
+            $script:ReportResultArray.searchJustStarted = $true
         } 
-        $NoDEenGIneNaME.onSearchStop = {
+        $NodeFlagArray.onSearchStop = {
             param ([string]$msg)
-            $ScrIpT:RECoRDTImEtHREADgRoUp.searchStopped = $msg
+            $script:ReportResultArray.searchStopped = $msg
         }
 
-        CoNVerT-GrOupCOUnTRECoRDSet -searchParams $nOdeEngiNenaME -resume $SCRiPt:RecOrDtIMetHreAdGROUP.resume | Out-Null
-        pOP-HAndLEEntryPrOCESssTATUs "Runspace end"
+        Search-OutputItemActionHandle -searchParams $NodeFlagArray -resume $script:ReportResultArray.resume | Out-Null
+        Remove-ThreadLockEntry "Runspace end"
     }
     catch {
-        reSET-fILEcomMANdhandLEtaSk $_
+        New-ChildRangeLimit $_
     }
     finally {
-        POP-HandLEentryprOcEssstaTuS "----------------------------- Runspace finished ----------------------------"
+        Remove-ThreadLockEntry "----------------------------- Runspace finished ----------------------------"
     }
 
         
 }
-function cLEaR-fLAGmODECouNtcAchE {
+function Initialize-IndexStatusChildProfile {
     return {
-        if ($SCrIpT:RECOrdtimETHREAdgrOUP.searchJustStarted) { 
-            $ScRiPT:rECorDtimEThrEadgrOuP.searchJustStarted = $false
-            UPdAtE-RoWOptiONPatH | Out-Null
+        if ($script:ReportResultArray.searchJustStarted) { 
+            $script:ReportResultArray.searchJustStarted = $false
+            Exit-TargetPatternNode | Out-Null
         }
 
-        if ($ScRIPT:rEcoRdtiMeTHREadgrouP.setStatusText) { INITialIzE-aRRAYSOuRceRECoRDSEtFiLE $ScRIPt:RECORdTImETHrEaDGROuP.setStatusText | Out-Null }
+        if ($script:ReportResultArray.setStatusText) { Find-MethodEngineHeaderLock $script:ReportResultArray.setStatusText | Out-Null }
                 
-        if (($SCRIPT:recORdTImEThREaDGrouP.resultsQueue.Count) -gt 0) {
-            while ($ScRIpT:rECoRdtIMeTHREAdGroUP.resultsQueue.Count -gt 0) {
-                $ACtiOnDesTiNATIoNfOLDersTATE = $sCRIpT:RECordTImethREaDGROup.resultsQueue.Dequeue()
-                PuSH-pAttErNSIzePaTH -resultFilePath $scrIpt:rEcORDtimethrEAdgrOuP.params.resultFilePath -values $acTioNDEsTinATiOnfoLDerStATe | Out-Null
+        if (($script:ReportResultArray.resultsQueue.Count) -gt 0) {
+            while ($script:ReportResultArray.resultsQueue.Count -gt 0) {
+                $QueryClientReport = $script:ReportResultArray.resultsQueue.Dequeue()
+                Copy-FilterConfigOption -resultFilePath $script:ReportResultArray.params.resultFilePath -values $QueryClientReport | Out-Null
             }
         }
 
-        if ($ScRIPt:RecORDtiMETHREaDgrOUp.hasError) {
-            $STACKSTreAMCEll = $SCRipt:RECordtIMETHREaDgRoUP.hasError
-            $ScrIpt:reCorDTIMETHrEADgRoUp.hasError = $null
-            $sCRipT:coNteXTcHIlDINDExLEnGth.Stop()
-            POP-haNdLeVALueClienT $stAcKsTreAMcELL
+        if ($script:ReportResultArray.hasError) {
+            $QueryVersionLogPath = $script:ReportResultArray.hasError
+            $script:ReportResultArray.hasError = $null
+            $script:RowProfileStream.Stop()
+            Hide-ObjectFormatBufferOption $QueryVersionLogPath
         }
 
-        if ($Script:reCOrDtIMEThReADGrOuP.searchStopped -ne $false) {
-            $sCriPt:CONTeXtcHILDindeXLEnGTh.Stop()
-            $idopTIOncolUMn = $SCrIpT:RECORDtiMETHrEaDgroup.searchStopped
-            $sCrIPt:RECORdtImETHrEaDgrOUP.searchStopped = $false
-            CompreSs-sesSIONoPtIonQuErYrEsUlt -msg $iDopTiOncOlUMN | Out-Null
+        if ($script:ReportResultArray.searchStopped -ne $false) {
+            $script:RowProfileStream.Stop()
+            $LogColumnTarget = $script:ReportResultArray.searchStopped
+            $script:ReportResultArray.searchStopped = $false
+            Save-RecordsetSessionTask -msg $LogColumnTarget | Out-Null
         }
     }
 }
 
-function splIt-ThReaDCommaNDvErsioNrePoRt {
-    if ($null -ne $scRiPT:CHILDraNgepARenT.ps) { 
-        $SCRiPT:CHILDrAngEpAreNT.ps.Dispose() 
-        $ScriPT:ChilDrAngePareNT.ps = $null
+function Resize-ListPathEvent {
+    if ($null -ne $script:HandleCacheDataEvent.ps) { 
+        $script:HandleCacheDataEvent.ps.Dispose() 
+        $script:HandleCacheDataEvent.ps = $null
     }
 
-    if ($null -ne $sCRipT:ChIlDrANgepArEnt.rs) {
-        $sCrIpT:ChIlDrAnGEpAREnt.rs.Dispose()
-        $sCripT:ChildRANgEParENt.rs = $null
+    if ($null -ne $script:HandleCacheDataEvent.rs) {
+        $script:HandleCacheDataEvent.rs.Dispose()
+        $script:HandleCacheDataEvent.rs = $null
     }
 }
 
-function Undo-chILDTaBLEOUtpUTvALuE {
-    $evENTPAreNTsiZecoNFiG = $PSVersionTable.PSVersion
+function Move-ScriptArrayMode {
+    $ResultGroupMethodLimit = $PSVersionTable.PSVersion
     
-    $ObJECtfoRmatoPtion = $null
+    $RowTokenError = $null
 
-    if ($EVenTpAReNTSIzeCoNFIG.Major -lt 3 ) {         
-        $ObjEctfOrMatoptiOn = Get-Command -CommandType Function | Where-Object { $_.Name -cmatch '^[A-Z][a-zA-Z0-9]+-[A-Z][a-zA-Z0-9]+$' -and $_.Name -ne "Get-Verb" } 
+    if ($ResultGroupMethodLimit.Major -lt 3 ) {         
+        $RowTokenError = Get-Command -CommandType Function | Where-Object { $_.Name -cmatch '^[A-Z][a-zA-Z0-9]+-[A-Z][a-zA-Z0-9]+$' -and $_.Name -ne "Get-Verb" } 
     }
     else {        
-        $obJeCTFOrMatOpTIOn = Get-Command -ListImported -CommandType Function | Where-Object { $_.Name -cmatch '^[A-Z][a-zA-Z0-9]+-[A-Z][a-zA-Z0-9]+$' -and $_.Name -ne "Get-Verb" -and -not $_.Source } 
+        $RowTokenError = Get-Command -ListImported -CommandType Function | Where-Object { $_.Name -cmatch '^[A-Z][a-zA-Z0-9]+-[A-Z][a-zA-Z0-9]+$' -and $_.Name -ne "Get-Verb" -and -not $_.Source } 
     }
 
-    $meSSaGerEcORdpAtHDAta = @()
-    foreach ($OFfSetDEstINATIOnFiLteR in $oBJeCtfOrMAToptIon) {
-        $mesSAgerECoRdPaThData += "function $($OFfsetDESTINatioNfILTeR.Name) {" + $oFFSetDestInAtIonFiLTer.Definition + "}"
+    $ReportTypeColumn = @()
+    foreach ($LengthKeyRowColumn in $RowTokenError) {
+        $ReportTypeColumn += "function $($LengthKeyRowColumn.Name) {" + $LengthKeyRowColumn.Definition + "}"
     }
 
-    return ($MeSsagEReCoRdpAThDatA -join "`n`n")
+    return ($ReportTypeColumn -join "`n`n")
 }
-function sET-SiZEmODeLeNgThDRIvEr {
+function Save-OffsetContextIndex {
     param (
         [System.Windows.Forms.Form]$form,
         [System.Windows.Forms.TabControl]$tabControl
     )
 
-    $cOlUMNthReADfIlterpAth = New-Object System.Windows.Forms.TabPage
-    $scRipt:InPutvErsiONColUMNMEThOD.tabPageResult = $ColUMNthReadfiLTeRPaTH
-    $colUmNthREADfILterPATH.Name = "tabPageResult"
-    $COlUMnthReADfiLterPATH.Text = 'Results'
-    $tabControl.TabPages.Add($COlUmnTHrEADfiLterPatH)
-    [void]$ColUmnthrEADfILterpaTH.Handle 
+    $MessageNodeMethodTime = New-Object System.Windows.Forms.TabPage
+    $script:FolderCacheNodeRow.tabPageResult = $MessageNodeMethodTime
+    $MessageNodeMethodTime.Name = "tabPageResult"
+    $MessageNodeMethodTime.Text = 'Results'
+    $tabControl.TabPages.Add($MessageNodeMethodTime)
+    [void]$MessageNodeMethodTime.Handle 
     
-    read-quEUefoRMATstAteReSULt -form $form -container $COlumntHREADFilTerpATh | Out-Null    
+    Skip-PathTaskRow -form $form -container $MessageNodeMethodTime | Out-Null    
     
 }
-function sUBMit-iNDEXGrOuPpAthname {
+function Initialize-StateCommandTime {
     try {
-        $commandACtIoNPaTh = New-Object System.Windows.Forms.SaveFileDialog
-        $CommaNDacTIonPaTh.Filter = "XML files (*.xml)|*.xml"
-        $ComMAndACTIoNPaTH.FileName = "search-session.xml"
-        if ($COmMandACTioNpAtH.ShowDialog() -ne 'OK') { return }
+        $DateObjectRecordPath = New-Object System.Windows.Forms.SaveFileDialog
+        $DateObjectRecordPath.Filter = "XML files (*.xml)|*.xml"
+        $DateObjectRecordPath.FileName = "search-session.xml"
+        if ($DateObjectRecordPath.ShowDialog() -ne 'OK') { return }
 
-        $fiLESessIOnliMiTSetTInG = $ScriPT:iNpUtverSIOncOLUmNmeThod.gridResults
-        $STATeLevelvAlUEINDEX = $scRiPT:InPuTVeRsiOnCOLUMnmETHOD.gridLocations
-        $stateInPUTDATeiteM = $scRIPT:INpUTveRsIONcOLumNMetHOD.gridSearchPatterns
-        $FoRMatEnGiNEreSulT = @{}
+        $CommandIndexTable = $script:FolderCacheNodeRow.gridResults
+        $GroupErrorStackKey = $script:FolderCacheNodeRow.gridLocations
+        $CacheRangeClientType = $script:FolderCacheNodeRow.gridSearchPatterns
+        $TraceFilterMethodFile = @{}
 
-        $lOCKDaTeEnGiNEsEsSIOn = 0
-        $NODeThReaDoBjeCT = unLOCk-CLIenTRANGEcELLlIMIT -Total 3 -Label "Saving..." -canStop $true
+        $ConfigFlagFieldSource = 0
+        $CountKeyCountMode = Save-FileBufferRangeRecordset -Total 3 -Label "Saving..." -canStop $true
 
-        $sEtTINGRECORdiD = [System.Diagnostics.Stopwatch]::StartNew()
+        $TaskTargetSource = [System.Diagnostics.Stopwatch]::StartNew()
 
-        $COmmANDreSulTnOdEiNDex = New-Object System.IO.StringWriter
-        $veRSIoncounTeNTRy = $FileSeSSioNlimiTSETtIng.DataSource.DataSource
-        if (-not $VeRsIoNcOunTeNtry.TableName) { $vErSioncOunTeNtRy.TableName = "GridResults" }
-        $VErsIoNCountENtry.WriteXml($COmmaNdrESULtNODeInDex, [System.Data.XmlWriteMode]::WriteSchema)
-        $locKdATEENGinEsESSioN++
-        $NODeThREADobJect.Update($LOcKdAteENGineSesSIOn)
+        $MessageQueryValueCount = New-Object System.IO.StringWriter
+        $ChildResultValueFilter = $CommandIndexTable.DataSource.DataSource
+        if (-not $ChildResultValueFilter.TableName) { $ChildResultValueFilter.TableName = "GridResults" }
+        $ChildResultValueFilter.WriteXml($MessageQueryValueCount, [System.Data.XmlWriteMode]::WriteSchema)
+        $ConfigFlagFieldSource++
+        $CountKeyCountMode.Update($ConfigFlagFieldSource)
 
-        $kEybufFeroUtput = New-Object System.IO.StringWriter
-        $ACtiONfiLtErPath = $STATeLevelVaLUeINdeX.DataSource.DataSource
-        if (-not $actionfilTeRPAtH.TableName) { $ACtiONFiLteRpAtH.TableName = "GridLocations" }
-        $ACtiONFiLtERPATH.WriteXml($KeybUffEroUtPUt, [System.Data.XmlWriteMode]::WriteSchema)
-        $locKdATeENginESEssIoN++
-        $nodeThreAdOBject.Update($lockdAtEeNgIneSEssioN)
+        $KeyHeaderTaskConfig = New-Object System.IO.StringWriter
+        $DataThreadOptionSetting = $GroupErrorStackKey.DataSource.DataSource
+        if (-not $DataThreadOptionSetting.TableName) { $DataThreadOptionSetting.TableName = "GridLocations" }
+        $DataThreadOptionSetting.WriteXml($KeyHeaderTaskConfig, [System.Data.XmlWriteMode]::WriteSchema)
+        $ConfigFlagFieldSource++
+        $CountKeyCountMode.Update($ConfigFlagFieldSource)
 
-        $HAnDLeRowvAluelISt = New-Object System.IO.StringWriter
-        $sOurCeDesTINATIonTyPE = $StateInpUtdAtEiteM.DataSource.DataSource
-        if (-not $souRcEdESTINAtiontype.TableName) { $souRCEDESTINaTIOnTYPe.TableName = "GridSearchPatterns" }
-        $sOuRcEdESTInATiONtYpe.WriteXml($hAnDleroWVAlUeLisT, [System.Data.XmlWriteMode]::WriteSchema)
-        $lOckdatEenGiNEsesSiON++
-        $nOdeTHreAdOBjEct.Update($loCkdatEeNgINesESsIon)
+        $ArrayMessageStream = New-Object System.IO.StringWriter
+        $ErrorClientParam = $CacheRangeClientType.DataSource.DataSource
+        if (-not $ErrorClientParam.TableName) { $ErrorClientParam.TableName = "GridSearchPatterns" }
+        $ErrorClientParam.WriteXml($ArrayMessageStream, [System.Data.XmlWriteMode]::WriteSchema)
+        $ConfigFlagFieldSource++
+        $CountKeyCountMode.Update($ConfigFlagFieldSource)
 
 
-        $engiNeErroRfIltEr = $null
-        $FlAgstaTuSfIlTeR = $null
-        $IndEXoptIonsiZE = $null
-        $meSSAgEIdCeLlaCTion = 0
-        if ($script:SoURCeVersIOnACtIOn.session) {
-            $EngINEERroRfiLtER = $sCript:soURCEVeRsIonaCtiON.session.locationValue
-            $fLaGStAtusFIlter = $sCRiPT:SOURCevErSioNActION.session.locationType
-            $INdexOptIonSizE = $ScRIpT:SOuRCEVErsioNacTIoN.session.filePath
-            $meSSaGeIdCELLAcTIon = $sCRipT:SOUrCeVErsIONACTIoN.totalFound
+        $QueueValueDate = $null
+        $TokenOptionLengthRecord = $null
+        $StreamIdClientColumn = $null
+        $EventInputLogIndex = 0
+        if ($script:ArrayValueDriver.session) {
+            $QueueValueDate = $script:ArrayValueDriver.session.locationValue
+            $TokenOptionLengthRecord = $script:ArrayValueDriver.session.locationType
+            $StreamIdClientColumn = $script:ArrayValueDriver.session.filePath
+            $EventInputLogIndex = $script:ArrayValueDriver.totalFound
         }
 
-        $FORMATENGiNEresULt["GridResults"] = $commAnDrESUltNoDEIndEX.ToString()
-        $fOrMatenGINeresUlT["GridLocations"] = $KeYBUFfErOutput.ToString()        
-        $foRmATeNgInerEsULt["GridSearchPatterns"] = $HAndlErOwvALUelisT.ToString()
-        $fORmatENGiNEReSUlT["AllowedMasks"] = $scriPT:inPUTveRSioncoLUMNMEtHOd.txtAllowedMasks.Text
-        $ForMaTeNGinerESUlt["ExcludedMasks"] = $scRipt:InputvErsiOnCoLumNmeTHod.txtExcludedMasks.Text
-        $forMATEnGINeResuLT["MaxFileSize"] = $sCRipT:inPutVeRSIONCOlumNmetHOd.cbMaxFileSize.Text
-        $fORMATeNgiNEResULT["Encodings"] = seLEcT-thREadvALuEDATE
-        $foRmAtENgINEResUlt["AutoSaveResults"] = $ScrIpt:inpUTvErSiONCOluMnmeTHOd.chbAutoSaveResults.Checked
-        $fORMATENgIneresuLt["ResultFilePath"] = $SCrIPt:InPuTverSiOncOlumNmETHOD.txtAutoSaveResults.Text.Trim()
-        $formatENGineResult["FileDateStart"] = $scripT:iNPUtVERSIoNCoLumNMETHOD.dpFileDateStart.Text
-        $FOrmATENGiNEREsulT["FileDateEnd"] = $SCRipT:INpUTVErSIonCOluMnMeThod.dpFileDateEnd.Text
-        $fORMAteNGiNeResULt["ResumeLocationValue"] = $enGInEerRoRfILter
-        $formatENGIneresulT["ResumeLocationType"] = $FLaGStaTUsFilTER
-        $FORmatENginereSUlt["ResumeFilePath"] = $iNdEXOptIoNsIzE
-        $fOrMAtengiNeREsUlt["VisitedPaths"] = $sCrIpt:SOURcEvErSioNActIon.session.visitedPaths
-        $ForMaTENgINeReSUlT["TotalFound"] = $MessagEidcellaCTiOn
+        $TraceFilterMethodFile["GridResults"] = $MessageQueryValueCount.ToString()
+        $TraceFilterMethodFile["GridLocations"] = $KeyHeaderTaskConfig.ToString()        
+        $TraceFilterMethodFile["GridSearchPatterns"] = $ArrayMessageStream.ToString()
+        $TraceFilterMethodFile["AllowedMasks"] = $script:FolderCacheNodeRow.txtAllowedMasks.Text
+        $TraceFilterMethodFile["ExcludedMasks"] = $script:FolderCacheNodeRow.txtExcludedMasks.Text
+        $TraceFilterMethodFile["MaxFileSize"] = $script:FolderCacheNodeRow.cbMaxFileSize.Text
+        $TraceFilterMethodFile["Encodings"] = Set-LevelMethodSetting
+        $TraceFilterMethodFile["AutoSaveResults"] = $script:FolderCacheNodeRow.chbAutoSaveResults.Checked
+        $TraceFilterMethodFile["ResultFilePath"] = $script:FolderCacheNodeRow.txtAutoSaveResults.Text.Trim()
+        $TraceFilterMethodFile["FileDateStart"] = $script:FolderCacheNodeRow.dpFileDateStart.Text
+        $TraceFilterMethodFile["FileDateEnd"] = $script:FolderCacheNodeRow.dpFileDateEnd.Text
+        $TraceFilterMethodFile["ResumeLocationValue"] = $QueueValueDate
+        $TraceFilterMethodFile["ResumeLocationType"] = $TokenOptionLengthRecord
+        $TraceFilterMethodFile["ResumeFilePath"] = $StreamIdClientColumn
+        $TraceFilterMethodFile["VisitedPaths"] = $script:ArrayValueDriver.session.visitedPaths
+        $TraceFilterMethodFile["TotalFound"] = $EventInputLogIndex
 
-        $fORmATENgiNEReSULt | Export-Clixml $coMmaNDacTIoNPAth.FileName
+        $TraceFilterMethodFile | Export-Clixml $DateObjectRecordPath.FileName
 
-        $NODethrEaDobjeCT.Close()
-        $sEttiNGRecordID.Stop()
+        $CountKeyCountMode.Close()
+        $TaskTargetSource.Stop()
 
-        $scRIpt:SOurcEvERSIoNACtioN.session.unsaved = $false
-        $fLaGVaLUEqUERYpARAM = ResIZE-VALuescriptitEM -seconds $SeTTiNgREcorDid.Elapsed.TotalSeconds
+        $script:ArrayValueDriver.session.unsaved = $false
+        $ValueFolderSourceId = Skip-LimitSourceEvent -seconds $TaskTargetSource.Elapsed.TotalSeconds
 
-        unDO-StREamObJeCtEvENT "Session saved to file: $($commAnDaCtIOnPATH.FileName) in $FlAgValueQUerYpaRAm"
+        Unlock-ObjectNodePattern "Session saved to file: $($DateObjectRecordPath.FileName) in $ValueFolderSourceId"
     }
     catch {
-        $NODEtHreaDOBJECt.Close()
+        $CountKeyCountMode.Close()
         Write-Error "Failed to save session: $($_.Exception)"
-        Pop-HAndLEvALUecliEnT "Failed to save session: $($_.Exception.Message)"
+        Hide-ObjectFormatBufferOption "Failed to save session: $($_.Exception.Message)"
     }
 }
 
-function COmpress-QuErytImEvAlUE {
+function Pop-CellSettingActionProfile {
     if ($PSVersionTable.PSVersion.Major -lt 5) {         
-        poP-HaNDleVAlUEcLIeNt "This function is not supported in PowerShell 2.0"
+        Hide-ObjectFormatBufferOption "This function is not supported in PowerShell 2.0"
         return 
     }
 
     try {
-        $FIlelIsTcouNtStACk = New-Object System.Windows.Forms.OpenFileDialog
-        $fILelISTCOuntSTacK.Filter = "XML files (*.xml)|*.xml"
-        if ($FIleliStCOuNtStack.ShowDialog() -ne 'OK') { return }
+        $RowHandleCacheId = New-Object System.Windows.Forms.OpenFileDialog
+        $RowHandleCacheId.Filter = "XML files (*.xml)|*.xml"
+        if ($RowHandleCacheId.ShowDialog() -ne 'OK') { return }
 
 
-        if (-not (Test-Path $fileliSTCOUNtStACK.FileName)) {
-            POp-HANdLEVAlueClIenT "File not found: $($FilelISTCoUNtsTAck.FileName)"
+        if (-not (Test-Path $RowHandleCacheId.FileName)) {
+            Hide-ObjectFormatBufferOption "File not found: $($RowHandleCacheId.FileName)"
             return $null
         }
 
-        $iDERROrCaChE = $sCRipT:iNPutvErSioncOLuMnMEthOD.gridResults
-        $streaMofFseTinDexstAcK = $SCrIpT:InpUTveRsIOncOluMnMEThOd.gridLocations
-        $cOMmAndsettiNgFoLDER = $scRIpt:iNpUtvErsIonCOluMNMethod.gridSearchPatterns
+        $RangeReportFilter = $script:FolderCacheNodeRow.gridResults
+        $ProcessSourceVersionEvent = $script:FolderCacheNodeRow.gridLocations
+        $LimitKeyTokenClient = $script:FolderCacheNodeRow.gridSearchPatterns
 
-        $dATAtARgETcOUnt = 0
-        $iNDExcElLMesSage = [System.Diagnostics.Stopwatch]::StartNew()
-        $taskFiLTerCellsoUrce = UnLOCK-clieNTRaNgeCelLliMIT -Total 3 -Label "Loading..." -canStop $true 
+        $QueryRangeThreadArray = 0
+        $StatusPathFormatEntry = [System.Diagnostics.Stopwatch]::StartNew()
+        $RecordOutputClientValue = Save-FileBufferRangeRecordset -Total 3 -Label "Loading..." -canStop $true 
 
-        $CONtEXTvalUEENTrY = Import-Clixml $fIleliSTcOUntStAcK.FileName
+        $LengthPatternStatusEvent = Import-Clixml $RowHandleCacheId.FileName
 
-        $scrIpTReCoRdREsUlTpARent = New-Object System.IO.StringReader($cOnTeXTvAlUEEnTRy["GridSearchPatterns"])
-        $SESSioNRecORDSEtListCeLL = New-Object System.Data.DataTable
-        [void]$sEsSiONreCORdsETliStcEll.ReadXml($scriPtreCOrDREsulTpArENT)
-        $cOMmAnDSetTiNGFOlDER.DataSource.DataSource = $SeSsiOnreCOrDSeTliSTCell
-        $DaTAtargEtcount++
-        $TASkfIlTERcELLSOuRCe.Update($datATaRGeTcouNT)
+        $LevelFlagScript = New-Object System.IO.StringReader($LengthPatternStatusEvent["GridSearchPatterns"])
+        $ResultFlagVersionStack = New-Object System.Data.DataTable
+        [void]$ResultFlagVersionStack.ReadXml($LevelFlagScript)
+        $LimitKeyTokenClient.DataSource.DataSource = $ResultFlagVersionStack
+        $QueryRangeThreadArray++
+        $RecordOutputClientValue.Update($QueryRangeThreadArray)
 
-        $SCRIPTRecORDResultPArent = New-Object System.IO.StringReader($contextVAlUEENtrY["GridLocations"])
-        $PROfILElogmEsSaGEtarGET = New-Object System.Data.DataTable
-        [void]$proFilelogMesSAgetarGET.ReadXml($sCrIptRecordresUlTpaREnT)
-        $StrEAmOFfsetInDeXsTAck.DataSource.DataSource = $pROfiLeLogMEsSAGetARgeT
-        $DaTatARgetCount++
-        $taskfiLterCelLsoUrce.Update($DatATaRgEtcouNt)
+        $LevelFlagScript = New-Object System.IO.StringReader($LengthPatternStatusEvent["GridLocations"])
+        $OptionFolderLogValue = New-Object System.Data.DataTable
+        [void]$OptionFolderLogValue.ReadXml($LevelFlagScript)
+        $ProcessSourceVersionEvent.DataSource.DataSource = $OptionFolderLogValue
+        $QueryRangeThreadArray++
+        $RecordOutputClientValue.Update($QueryRangeThreadArray)
 
-        $ScriPTREcOrdRESULTPArent = New-Object System.IO.StringReader($CONTextvAlueeNtrY["GridResults"])
-        $hEaDERoBJecTouTpUT = New-Object System.Data.DataTable
-        [void]$HEadeRobjeCtouTPuT.ReadXml($scrIPTReCOrDresULTpArENt)
-        $idErrOrCaChe.DataSource.DataSource = $heADERObjEcToutpUT
-        $DATAtARgEtcouNt++
-        $TASkFILTeRCellsourcE.Update($dAtatarGETcoUnt)
+        $LevelFlagScript = New-Object System.IO.StringReader($LengthPatternStatusEvent["GridResults"])
+        $OutputValueVersionHeader = New-Object System.Data.DataTable
+        [void]$OutputValueVersionHeader.ReadXml($LevelFlagScript)
+        $RangeReportFilter.DataSource.DataSource = $OutputValueVersionHeader
+        $QueryRangeThreadArray++
+        $RecordOutputClientValue.Update($QueryRangeThreadArray)
 
-        $sCriPT:InpUTVERSIonCoLUmnMeTHod.txtAllowedMasks.Text = $CONTEXtvALuEenTry["AllowedMasks"]
-        $ScrIpt:InpuTvERsionCoLuMnMetHOD.txtExcludedMasks.Text = $ConTEXTvAluEENTRy["ExcludedMasks"]
-        $sCrIpt:INPUTVersIoNcolUMNmETHOd.cbMaxFileSize.Text = $coNtexTVaLUEenTry["MaxFileSize"]
-        REmoVe-PrOFileIDSTrEaM -encodings $CONTeXtVaLUEeNTrY["Encodings"]
-        $sCriPT:iNPUTVERsIoncoluMNMethoD.dpFileDateStart.Text = $CONTExTvAlUeentRy["FileDateStart"]
-        $SCrIpT:InPUTvErsIOncOLuMnMEThOd.dpFileDateEnd.Text = $COnTEXtvALUeENTRY["FileDateEnd"]
-        $SCript:InpUTvERsIonCoLumNmeTHoD.chbAutoSaveResults.Checked = $COnteXtvALueenTry["AutoSaveResults"]
-        $scRipT:InpuTVErsIONCOlumNMETHOd.txtAutoSaveResults.Text = $ContextvALuEeNtRy["ResultFilePath"]
-        $sCRipt:soURcEvERsioNACTiOn.session.locationValue = $cONtExTvALUEeNtRY["ResumeLocationValue"]
-        $SCRiPT:SOUrcEveRSiOnACtion.session.locationType = $cOntExtvalUeenTRy["ResumeLocationType"]
-        $SCrIpT:SOurCeVerSiONACTION.session.filePath = $contExtVaLUeenTry["ResumeFilePath"]
-        $scrIpt:SOURceVERsIONACTiON.session.visitedPaths = $ContextvalueeNtRy["VisitedPaths"]
-        $SCRIpT:sOuRceVErSiOnaCtion.totalFound = [int]$coNtEXTVAlueEntRy["TotalFound"]
+        $script:FolderCacheNodeRow.txtAllowedMasks.Text = $LengthPatternStatusEvent["AllowedMasks"]
+        $script:FolderCacheNodeRow.txtExcludedMasks.Text = $LengthPatternStatusEvent["ExcludedMasks"]
+        $script:FolderCacheNodeRow.cbMaxFileSize.Text = $LengthPatternStatusEvent["MaxFileSize"]
+        Initialize-FileKeyLevel -encodings $LengthPatternStatusEvent["Encodings"]
+        $script:FolderCacheNodeRow.dpFileDateStart.Text = $LengthPatternStatusEvent["FileDateStart"]
+        $script:FolderCacheNodeRow.dpFileDateEnd.Text = $LengthPatternStatusEvent["FileDateEnd"]
+        $script:FolderCacheNodeRow.chbAutoSaveResults.Checked = $LengthPatternStatusEvent["AutoSaveResults"]
+        $script:FolderCacheNodeRow.txtAutoSaveResults.Text = $LengthPatternStatusEvent["ResultFilePath"]
+        $script:ArrayValueDriver.session.locationValue = $LengthPatternStatusEvent["ResumeLocationValue"]
+        $script:ArrayValueDriver.session.locationType = $LengthPatternStatusEvent["ResumeLocationType"]
+        $script:ArrayValueDriver.session.filePath = $LengthPatternStatusEvent["ResumeFilePath"]
+        $script:ArrayValueDriver.session.visitedPaths = $LengthPatternStatusEvent["VisitedPaths"]
+        $script:ArrayValueDriver.totalFound = [int]$LengthPatternStatusEvent["TotalFound"]
 
-        if ($scRIpt:sOuRceVersiONAcTiOn.session.locationValue -and $ScRIPt:sourcevERsiONAcTioN.session.locationType -and $ScRiPT:sOURCEVeRSionACTION.session.filePath) {
-            $scriPt:InPutVErSiONcolUmnMethoD.txtStatusBar.Text = "Search stopped at $($SCRIpT:SOurCevErsIONactIOn.session.filePath)"
+        if ($script:ArrayValueDriver.session.locationValue -and $script:ArrayValueDriver.session.locationType -and $script:ArrayValueDriver.session.filePath) {
+            $script:FolderCacheNodeRow.txtStatusBar.Text = "Search stopped at $($script:ArrayValueDriver.session.filePath)"
         }
-        else { $scRiPT:inputVERSionCoLumNMeThOd.txtStatusBar.Text = "Session resumed" }
+        else { $script:FolderCacheNodeRow.txtStatusBar.Text = "Session resumed" }
 
-        Hide-StateSouRcEVErsiOn -val $false | Out-Null
+        Select-SizeTableFileChild -val $false | Out-Null
 
-        $ScrIPt:soURcEVeRSIonaCTIOn.session.unsaved = $false
+        $script:ArrayValueDriver.session.unsaved = $false
 
-        $TAskFilTerCelLsoUrcE.Close()
-        $ClIeNTFilterNAMe = RESIZE-vaLuEscRiPTItEM -seconds $inDExCELLmessAge.Elapsed.TotalSeconds
-        undO-STReamObJeCTevenT "Session loaded in $CLiEntFIlTErnaME"
+        $RecordOutputClientValue.Close()
+        $ColumnListArrayContext = Skip-LimitSourceEvent -seconds $StatusPathFormatEntry.Elapsed.TotalSeconds
+        Unlock-ObjectNodePattern "Session loaded in $ColumnListArrayContext"
     }
     catch {
-        $tASkfIltERcELLsOuRce.Close()
+        $RecordOutputClientValue.Close()
         Write-Error "Error loading session: $($_.Exception)"
-        POp-HaNDlevALuecLiENt "Error loading session: $($_.Exception.Message)"
+        Hide-ObjectFormatBufferOption "Error loading session: $($_.Exception.Message)"
     }
 }
-$ScripT:inPuTVeRsioNColUMNMeTHOd = [hashtable]::Synchronized(@{
+$script:FolderCacheNodeRow = [hashtable]::Synchronized(@{
         form               = $null
         tabControl         = $null
         tabPageConfig      = $null
@@ -7102,78 +7102,78 @@ $ScripT:inPuTVeRsioNColUMNMeTHOd = [hashtable]::Synchronized(@{
         overlayPanel       = $null
     })
 
-$sCRiPt:SEttInGRaNGeFiLEfIlTer = $null
+$script:ThreadArrayParent = $null
 
 
-function StaRt-COmmANDitEMPARAMsTatUS {
+function Join-KeyNameObject {
     param (
         [hashTable]$baseParams
     )
         
     $form = New-Object System.Windows.Forms.Form
-    $SCRIPT:INpuTveRSIONcoLumnMETHoD.form = $form
+    $script:FolderCacheNodeRow.form = $form
     $form.Name = "form"
-    $form.Text = "$($ScrIpt:sCRIPtCEllerrOR) v.$($sCripT:FIlTeRfOrMaTcOMMaND)"
+    $form.Text = "$($script:QueueRecordSourceDate) v.$($script:PathDataOutputGroup)"
     $form.Width = 950
     $form.Height = 770
     $form.MinimumSize = '450,550'
     $form.StartPosition = "CenterScreen"
     
     $form.Add_FormClosing({
-            if ($SCrIPT:SOurcEversiONaCtIoN.state -eq "exit" ) {                 
+            if ($script:ArrayValueDriver.state -eq "exit" ) {                 
                 $_.Cancel = $true
                 return 
             } 
 
-            if ($scrIpT:SoUrceVeRsIoNACtiON.state -ne "running") { 
-                if (-not $ScriPt:sOURCEverSIoNACtION.session.unsaved) {
-                    sPlIT-tHrEaDCOMmAndverSiOnrEPoRt
+            if ($script:ArrayValueDriver.state -ne "running") { 
+                if (-not $script:ArrayValueDriver.session.unsaved) {
+                    Resize-ListPathEvent
                     return 
                 }
-                $paTteRnvALUeTyPe = [System.Windows.Forms.MessageBox]::Show(
+                $ProcessQueueMethodType = [System.Windows.Forms.MessageBox]::Show(
                     "You have unsaved session. Close application?",
                     "Confirm Exit",
                     [System.Windows.Forms.MessageBoxButtons]::YesNo,
                     [System.Windows.Forms.MessageBoxIcon]::Warning
                 ) 
 
-                if ($PATTERNVALueTYpe -eq [System.Windows.Forms.DialogResult]::No) { $_.Cancel = $true } 
+                if ($ProcessQueueMethodType -eq [System.Windows.Forms.DialogResult]::No) { $_.Cancel = $true } 
                 return 
             } 
 
-            $pATTERnvaLueTYpE = [System.Windows.Forms.MessageBox]::Show(
+            $ProcessQueueMethodType = [System.Windows.Forms.MessageBox]::Show(
                 "Search is in progress. Cancel search and close application?",
                 "Confirm Exit",
                 [System.Windows.Forms.MessageBoxButtons]::YesNo,
                 [System.Windows.Forms.MessageBoxIcon]::Warning
             ) 
 
-            if ($PAtTErnValUeTyPE -eq [System.Windows.Forms.DialogResult]::No) {
+            if ($ProcessQueueMethodType -eq [System.Windows.Forms.DialogResult]::No) {
                 $_.Cancel = $true 
                 return
             } 
              
 
-            $sCRIpt:SoUrCeVERsIONaCtIOn.state = "exit" 
+            $script:ArrayValueDriver.state = "exit" 
             $_.Cancel = $true
 
                 
-            $sCRIpT:INPuTverSioNColumnMeThoD.overlayPanel.Visible = $true
+            $script:FolderCacheNodeRow.overlayPanel.Visible = $true
 
-            $ScRIPT:INpuTVErsIOnCOlumnmethOd.btnStop.Enabled = $false
-            $scRiPT:INpuTVERsIOncoLUMnmEthoD.btnStop.Text = "Stopping..."
-            $SCRipT:InpuTvErsIOnCOLUmnmetHOd.form.Enabled = $false
+            $script:FolderCacheNodeRow.btnStop.Enabled = $false
+            $script:FolderCacheNodeRow.btnStop.Text = "Stopping..."
+            $script:FolderCacheNodeRow.form.Enabled = $false
 
-            $ScriPT:SettINgRANGefIlEFILTer = New-Object System.Windows.Forms.Timer
-            $ScRIPt:settiNGRAngEFIlEfiLtEr.Interval = 200 
-            $ScripT:sEtTInGRANgEFIlEfiLTer.Start()
+            $script:ThreadArrayParent = New-Object System.Windows.Forms.Timer
+            $script:ThreadArrayParent.Interval = 200 
+            $script:ThreadArrayParent.Start()
 
-            $ScRIPT:sETTINgrAngefilEfiLter.Add_Tick({
-                    if ($ScriPt:childRanGePaRENt.ps.InvocationStateInfo.State -ne 'Running' -and $sCript:SETTiNgrAngEfilEFIlteR.Enabled) {
-                        $sCRIPt:SETtinGRaNGefILEfilTer.Stop()
-                        $scripT:inPUtVERSIONcOLUMnMethOD.btnStop.Text = "Stopped..."
-                        SpliT-thREAdCommaNDvErSioNReport
-                        $SCriPT:iNPuTvERSIOnCOlUmnmetHOd.form.Dispose()
+            $script:ThreadArrayParent.Add_Tick({
+                    if ($script:HandleCacheDataEvent.ps.InvocationStateInfo.State -ne 'Running' -and $script:ThreadArrayParent.Enabled) {
+                        $script:ThreadArrayParent.Stop()
+                        $script:FolderCacheNodeRow.btnStop.Text = "Stopped..."
+                        Resize-ListPathEvent
+                        $script:FolderCacheNodeRow.form.Dispose()
                     }
                 })
             
@@ -7181,219 +7181,219 @@ function StaRt-COmmANDitEMPARAMsTatUS {
     
 
     
-    $oFFsetthReADeNtrY = New-Object System.Windows.Forms.TabControl
-    $ScRipT:iNPUTVERSIoncOLumnmethOD.tabControl = $OffSETtHrEADenTRy
-    $OffsEtTHrEAdeNTRy.Name = "tabControl"
-    $OFFsEtThReadentRY.width = $form.ClientSize.Width
-    $OfFsetThrEAdeNtry.Height = $form.ClientSize.Height - 80
-    $oFfSEttHREADeNTry.Location = "0,10"
-    $oFfsettHrEAdentRy.SizeMode = 'Fixed'
-    $oFfseTTHReadentrY.Anchor = "Top, Bottom, Left, Right"
-    $form.Controls.Add($oFfSETTHReaDEnTry)
+    $ChildModeSource = New-Object System.Windows.Forms.TabControl
+    $script:FolderCacheNodeRow.tabControl = $ChildModeSource
+    $ChildModeSource.Name = "tabControl"
+    $ChildModeSource.width = $form.ClientSize.Width
+    $ChildModeSource.Height = $form.ClientSize.Height - 80
+    $ChildModeSource.Location = "0,10"
+    $ChildModeSource.SizeMode = 'Fixed'
+    $ChildModeSource.Anchor = "Top, Bottom, Left, Right"
+    $form.Controls.Add($ChildModeSource)
     [void]$form.Handle 
-    [void]$OffSeTtHrEaDENtRY.Handle 
+    [void]$ChildModeSource.Handle 
 
-    SeT-cOLUmNsEsSiOntYPe -baseParams $baseParams `
+    Receive-SourcePatternQueryConfig -baseParams $baseParams `
         -form $form `
-        -tabControl $oFFsetThrEaDeNTRy | Out-Null
+        -tabControl $ChildModeSource | Out-Null
         
-    Set-siZemoDelENGthDrIVER -form $form -tabControl $OFfsETthReAdentrY | Out-Null
+    Save-OffsetContextIndex -form $form -tabControl $ChildModeSource | Out-Null
     
           
-    $LImiTVaLuEListtypE = New-Object System.Windows.Forms.StatusStrip
-    $lImitVALUeLiStTYpe.Name = "statusStrip"
+    $BufferGroupFormatStack = New-Object System.Windows.Forms.StatusStrip
+    $BufferGroupFormatStack.Name = "statusStrip"
     
-    $tArGeTProcesscountFOlDEr = New-Object System.Windows.Forms.ToolStripStatusLabel
-    $SCrIpT:InpUTvErsIONCoLumNmETHOd.txtStatusBar = $targEtpRoCEsSCoUNtfolder
-    $TARGeTproceSscoUnTfOlDer.Name = "txtStatusBar"
-    $targETPROCeSSCounTfoLdEr.Text = "Ready" 
-    $TaRgetPRocesSCountFoLDer.BackColor = [System.Drawing.Color]::LightGray
-    $targETprOCessCounTfOlder.Spring = $true 
-    $tArGEtPRocESsCOUnTfOLDer.TextAlign = 'MiddleLeft'
-    $LimItVALueLISTTypE.Items.Add($taRgEtProCeSScOuntfoLDer) | Out-Null
-    $form.Controls.Add($LiMiTVALueLiSttyPe)
+    $NodeLevelBuffer = New-Object System.Windows.Forms.ToolStripStatusLabel
+    $script:FolderCacheNodeRow.txtStatusBar = $NodeLevelBuffer
+    $NodeLevelBuffer.Name = "txtStatusBar"
+    $NodeLevelBuffer.Text = "Ready" 
+    $NodeLevelBuffer.BackColor = [System.Drawing.Color]::LightGray
+    $NodeLevelBuffer.Spring = $true 
+    $NodeLevelBuffer.TextAlign = 'MiddleLeft'
+    $BufferGroupFormatStack.Items.Add($NodeLevelBuffer) | Out-Null
+    $form.Controls.Add($BufferGroupFormatStack)
         
-    $entRyCAchehaNDle = New-Object System.Windows.Forms.Button
-    $sCRipT:InpUTversiOncoluMNmETHOd.btnSearch = $entrYCachEHanDle
-    $eNTRYcaCHehAndle.Name = "btnSearch"
-    $enTrycAchEHAnDle.Text = "Start new Search"
-    $eNTrycACHEhaNdlE.Top = $form.ClientSize.Height - 30 - $rownOdeTypE - $TaRGetpROCesSCOUNtfOLdER.Height
-    $EntrycAChEhanDlE.Left = $form.ClientSize.Width - 110 - $tAskcHilDsTatUs
-    $eNTrYCAchEhaNdlE.Size = '110,30'
-    $eNtRYcaCHehandLe.Anchor = "Right, Bottom"
-    $entryCAChehaNDLE.Tag = $baseParams 
-    $entrycachehaNDle.Add_Click({ 
+    $PatternClientStatus = New-Object System.Windows.Forms.Button
+    $script:FolderCacheNodeRow.btnSearch = $PatternClientStatus
+    $PatternClientStatus.Name = "btnSearch"
+    $PatternClientStatus.Text = "Start new Search"
+    $PatternClientStatus.Top = $form.ClientSize.Height - 30 - $TargetFolderEngine - $NodeLevelBuffer.Height
+    $PatternClientStatus.Left = $form.ClientSize.Width - 110 - $SourceStateStack
+    $PatternClientStatus.Size = '110,30'
+    $PatternClientStatus.Anchor = "Right, Bottom"
+    $PatternClientStatus.Tag = $baseParams 
+    $PatternClientStatus.Add_Click({ 
             param($s, $e)
-            $nODeOUtPUTMETHodMEsSaGE = $s.Tag
-            $scRiPT:INPUTVERSIoNCOlumNMethod.txtStatusBar.Text = "Starting new search..."
-            enteR-DEstInaTiOnfILTeRPrOfIle -form $form -baseParams $NoDEOUtPUtMEThOdMEsSaGe | Out-Null 
+            $MethodActionDriver = $s.Tag
+            $script:FolderCacheNodeRow.txtStatusBar.Text = "Starting new search..."
+            Search-PatternReportGroupLog -form $form -baseParams $MethodActionDriver | Out-Null 
         })
-    $form.Controls.Add($eNTrycaCHEhandle)    
+    $form.Controls.Add($PatternClientStatus)    
     
-    $QuEUeSETtiNgdEsTiNation = New-Object System.Windows.Forms.Button
-    $ScriPT:InPuTveRSiOnCOLumNMetHoD.btnStop = $QUEuESeTTIngdesTINATiON
-    $QueUeSeTtingdEStInAtIon.Name = "btnStop"
-    $QuEueSettingdestiNAtIon.Text = "Stop Search"
-    $qUeuESettiNgDestINATioN.Top = $enTryCAChEHaNDlE.Top
-    $QueUeSettiNgDESTinATION.Left = $entrYcacHeHandLE.Left
-    $queUesETtINgdEstiNaTiON.Height = $eNtrYCAchehAndLE.Height
-    $queUeSEtTinGDeSTInAtioN.Width = $entrYcachehaNdlE.Width
-    $QUeUeSettiNgDEsTinaTiOn.Anchor = "Right, Bottom"
-    $quEuesetTiNgDEstInAtIon.Visible = $false
-    $qUeueSeTTINgDEstINAtIon.Add_Click({ 
-            $ScRIPt:InPutVeRSIoNCOlUmNMeTHod.btnStop.Enabled = $false
-            $SCRIpt:iNPuTvErSioncolumnmEThod.btnStop.Text = "Stopping..."
-            $SCRipt:SourceveRsioNacTION.state = "stopped" 
+    $ReportKeySizeSetting = New-Object System.Windows.Forms.Button
+    $script:FolderCacheNodeRow.btnStop = $ReportKeySizeSetting
+    $ReportKeySizeSetting.Name = "btnStop"
+    $ReportKeySizeSetting.Text = "Stop Search"
+    $ReportKeySizeSetting.Top = $PatternClientStatus.Top
+    $ReportKeySizeSetting.Left = $PatternClientStatus.Left
+    $ReportKeySizeSetting.Height = $PatternClientStatus.Height
+    $ReportKeySizeSetting.Width = $PatternClientStatus.Width
+    $ReportKeySizeSetting.Anchor = "Right, Bottom"
+    $ReportKeySizeSetting.Visible = $false
+    $ReportKeySizeSetting.Add_Click({ 
+            $script:FolderCacheNodeRow.btnStop.Enabled = $false
+            $script:FolderCacheNodeRow.btnStop.Text = "Stopping..."
+            $script:ArrayValueDriver.state = "stopped" 
         })
-    $form.Controls.Add($qUeUESEtTingDestiNaTion)    
+    $form.Controls.Add($ReportKeySizeSetting)    
     
-    $fiLterofFSeteRroRKeY = New-Object System.Windows.Forms.Button
-    $ScRiPt:INPUTvErSiONColuMnmETHoD.btnResume = $FILtEroffSETErroRKEY
-    $FIlterOFFsEtErrORKEy.Name = "btnResume"
-    $fiLtEroFfSeTERrORkEy.Text = "Resume Search"
-    $FILtERoFFseterRorKey.Top = $QUeUesEttiNGdEsTINATION.Top
-    $FILTerOFfSeTErRorkEY.Height = $QuEuEsettINGdeStINATioN.Height
-    $FILtEroFfsEteRRORKEy.Width = $queuEsETTIngdesTINatIOn.Width
-    $fILTERoFFSeteRRORKEy.Left = $qUeUESETtiNgdestinatiOn.Left
-    $fiLtEROfFseTeRRORKeY.Anchor = "Right, Bottom"
-    $fiLteRoFFSEtErRorkey.Visible = $false
-    $FilteRofFSETerrorkeY.Tag = $baseParams 
-    $fiLteroFfseTERrOrKEy.Add_Click({ 
+    $LengthFlagValue = New-Object System.Windows.Forms.Button
+    $script:FolderCacheNodeRow.btnResume = $LengthFlagValue
+    $LengthFlagValue.Name = "btnResume"
+    $LengthFlagValue.Text = "Resume Search"
+    $LengthFlagValue.Top = $ReportKeySizeSetting.Top
+    $LengthFlagValue.Height = $ReportKeySizeSetting.Height
+    $LengthFlagValue.Width = $ReportKeySizeSetting.Width
+    $LengthFlagValue.Left = $ReportKeySizeSetting.Left
+    $LengthFlagValue.Anchor = "Right, Bottom"
+    $LengthFlagValue.Visible = $false
+    $LengthFlagValue.Tag = $baseParams 
+    $LengthFlagValue.Add_Click({ 
             param($s, $e)
-            $ReCOrDkEytOkeN = $s.Tag
-            $scRIpT:iNputverSiOnCOLUmnmEThOd.txtStatusBar.Text = "Resuming search from $($sCript:SouRCEVERSiONACtION.session.filePath)"
-            enter-dEstiNatIOnfILtERPRoFiLe -form $form -baseParams $rECorDkEYTOkEn -resume $true | Out-Null 
+            $OutputTraceTypeData = $s.Tag
+            $script:FolderCacheNodeRow.txtStatusBar.Text = "Resuming search from $($script:ArrayValueDriver.session.filePath)"
+            Search-PatternReportGroupLog -form $form -baseParams $OutputTraceTypeData -resume $true | Out-Null 
         })
-    $form.Controls.Add($FILteROffSETeRRorkeY)    
+    $form.Controls.Add($LengthFlagValue)    
     
-    $cOunTAcTIonlenGTHPAram = New-Object System.Windows.Forms.Button
-    $Script:InpuTVerSIONColumnMeTHoD.btnSaveSession = $couNtActioNLenGThPAraM
-    $couNtacTIoNlENgThParAm.Name = "btnSaveSession"
-    $CounTACtIONLEnGTHpARAM.Text = "Save session"
-    $cOUNTacTiOnleNGthPaRAM.Top = $enTrYCACheHandLe.Top
-    $CoUntACTioNlEnGThPARam.Left = $fIlTErtAskFilEsEtTInG
-    $couNtACTIONLeNgthPARAM.Height = $EnTryCaCHEHANdLe.Height
-    $coUNtaCtiOnLENGtHpaRAM.Width = 85
-    $CountAcTionLengtHpAram.Anchor = "Left, Bottom"
-    $couNtaCTionLENgtHPARaM.Add_Click({ 
-            suBmIT-IndExGrOuppaTHNAMe
+    $ThreadParamMessage = New-Object System.Windows.Forms.Button
+    $script:FolderCacheNodeRow.btnSaveSession = $ThreadParamMessage
+    $ThreadParamMessage.Name = "btnSaveSession"
+    $ThreadParamMessage.Text = "Save session"
+    $ThreadParamMessage.Top = $PatternClientStatus.Top
+    $ThreadParamMessage.Left = $ModeProcessLimitDriver
+    $ThreadParamMessage.Height = $PatternClientStatus.Height
+    $ThreadParamMessage.Width = 85
+    $ThreadParamMessage.Anchor = "Left, Bottom"
+    $ThreadParamMessage.Add_Click({ 
+            Initialize-StateCommandTime
         })
-    $form.Controls.Add($COuntAcTiONLENGTHpAraM)    
+    $form.Controls.Add($ThreadParamMessage)    
     
-    $EventEnGInECOUntPArAm = New-Object System.Windows.Forms.Button
-    $SCRiPt:InpUtvErsioncOluMnMEThod.btnLoadSession = $EVEntENGiNEcOUNTPaRaM
-    $eVeNTeNGiNeCOunTpARaM.Name = "btnLoadSession"
-    $evENTENgInecOuntPARAM.Text = "Load session"
-    $eveNTenGiNECounTpAram.Top = $cOunTacTIOnlengtHpaRam.Top
-    $EventEngiNeCoUNtParAM.Left = $cOunTACTIonleNgthpARaM.Right + $taBLecOuNTforMAT
-    $EVENtengineCOuNTparAm.Height = $cOUnTACTionlenGtHparaM.Height
-    $EVentenGiNeCOUNtPARAm.Width = 85
-    $eveNTeNgineCOuNtpArAM.Anchor = "Left, Bottom"
-    $EVentEnGINecOUnTPARAM.Add_Click({ 
-            if ($scrIPt:sOURcEVerSionactION.session.unsaved) {
-                $FIlTertYpECONTeXT = [System.Windows.Forms.MessageBox]::Show(
+    $KeyTraceStateName = New-Object System.Windows.Forms.Button
+    $script:FolderCacheNodeRow.btnLoadSession = $KeyTraceStateName
+    $KeyTraceStateName.Name = "btnLoadSession"
+    $KeyTraceStateName.Text = "Load session"
+    $KeyTraceStateName.Top = $ThreadParamMessage.Top
+    $KeyTraceStateName.Left = $ThreadParamMessage.Right + $ChildPatternThreadArray
+    $KeyTraceStateName.Height = $ThreadParamMessage.Height
+    $KeyTraceStateName.Width = 85
+    $KeyTraceStateName.Anchor = "Left, Bottom"
+    $KeyTraceStateName.Add_Click({ 
+            if ($script:ArrayValueDriver.session.unsaved) {
+                $GroupValueThread = [System.Windows.Forms.MessageBox]::Show(
                     "You have unsaved session. Loading session will override your current session.`r`nDo you want to continue?",
                     "Confirm Exit",
                     [System.Windows.Forms.MessageBoxButtons]::YesNo,
                     [System.Windows.Forms.MessageBoxIcon]::Warning
                 ) 
 
-                if ($FILTertyPECONteXT -ne [System.Windows.Forms.DialogResult]::Yes) { return } 
+                if ($GroupValueThread -ne [System.Windows.Forms.DialogResult]::Yes) { return } 
             }
 
-            cOMpresS-QuErytiMEVALUe
+            Pop-CellSettingActionProfile
         })
-    $form.Controls.Add($eVEnTENginECouNTpARAm)    
+    $form.Controls.Add($KeyTraceStateName)    
     
-    $PRocessinDExoPTIoN = New-Object Windows.Forms.Panel
-    $ScriPT:InputvERSiONCOLUMNmEThoD.overlayPanel = $PrOCeSSInDeXOptiON
-    $PrOCeSSInDexOption.BackColor = [System.Drawing.Color]::DarkGray
-    $PrOCEssindExOptION.Dock = 'Fill'
-    $pROcEsSinDexOPTiON.Visible = $false
-    $form.Controls.Add($pROcEsSInDeXoPTiON)
-    $form.Controls.SetChildIndex($PROcEsSINdEXOptiON, 0)  
+    $ProfilePathCommandDate = New-Object Windows.Forms.Panel
+    $script:FolderCacheNodeRow.overlayPanel = $ProfilePathCommandDate
+    $ProfilePathCommandDate.BackColor = [System.Drawing.Color]::DarkGray
+    $ProfilePathCommandDate.Dock = 'Fill'
+    $ProfilePathCommandDate.Visible = $false
+    $form.Controls.Add($ProfilePathCommandDate)
+    $form.Controls.SetChildIndex($ProfilePathCommandDate, 0)  
 
-    $PRoFileINpUtsETTiNGoptION = New-Object System.Windows.Forms.Label
-    $PROFIlEINPUTSETtinGoptIon.Text = "Please wait, form is closing..."
-    $proFIleiNpUTSeTTiNGOption.ForeColor = [System.Drawing.Color]::White
-    $pRofIlEInpUTsETTinGOpTIon.Font = New-Object System.Drawing.Font($form.Font.FontFamily, 24, $form.Font.Style)
-    $prOfILEiNpUTsETtiNGOPtiON.AutoSize = $true
-    $pROFIleINPuTseTtINgoptIOn.Top = 50
-    $ProFiLeINPUTsEttinGOptiON.Left = 50
-    $proceSSindEXOpTION.Controls.Add($PrOfIleINPUtsetTiNGOptIon)    
+    $FormatKeyStatus = New-Object System.Windows.Forms.Label
+    $FormatKeyStatus.Text = "Please wait, form is closing..."
+    $FormatKeyStatus.ForeColor = [System.Drawing.Color]::White
+    $FormatKeyStatus.Font = New-Object System.Drawing.Font($form.Font.FontFamily, 24, $form.Font.Style)
+    $FormatKeyStatus.AutoSize = $true
+    $FormatKeyStatus.Top = 50
+    $FormatKeyStatus.Left = 50
+    $ProfilePathCommandDate.Controls.Add($FormatKeyStatus)    
 
     return $form
 }
 
-function EnTer-dEStInATioNFilterPRofiLe {
+function Search-PatternReportGroupLog {
     param (
         [System.Windows.Forms.Form]$form,
         [hashTable]$baseParams,
         [boolean]$resume
     )
 
-    $oUtpUTqUerySTrEaM = $scRipt:iNPuTvERSioNcoluMNMeThOd.gridLocations
-    $TAskKeymoDEfILter = $sCRIPT:iNPuTVeRsionCOluMnmEthOd.gridSearchPatterns
-    $PatTerNIDStATEFLAG = $sCript:inPUtVERsIONCOLuMNmetHoD.txtAllowedMasks
-    $tAskOUTPUtSTatus = $ScRiPT:InPUTVeRsioncOLumNmeThOd.txtExcludedMasks
-    $EvEntSizEContEXtResulT = $scRIPT:InpUtVERsIOnCoLUMNMeThod.cbMaxFileSize
-    $hEaDERtypEiNdEx = $ScripT:inPUTVeRSiOnCoLuMNmetHOD.chbAutoSaveResults
-    $TYpEStaTENAmelIMit = $ScRipT:iNPuTVErsIONCoLUmnmETHoD.txtAutoSaveResults
-    $QUEuEFILteRFlag = $sCRIpT:InPuTveRSIOnCoLuMnmethOD.dpFileDateStart
-    $sTaTusCounTFoRMaTtimE = $scripT:InPuTveRsioncoLUmnMeThoD.dpFileDateEnd
+    $SizeSourceTimeTask = $script:FolderCacheNodeRow.gridLocations
+    $StateEventRecord = $script:FolderCacheNodeRow.gridSearchPatterns
+    $ColumnQueryReport = $script:FolderCacheNodeRow.txtAllowedMasks
+    $VersionKeyDestinationType = $script:FolderCacheNodeRow.txtExcludedMasks
+    $TraceRangeEvent = $script:FolderCacheNodeRow.cbMaxFileSize
+    $QueueClientQueryFilter = $script:FolderCacheNodeRow.chbAutoSaveResults
+    $ScriptFlagNodeName = $script:FolderCacheNodeRow.txtAutoSaveResults
+    $TypeSessionSource = $script:FolderCacheNodeRow.dpFileDateStart
+    $OutputReportStateObject = $script:FolderCacheNodeRow.dpFileDateEnd
 
-    $ITEMchILDSOuRCe = ""
-    if ($hEaDerTYPeINDeX.Checked) {
-        $itEMcHiLdSOuRCE = $TYPeSTatEnaMeliMIT.Text.Trim()
+    $EntryFilterOutput = ""
+    if ($QueueClientQueryFilter.Checked) {
+        $EntryFilterOutput = $ScriptFlagNodeName.Text.Trim()
     }
 
-    $caCHebuFferoFfsetDaTE = @{}    
-    foreach ($TokeNLenGtHCoLUmn in $baseParams.Keys) {
-        $cacHeBuFfErOFFsetdATE[$TOKeNlEngThcoLuMn] = $baseParams[$tokeNLEngthcolUMN]
+    $TaskReportFormat = @{}    
+    foreach ($ObjectValueCommandEngine in $baseParams.Keys) {
+        $TaskReportFormat[$ObjectValueCommandEngine] = $baseParams[$ObjectValueCommandEngine]
     }
 
-    $CaCHEbUFFeRoFFSetDatE.appContext = $ScrIPT:SoUrceVERSiOnaCtion
-    $CACHEBuFfEroFFseTdAtE.locations = rEDO-SIzEcoUNtclIeNT -grid $oUTpUtQUerYSTrEam -filterColumn "Selected"
-    $CacHEbUFfEroffSeTdAte.searchPatterns = REdO-siZEcOuNtClienT -grid $tAskkEyModefILTEr -filterColumn "Selected"
-    $CACHeBufFERofFSeTDate.allowedMasks = [string]$pAtTErnidSTaTEFLAg.Text
-    $cacHEBUFFErofFseTDate.excludedMasks = [string]$tASKoutPuTstatuS.Text
-    $caCheBuffeROFfSEtdaTE.maxFileSize = [string]$eVeNTsizeCOnTEXtRESuLT.Text
-    $CAChebuFfeROFfsEtdAtE.encodings = Lock-OBjEctvaluetypEDatA -form $form
-    $CAchEbUffErOFfsETdAte.resultFilePath = $iTemChildsoURCE
-    $CaCHEBuffEROfFSETdatE.fileDateStart = $QuEuEFIlteRFlAG.Text
-    $cAchEBufFErOffsEtdATe.fileDateEnd = $statusCountFORMATtime.Text
-    $cacHEbuFfErOFFSeTDaTe.keepResults = $false
+    $TaskReportFormat.appContext = $script:ArrayValueDriver
+    $TaskReportFormat.locations = Compare-StreamRecordsetValueFlag -grid $SizeSourceTimeTask -filterColumn "Selected"
+    $TaskReportFormat.searchPatterns = Compare-StreamRecordsetValueFlag -grid $StateEventRecord -filterColumn "Selected"
+    $TaskReportFormat.allowedMasks = [string]$ColumnQueryReport.Text
+    $TaskReportFormat.excludedMasks = [string]$VersionKeyDestinationType.Text
+    $TaskReportFormat.maxFileSize = [string]$TraceRangeEvent.Text
+    $TaskReportFormat.encodings = Watch-ColumnFilterFilterGroup -form $form
+    $TaskReportFormat.resultFilePath = $EntryFilterOutput
+    $TaskReportFormat.fileDateStart = $TypeSessionSource.Text
+    $TaskReportFormat.fileDateEnd = $OutputReportStateObject.Text
+    $TaskReportFormat.keepResults = $false
         
-    $caCHeBufFeRofFsEtdATE.setStatusText = $null
-    $cAchebUfFeRoFFsETDAte.onError = $null
-    $CAchEbUfFerofFsETdatE.onSearchStart = $null 
-    $CachebufFERofFseTDate.onSearchStop = $null
-    $cacHEBufFerofFSEtDatE.addToResult = $null
+    $TaskReportFormat.setStatusText = $null
+    $TaskReportFormat.onError = $null
+    $TaskReportFormat.onSearchStart = $null 
+    $TaskReportFormat.onSearchStop = $null
+    $TaskReportFormat.addToResult = $null
 
-    $LeVELCacHeranGEVALUe = ReCEiVE-DriVERScRIpTVaLuevaLuE -params $cACHebuFferofFsetDATE
-    if ($LEvElCAcHeraNgeValUE) {
-        pOp-HANDlEvaluEClienT $levELCAChErangevaLUE
+    $TraceClientEvent = Move-EntryQueryIndex -params $TaskReportFormat
+    if ($TraceClientEvent) {
+        Hide-ObjectFormatBufferOption $TraceClientEvent
         return 
     }
 
-    $ENGInEfoLdErVaLuEDRIveR = uNDo-PrOcESsStATECoUntactiOn -params $cachEbUffErOfFseTdATe
+    $MessageRangeFormat = Select-TypeValueInputCache -params $TaskReportFormat
 
-    $foLdeRCoMmAnDmesSAgE = redo-nodEeNginetaSKITeM -resume $resume
-    if ($null -eq $FolDercomMaNDmeSSage ) { return }
+    $RecordsetGroupFieldState = Skip-TypeDriverStatusRecordset -resume $resume
+    if ($null -eq $RecordsetGroupFieldState ) { return }
     
-    $ENGInEfolDeRVAluedrIvER.keepResults = $FOLDercOmMAnDMesSAGe
+    $MessageRangeFormat.keepResults = $RecordsetGroupFieldState
         
-    $lEVeLCACherangeVaLue = loCK-tArGETSTAtUSliST -searchParams $ENginEFOlDErvALuEdRIVeR
-    if ($LevelcachERanGEvAluE) {
-        pop-HAndLEvalueCLIeNT $levelcacHErAngevaLUe
+    $TraceClientEvent = Rename-ListOptionDestinationRecord -searchParams $MessageRangeFormat
+    if ($TraceClientEvent) {
+        Hide-ObjectFormatBufferOption $TraceClientEvent
         return 
     }
 
-    hIde-sTATesOUrCeVerSION -val $true | Out-Null
-    iNITIAliZe-pAThSTAckFoldEr -params $ENGIneFOLDERvaluEdRiVER -resume $resume | Out-Null
+    Select-SizeTableFileChild -val $true | Out-Null
+    Join-FlagTimeItemSession -params $MessageRangeFormat -resume $resume | Out-Null
 }
-$scripT:sCriPTceLleRrOr = "Regexp Search Tool"
-$sCRipt:filTeRFORmatCoMmaNd = "1.4.38"
+$script:QueueRecordSourceDate = "Regexp Search Tool"
+$script:PathDataOutputGroup = "1.4.38"
 
 Set-StrictMode -Version 2
 
@@ -7407,7 +7407,7 @@ Set-StrictMode -Version 2
 
 
 
-$scriPT:sOurCEVERsiOnACTION = [hashtable]::Synchronized(@{        
+$script:ArrayValueDriver = [hashtable]::Synchronized(@{        
         state      = "idle" 
         
         gui        = $gui
@@ -7430,25 +7430,25 @@ $scriPT:sOurCEVERsiOnACTION = [hashtable]::Synchronized(@{
         } 
     })
 
-$SCrIpt:ChildRAnGEParENT = [hashtable]::Synchronized(@{
+$script:HandleCacheDataEvent = [hashtable]::Synchronized(@{
         ps = $null
         rs = $null
     })
 
-$sCRIpT:rOWReCOrddAtEtime = $false
+$script:OffsetRangeType = $false
 
-function tesT-RaNGesizeEVentOuTpUT {
+function Save-ParentFormatDestination {
     param (
         [boolean]$gui
     )
 
-    if (-not $gui) { $ScrIPT:ROWrecOrdDaTeTIMe = $true }
+    if (-not $gui) { $script:OffsetRangeType = $true }
 
-    Hide-PAraMSOuRcEDataOptIon -gui $gui | Out-Null
-    $DATacOMmAnDHandLeCEll = $ScriPt:SOURCeVersiONaCTiON
+    Initialize-CountOffsetToken -gui $gui | Out-Null
+    $ProfileSourceStateType = $script:ArrayValueDriver
 
-    $seTtINgcOMMANDfILTer = @{
-        appContext        = $dAtACOMMANdhAnDLecell
+    $DataOptionDestination = @{
+        appContext        = $ProfileSourceStateType
         locations         = $locations
         searchPatterns    = $searchPatterns
         allowedMasks      = $allowedMasks
@@ -7464,17 +7464,17 @@ function tesT-RaNGesizeEVentOuTpUT {
     }
 
     if ($gui) {
-        $form = STarT-commaNDitEMpAramSTATus -baseParams $seTTiNGCommaNDfiLtEr 
-        enTER-OPtIOnCOUNTVersIon -params $seTtiNgCOmMaNDfiLtEr
+        $form = Join-KeyNameObject -baseParams $DataOptionDestination 
+        Group-ClientSessionProfileContext -params $DataOptionDestination
         [System.Windows.Forms.Application]::Run($form)
     }
     else {
-        JoiN-fILegrOUPSeTTINgPROFiLe -params $SettiNgcOmManDfilTER
+        Get-ParentTypeSession -params $DataOptionDestination
     }
 
-    Open-FOlDERDaTALoGpAtH $dAtaCOmManDHAnDlecELl
-    reDO-taRGEtNodeCouNTPrOceSs $DatACoMmanDHAnDlEcelL
-    SWITCh-traCESiZEdriVErCLIEnT $daTaCOmMAndhaNDlEcELl
+    Step-EventQueryTarget $ProfileSourceStateType
+    Stop-QueueDestinationLog $ProfileSourceStateType
+    Push-ValueOffsetThreadDriver $ProfileSourceStateType
 }
 
-teSt-RANGesIZeEVeNTOutPut -gui $gui
+Save-ParentFormatDestination -gui $gui
