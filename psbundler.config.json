@@ -1,0 +1,12 @@
+{
+	"projectRoot": ".\\",
+	"srcRoot": "src",
+	"outDir": "build",
+	"entryPoints": {
+        "main.ps1": "psobfuscator.ps1",
+        "core\\ps-obfuscator.psm1": "ps-obfuscator.psm1"
+    },
+	"addSourceFileNames": false,
+	"stripComments": true,
+	"keepHeaderComments": true
+}

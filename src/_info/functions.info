@@ -1,0 +1,47 @@
+﻿Создание функций в AST определяется нодой [FunctionDefinitionAst]
+Телом каждой функции обязательно является скрипт-блок (нода [ScriptBlockAst])
+Область видимости определяется только скрипт-блоком (блоком в фигурных кавычках). При этом блоки в if/else, циклах for/foreach/while, try/catch не создают 
+скриптблоки, а значит и новую область видимости.
+
+Функции могут быть определены:
+- function {param($var1)} - иерархия AST следующая ([ParameterAst] находится внутри [ParamBlockAst] внутри [ScriptBlockAst]):
+    [FunctionDefinitionAst]
+      └─[ScriptBlockAst]
+         ├─[ParamBlockAst]
+         │  └─[ParameterAst]
+         │     └─[VariableExpressionAst]
+         └─[NamedBlockAst]:  
+- function ($var1) - иерархия AST следующая ([ParameterAst] находится на одном уровне с [ScriptBlockAst], а не в нем):
+    [FunctionDefinitionAst]
+      ├─[ParameterAst]
+      │  └─[VariableExpressionAst]
+      └─[ScriptBlockAst]
+         └─[NamedBlockAst]
+- $myfun = {param($var1) ...} - иерархия AST следующая ([FunctionDefinitionAst] отсутствует и функция создается как [ScriptBlockAst]):
+    [AssignmentStatementAst]
+      ├─[VariableExpressionAst]
+      └─[CommandExpressionAst]
+         └─[ScriptBlockExpressionAst]
+            └─[ScriptBlockAst]
+               ├─[ParamBlockAst]
+               │  └─[ParameterAst]
+               │     └─[VariableExpressionAst]
+               └─[NamedBlockAst]
+
+Если функция является методом класса, то у нее родителем будет FunctionMemberAst
+   ├─[TypeDefinitionAst]:                                             Class MyClass { [string]$S_VAR1 = "Test" [string]MyMethod1($var) { $var2 = $var + "_Modified" return...
+   │  ├─[PropertyMemberAst]:                                          [string]$S_VAR1 = "Test"
+   │  │  ├─[TypeConstraintAst]:                                       [string]
+   │  │  └─[StringConstantExpressionAst]:                             "Test"
+   │  └─[FunctionMemberAst]:                                          [string]MyMethod1($var) { $var2 = $var + "_Modified" return $var2 }
+   │     ├─[TypeConstraintAst]:                                       [string]
+   │     └─[FunctionDefinitionAst]:                                   MyMethod1($var) { $var2 = $var + "_Modified" return $var2 }
+   │        ├─[ParameterAst]:                                         $var
+   │        │  └─[VariableExpressionAst]:                             $var
+   │        └─[ScriptBlockAst]:                                       { $var2 = $var + "_Modified" return $var2 }
+
+Вызов функции всегда определяется:
+- [CommandAst] - Command mode, стандартный вызов функции: MyFunc -var $var
+- [FunctionCallExpressionAst] - !Expression mode (примеров пока не нашел !)
+- [InvokeMemberExpressionAst] — вызов метода: $obj.Method()
+- [InvokeExpressionAst] — вызов через & или Invoke-Expression
